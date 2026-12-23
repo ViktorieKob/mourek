@@ -19,11 +19,11 @@ const hasSet=s=>Object.values(s[1]).every(k=>S.own.includes(k)),wearsSet=w=>SETS
 const ITEM={};SHOP.forEach(g=>g[2].forEach(i=>ITEM[i[0]]={k:i[0],n:i[1],p:i[2],f:i[3],r:i[4],z:i[5],d:i[6],s:g[0]}));
 const ZLATE=Object.values(ITEM).filter(i=>i.z).sort((a,b)=>a.z-b.z);
 /* zlatá rybka: jedna za každou úroveň dokončenou bez ztráty života */
-const zlata=()=>Object.values(S.lv).filter(l=>l.z).length,zlatych=()=>Math.max(0,zlata()-S.own.reduce((a,k)=>a+(ITEM[k]?.z||0),0)),zivMax=()=>S.wear.neck=='amulet'?10:9;
+const zlata=()=>Object.values(S.lv).filter(l=>l.z).length,zlatych=()=>Math.max(0,zlata()-S.own.reduce((a,k)=>a+(ITEM[k]?.z||0),0)-domZl()),zivMax=()=>S.wear.neck=='amulet'?10:9;
 /* příjem: rybičky, tlapky, odznaky, hotové sady a opakování úrovní */
-const income=()=>count('fish')+medCount()*5+BADGE.filter(b=>b[2]()).length*15+SETS.filter(hasSet).length*40+(S.st.rep||0)*15+zlata()*10+Object.keys(DARKY).filter(w=>svHot(+w)).length*DRYB;
+const income=()=>count('fish')+medCount()*5+BADGE.filter(b=>b[2]()).length*15+SETS.filter(hasSet).length*40+(S.st.rep||0)*15+zlata()*10+Object.keys(DARKY).filter(w=>svHot(+w)).length*DRYB+(S.st.mys||0)*MYSR+(S.fot||[]).length*15;
 const paidFor=k=>S.gift.includes(k)?0:S.paid?.[k]??OLDP[k]??ITEM[k]?.p??0;
-const wallet=()=>Math.max(0,income()-S.own.reduce((a,k)=>a+paidFor(k),0));
+const wallet=()=>Math.max(0,income()-S.own.reduce((a,k)=>a+paidFor(k),0)-domCena());
 const RB=['#ff5a6d','#ff9a3d','#ffd23f','#5fcf6a','#4aa8ff','#b77bff'],OL='#1b1030';
 const star=(k,x,y,r,f)=>{const p=[];for(let i=0;i<10;i++){const a=i*PI/5-PI/2,q=i%2?r*.45:r;p.push(x+cos(a)*q,y+sin(a)*q)}PG(k,p,f)},ob=(k,pts,f,w=.03)=>{k.beginPath();k.moveTo(pts[0],pts[1]);for(let i=2;i<pts.length;i+=2)k.lineTo(pts[i],pts[i+1]);k.closePath();k.lineWidth=w*2;k.lineJoin='round';k.strokeStyle=OL;k.stroke();k.fillStyle=f;k.fill()},oe=(k,x,y,a,b,f,r=0)=>{E(k,x,y,a+.022,b+.022,OL,r);E(k,x,y,a,b,f,r)},or=(k,x,y,w,h,r,f)=>{B(k,x-.022,y-.022,w+.044,h+.044,r+.02,OL);B(k,x,y,w,h,r,f)};
 /* hlava: střed asi (.02,-.02), temeno y −.26 */
