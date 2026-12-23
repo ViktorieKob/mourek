@@ -1,0 +1,14 @@
+# Bezplatný projekt Supabase se bez provozu po čase pozastaví. Tohle se ho jednou denně zeptá, kolik má hráčů.
+name: Databáze je vzhůru
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ziju:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS --retry 3 -X POST "https://zqmzaktxlxifwazvmmii.supabase.co/rest/v1/rpc/ziju" \
+            -H "apikey: sb_publishable_ravkaKCce2dBG2hjniaYBw_vMd83ecX" -H "Content-Type: application/json" -d '{}'
