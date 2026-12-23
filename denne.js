@@ -1,7 +1,7 @@
 /* ZLATÁ MYŠKA (každý den v jiné úrovni) a FOTOALBUM */
 const dnes=()=>{const d=new Date(),z=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())};
 const MYSR=25;
-function denni(){const D=dnes();const mam=id=>id!='1-10'&&!!S.lv[id]?.done,A=allIds.filter(mam);if(!A.length)A.push('1-1');if(S.den?.d===D&&(S.den.ok||A.includes(S.den.id)))return S.den;let h=7;for(const q of D)h=(h*31+q.charCodeAt(0))%100003;S.den={d:D,id:A[h%A.length]||'1-1',ok:0};save(true);return S.den}
+function denni(){const D=dnes();const mam=id=>id!='1-10'&&!!S.lv[id]?.done,A=allIds.filter(mam);if(!A.length)A.push('1-1');if(S.den?.d===D&&(S.den.ok||A.includes(S.den.id)))return S.den;let h=7;for(const q of D)h=(h*31+q.charCodeAt(0))%100003;S.den={d:D,id:A[h%A.length]||'1-1',ok:0};save();return S.den}
 const ohlodej=s=>[...s].map((q,i)=>i&&/[aeiouyáéěíóúůý]/i.test(q)?'_':q).join('');
 const mysText=()=>{const m=denni(),w=+m.id.split('-')[0];return m.ok?'Dnešní myšku už máš. Zítra se schová jinde!':`Dnes se schovala v jedné z úrovní, které už máš dohrané. Je ve světě <b>${WORLDS[w-1].name}</b>. Na lísteček napsala název úrovně, ale samohlásky ohlodala:<br><b style="font-size:22px;letter-spacing:2px">${ohlodej(lvTot(m.id).name)}</b><br>Najdi ji a připliž se k ní. Když jí, můžeš jít blíž. Když se rozhlíží, ani se nehni!`};
 $('tmys').onclick=()=>dlg('Zlatá myška',mysText()+`<br><small>Chycených myšek: ${S.st.mys||0}. Za každou je ${MYSR} rybiček, za 3 a za 10 dostaneš něco do pelíšku.</small>`,'',[['Na mapu',()=>{world=+denni().id.split('-')[0];show('map')},1],['Zavřít',()=>$('dlg').hidden=true]]);
