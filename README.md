@@ -5,4 +5,5 @@
 - `index.html` a soubory `.js`: hra
 - `nastaveni.js`: adresa a veřejný klíč projektu Supabase pro účty hráčů (prázdné = hra bez přihlašování)
 - `ucet.js`: přihlášení a ukládání postupu
-- `supabase/ucty.sql`: tabulky a funkce databáze
+- `supabase/ucty.sql`, `supabase/02_faceid.sql`: tabulky a funkce databáze
+- `supabase/functions/klic`: ověření Face ID nebo otisku
