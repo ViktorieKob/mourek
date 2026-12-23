@@ -21,16 +21,17 @@ Object.assign(M,{
 mysky:{w:p=>[15.4,17.4,18.4][p.d-1],b(b,p){const R=b.R,N0=[9,11,12][p.d-1],K=p.d,d=b.door('ex'),rn=()=>Math.floor(R()*N0),go=(m,h,c0)=>{if(m<0||Math.abs(m-c0)>4||m==c0)return m;const D=Math.sign(m-c0);for(let i=0;i<3;i++){const q=m+D;if(q<0||q>=N0)break;m=q;if(m==h)return-1}return m};let H,S0,pl;for(;;){H=shuf4(G2(N0-2,i=>i+1),R).slice(0,K);if(K>1&&H.some((x,i)=>H.some((y,j)=>i!=j&&Math.abs(x-y)<2)))continue;S0=H.map(h=>{let q;do q=rn();while(q==h);return q});if(new Set(S0).size<K)continue;const Q=[S0],pr=new Map([[S0+'',null]]);let e=null;for(let i=0;i<Q.length&&!e;i++){for(let c0=0;c0<N0;c0++){const n=Q[i].map((m,j)=>go(m,H[j],c0)),k=n+'';if(pr.has(k))continue;pr.set(k,[Q[i],c0]);if(n.every(x=>x<0)){e=n;break}Q.push(n)}}if(!e)continue;pl=[];for(let s=e;pr.get(s+'');s=pr.get(s+'')[0])pl.unshift(pr.get(s+'')[1]);if(pl.length<[2,3,4][p.d-1]||pl.length>[3,5,7][p.d-1])continue;break}
   b.cp(.7);exo(b,'mysky',b.w,{N:N0,H,S0,door:d});pl.forEach(c0=>b.plan(['w',3+c0],['wait',.35],['m',95]));b.plan(['wait',.4],['w',b.w-.4]);b.fish(1.4,.7);b.fish(5.5,.7);b.fish(b.w-4,.7);b.fish(b.w-2,.7);b.yarn(1.9,2.6);b.sh(1.1,1.9,1.4);b.fl([.8]);b.room('Myši ti tancují nad hlavou! Zažeň je mňoukáním do jejich děr.','Myš uteče tři kroky od tebe. Každá zaleze jen do díry své barvy. Šipka u myši ukazuje, kam poběží, když teď mňoukneš.')}},
 pes2:{w:p=>p.d>1?29.4:19.4,b(b,p){const R=b.R,n=p.d,o={S:[[3.2,4]],C:[],P:[],z:[2.7,0]},H=3.6;b.cp(.7);let x=3.2;for(let i=0;i<n;i++){const W=i?4.8:4,c0=R()<.5?0:1;o.P.push([x+1,R()<.5?0:1]);o.P.push([x+W-.9,1-o.P[o.P.length-1][1]]);o.C.push([x+W,5,c0]);b.sh(x,H,W);x+=W+5}b.sh(x,H,3.6);o.z[1]=x+3.4;const G=exo(b,'pes2',b.w,o);b.sh(.7,1.9,1.7);b.plan(['w',.5],['j',1.6],['j',3.8]);o.C.forEach(([c0,w,col],i)=>{const q=o.P.slice(i*2,i*2+2).find(z=>z[1]==col);b.plan(['w',q[0]],['wait',.2],['m',40],['until',`${G}.pr[${col}]`],['w',c0+w+1]);b.reach(c0,H,5);b.fish(c0+2.5,4.3)});b.plan(['w',b.w-.4]);b.fish(1.4,2.6);b.fish(4.4,4.3);b.fish(b.w-1.3,.7);b.yarn(x+1.8,4.4);b.fl([.7]);b.room('Tady velí pes. Naštěstí přiběhne, kam ho zavoláš!','Stoupni si na polici přesně nad tlačítko a mňoukni. Pes si na něj sedne a vysune most stejné barvy. Dokud nemňoukneš znovu, zůstane sedět.')}}});
+/* Dům: původní úkoly a k nim nové. Každá nová hádanka nejvýš dvakrát, stíny jen jednou, nic ve dvou úrovních po sobě. */
 LV(1,[
- ['Zamčený trezor',[['crate',{rev:1}],['pan',{k:'kod',d:1}],D1('statika',1)]],
- ['Jiskřivý koberec',[['key',{pull:1}],D1('klavir',1),D1('mysky',1)]],
- ['Obří klavír',[D1('stiny',1),['levers',{n:4,opp:1}],['climb',{}],D1('klavir',1),['mouse',{}]],1],
+ ['Zamčený trezor',[['crate',{rev:1}],pn('kod',1),['hop',{haz:1}]]],
+ ['Jiskřivý koberec',[['key',{pull:1}],D1('statika',1),['hop',{haz:1,v:'B'}]]],
+ ['Obří klavír',[pn('posuv',1),['levers',{n:4,opp:1}],['climb',{}],D1('klavir',1),['mouse',{}]],1],
  ['Tekutá kočka',[D1('tekuta',1),['crates2',{}],pn('vahy',1)]],
- ['Starý sklep',[D1('tekuta',2),['clock',{h:5,q:3,txt:['Před půl hodinou','bylo čtvrt na šest']}],['lift',{}],D1('statika',2)]],
- ['Lhavé vázy',[['jars',{n:4}],['plat',{}],D1('stiny',2),D1('mysky',2)],1],
- ['Stíny na zdi',[D1('klavir',2),['key',{pull:1}],['climb',{}],pn('gauc',2),D1('stiny',2)]],
- ['Výpadek proudu',[['lamps',{P:L4,st:[1,0,0,1]}],D1('statika',3),['lift',{}],D1('tekuta',2),pn('draty',2)]],
- ['Tajná chodba',[D1('stiny',3),['levers',{n:5,opp:1}],['plat',{}],D1('klavir',3),D1('mysky',3),['climb',{}],D1('tekuta',3),pn('kod',3)],1],
+ ['Starý sklep',[pn('soko',1),['clock',{h:5,q:3,txt:['Před půl hodinou','bylo čtvrt na šest']}],['lift',{}],D1('mysky',1)]],
+ ['Lhavé vázy',[['jars',{n:4}],['plat',{}],D1('klavir',2),['hop',{haz:1}]],1],
+ ['Stíny na zdi',[D1('stiny',2),['crate',{rev:1}],['climb',{}],pn('gauc',2),['key',{pull:1}]]],
+ ['Výpadek proudu',[['lamps',{P:L4,st:[1,0,0,1]}],D1('tekuta',2),['lift',{}],pn('draty',2),['hop',{haz:1,v:'B'}]]],
+ ['Tajná chodba',[D1('mysky',2),['levers',{n:5,opp:1}],['plat',{}],D1('statika',3),['mouse',{}],['climb',{}],['crates2',{}],pn('kod',3)],1],
  WORLDS[0].lv[9]]);
 WORLDS.push({id:10,name:'Pohádková kniha',sub:'',lv:[
  ['Bylo nebylo',[D1('slova',1),D1('drak',1),D1('skorapky',1)]],
