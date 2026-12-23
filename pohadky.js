@@ -44,6 +44,8 @@ WORLDS.push({id:10,name:'Pohádková kniha',sub:'',lv:[
  ['Zlá kouzla',[D1('zabak',3),D1('skorapky',3),['plat',{}],D1('drak',3),D1('slova',3),['climb',{}],D1('balonky',3)],1],
  ['Šťastný konec',[D1('slova',3),D1('zabak',3),['lift',{}],D1('drak',3),D1('balonky',3),['climb',{}],D1('skorapky',3),D1('pes2',2)],1]]});
 /* víc mňoukání i ve starších světech */
+/* žabky na leknínech byly nesrozumitelné, místo nich se v žábu mění Mourek */
+{const q=WORLDS[1].lv[1][1],j=q.findIndex(m=>m[0]=='pan'&&m[1].k=='zabky');if(j>=0)q[j]=D1('zabak',1)}
 for(const[w,i,a,z]of[[2,1,'spring',D1('pes2',1)],[2,7,'crate',D1('mysky',2)],[2,9,'spring',D1('pes2',2)],[3,5,'wind',D1('mysky',2)],[3,8,'gap',D1('pes2',1)],[4,3,'ghost',D1('mysky',2)],[4,8,'axes',D1('pes2',1)],[8,4,'spring',D1('mysky',3)],[8,9,'spring',D1('mysky',3)]]){const q=WORLDS[w-1].lv[i-1][1],j=q.findIndex(m=>m[0]==a);if(j>=0)q[j]=z}
 /* ---------- chování ---------- */
 const blesk=(x,y,z,f)=>PG(c,[x+.05*z,y-.22*z,x-.13*z,y+.04*z,x,y+.04*z,x-.04*z,y+.24*z,x+.13*z,y-.04*z,x+.01*z,y-.04*z],f);
