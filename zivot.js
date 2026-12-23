@@ -6,7 +6,10 @@ const mkNova=()=>({x:H.W*.72,d:-1,idle:1,sp:0,ph:0,sw:0,mw:0,h:0,f:'sed',t:0,T:4
 /* kočka jde k bodu; vrací true, když tam je */
 function mkJdi(m,x,v,dt){const D=x-m.x;if(Math.abs(D)<.1){m.sp=0;return true}m.d=Math.sign(D);m.x+=m.d*Math.min(Math.abs(D),v*dt);m.sp=v>3?5:2.6;m.ph=((m.ph||0)+dt*v*krokF(m.sp)/1.12)%1;m.idle=0;return false}
 function mkKrok(dt){if(!mickaJe()){H.mk=null;return}const m=H.mk=H.mk||mkNova();m.t+=dt;m.sw=Math.max(0,m.sw-dt);m.mw=Math.max(0,m.mw-dt);m.x=cl(m.x,.6,H.W-.6);if(H.edit){m.sp=0;return}
- const klid=()=>{m.f='sed';m.t=0;m.T=4+Math.random()*5;m.k=null;m.idle=.1},pr0=H.a?.f=='dela'&&DOM[H.a.k]?.[5]=='schov'||H.a?.f=='dela'&&DOM[H.a.k]?.[5]=='tunel';m.gr=true;
+ const klid=()=>{m.f='sed';m.t=0;m.T=4+Math.random()*5;m.k=null;m.idle=.1},pr0=H.a?.f=='dela'&&DOM[H.a.k]?.[5]=='schov'||H.a?.f=='dela'&&DOM[H.a.k]?.[5]=='tunel'||H.a?.f=='dela'&&/^(ji|skrab|hraj)$/.test(DOM[H.a.k]?.[5]);m.gr=true;
+ /* neplete se Mourkovi před nos, když jí nebo škrábe */
+ if(H.a?.k&&/^(ji|skrab|hraj)$/.test(DOM[H.a.k]?.[5])&&!H.ud&&!H.hl&&!(H.mis&&H.mis.s>0)&&!(m.f=='kP'&&m.z)){const X=(H.x+hx(H.a.k))/2;const D=Math.abs(m.x-X);if(D<3.2){m.h=Math.max(0,m.h-dt*4);if(m.f!='jen')m.f='sed';m.k=null;m.z=0;m.t=0;if(D<2.6||m.uh){const s=X<3.3?1:X>H.W-3.3?-1:m.x<X?-1:1;m.uh=!mkJdi(m,cl(X+s*2.9,.6,H.W-.6),2.4,dt)}else{m.sp=0;m.d=X>m.x?1:-1;m.idle=Math.min(5.4,(m.idle||0)+dt)}return}}
+
  if(H.hl?.k=='m'){m.sp=0;m.h=0;m.idle=H.hl.n>5?6.3+(m.t*.35%2.6):4.7;m.nz=4;m.f='sed';return}
  if(H.hl?.k=='h'){m.z=0;m.k=null;m.f='sed';m.t=0;m.h=Math.max(0,m.h-dt*4);const s=m.x<H.x?-1:1;if(Math.abs(m.x-H.x)<1.55){m.x=cl(m.x+s*2.4*dt,.6,H.W-.6);m.sp=2.6;m.d=s;m.ph=(m.ph+dt*2.4*krokF(2.6)/1.1)%1;m.idle=0}else{m.sp=0;m.d=-s;m.idle=4.7}return}
  if(H.ud){m.k=null;m.h=Math.max(0,m.h);honP(m,dt,-1);return}
