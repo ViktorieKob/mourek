@@ -77,7 +77,7 @@ function step(dt){T+=dt;const a=g.cat;g.time+=dt;
  for(const j of L.jets)if((g.time+j.ph)%3.4<1.7&&(g.time+j.ph)%3.4>.12&&ov(a,{x:j.x-.3,y:j.y-3.2,w:.6,h:3.2}))dead('Brr, voda! Počkej, až přestane stříkat.');
  if(g.die&&g.die<9)return;
  a.sw=Math.max(0,a.sw-dt);a.mw=Math.max(0,a.mw-dt);a.sq=Math.max(0,a.sq-dt*4);for(const b of g.box)if(b.sq)b.sq=Math.max(0,b.sq-dt*3);
- const gx=g.win?0:a.sn||inp.x,G=g.grab>=0?g.box[g.grab]:null,top=a.sv||(G?2.1:Math.abs(gx)>.7?5.3:2.7),tv=Math.abs(gx)<.2?0:Math.sign(gx)*top;a.vx+=(tv-a.vx)*Math.min(1,dt*(tv?12:18));if(Math.abs(a.vx)<.03)a.vx=0;if(tv&&!G)a.d=Math.sign(tv);a.push=0;
+ const gx=g.win?0:a.sn||inp.x,G=g.grab>=0?g.box[g.grab]:null,top=a.sv||(G?2.1:Math.abs(gx)>.7?5.3+1.3*cl(((a.be||0)-1.1)*2,0,1):2.7),tv=Math.abs(gx)<.2?0:Math.sign(gx)*top;a.vx+=(tv-a.vx)*Math.min(1,dt*(tv?12:18));if(Math.abs(a.vx)<.03)a.vx=0;if(tv&&!G)a.d=Math.sign(tv);a.push=0;
  const dx=a.vx*dt;if(G){a.push=1;const f=a.d*dx>0;const mvB=()=>{const q={...G,x:G.x+dx},o=hit(q,G);if(!o||o===a){G.x=q.x;return 1}return 0},mvA=()=>{const q={...a,x:a.x+dx},o=hit(q,a);if(!o||o===G){a.x=q.x;return 1}return 0};
    if(dx){if(f){if(mvB())mvA();else a.vx=0}else{if(mvA())mvB();else a.vx=0}}
    if(!a.gr||Math.abs(G.y+G.h-a.y-a.h)>.15||Math.abs(a.d>0?G.x-a.x-a.w:a.x-G.x-G.w)>.35)g.grab=-1}
