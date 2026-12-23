@@ -1,5 +1,5 @@
 /* SVĚT SMETIŠTĚ (vnitřní číslo 13, na mapě 12). Pět hádanek řešených pohybem, protivník Mýval Smeták, tři hlavolamy a schopnost Dupnutí. Rozhraní EXT jako v moves.js, ai jako ve schop.js. */
-const CIS=id=>String(id).replace(/^12-/,'T-').replace(/^13-/,'12-').replace(/^14-/,'13-'),CISW=w=>w>12?w-1:w,PORW=[1,2,3,4,5,6,7,8,9,10,11,13,14],PRED=w=>w==13?10:w-1;
+const CIS=id=>String(id).replace(/^12-/,'T-').replace(/^(1[3-9]|2\d)-/,(_,n)=>n-1+'-'),CISW=w=>w>12?w-1:w,PORW=[1,2,3,4,5,6,7,8,9,10,11,13,14],PRED=w=>w==13?10:w-1;
 SCH[13]=['dup','Dupnutí','Ve vzduchu klepni na Tlapku a Mourek dupne, až se zem zatřese. Rybičky z okolí k němu přiskáčou a otevřou se truhly se zlatou tlapkou.'];
 const smOff=a=>{a.tvar='';a.nj=false;delete a.sv;a.ro=0};
 /* ---------- mýval ---------- */

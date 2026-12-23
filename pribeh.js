@@ -80,3 +80,5 @@ function prSeznam(){const L0=PORW.filter(w=>PRBH[w]),m=L0.filter(umi);$('albh').
 /* ---------- mapa tajných koutů ---------- */
 MAPN[12]=[[.1,.8],[.24,.66],[.38,.8],[.52,.66],[.66,.8],[.8,.66],[.9,.45],[.72,.4],[.52,.36],[.3,.36]];
 function koutMapa(c,VW,VH,t){c.fillStyle=LG(c,0,0,0,VH,'#1a1030','#35205a','#5a3a6b');c.fillRect(0,0,VW,VH);for(let j=0;j<12;j++)for(let i=0;i<VW;i+=1.5)B(c,i+(j%2)*.75-.4,j*.85,1.4,.76,.05,(i*3+j)%4<1?'#ffffff0c':'#ffffff06');MAPN[12].forEach(([x,y],i)=>{const X=x*VW,Y=y*VH,o=S.test||pri('k'+(i+1));if(o)glow(X,Y,1.9,.5+.1*sin(t*2+i));or(c,X-.85,Y-1.15,1.7,1.95,.8,o?'#c98f00':'#3a2a52');B(c,X-.68,Y-.98,1.36,1.78,.66,o?'#ffd98a':'#241838')});for(let i=0;i<24;i++){const q=(t*.08+rnd(i))%1;E(c,rnd(i+5)*VW+sin(t+i)*.3,(1-q)*VH,.04,.04,'#ffe98a80')}}
+
+for(const w in NSV){BGP[w]=(k,W,t)=>{NSV[w].nebe(k,0,0,W,6.8,GY-.2,t);zem(k,W,...NSV[w].zem)};PRBH[w]=NSV[w].pribeh()}

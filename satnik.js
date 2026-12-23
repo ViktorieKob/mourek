@@ -132,7 +132,8 @@ ozvena:z=>{const n='bezny'+Math.floor(Math.random()*4);for(const[v,d]of[[.36,.32
 rodinka:z=>{z('kote0',.5,1,.22);z('kote2',.45,1.06,.5);return z('hluboky0',.65)},
 sbor:z=>{z('bezny1',.45,1.26,.02);z('bezny1',.4,1.5,.04);return z('bezny1',.6)}};
 /* [druh, [nové věci]]: stejný zápis jako v SHOP, navíc 8. políčko je číslo světa, ze kterého je dárek */
-const DAR=(k,n,w)=>[k,n,0,()=>w>98?count('done')>=allIds.length:count('done',w)>=10,w>98?'Dárek za celou hru':'Dárek za svět '+w,0,'',w];
+const DAR=(k,n,w)=>[k,n,0,()=>svHot(w),MEZ[w]?`Dárek za ${MEZ[w]} dohraných úrovní`:'Dárek za svět '+WORLDS[w-1].name,0,'',w];
+for(const[sl,k,n,w]of MEZV)SHOP.find(g=>g[0]==sl)[2].push(DAR(k,n,w));for(const w in NSV)for(const[sl,k,n]of NSV[w].veci)SHOP.find(g=>g[0]==sl)[2].push(DAR(k,n,+w));
 for(const[s,a]of Object.entries({
 fur:[['karamel','Karamelový',55],['levandule','Levandulový',75],['nebeska','Nebeský',85],['zebra','Zebří',140],['lisak','Lišák',160],['myval','Mýval',190],['cukrvata','Cukrová vata',230],['ametyst','Ametystový',320],['noc','Noční duha',420],['smaragd','Smaragdový',0,0,0,18],['diamant','Diamantový',0,0,0,30],DAR('pernik','Perníkový',8),DAR('vanocni','Vánoční lízátko',11)],
 eyes:[['zelene','Zelené',30],['tyrkys','Tyrkysové',45],['ruzove','Růžové',45],['rubin','Rubínové',65],['spiralky','Zamotané',130],['srdicka','Zamilované',160],['draci','Dračí',210],['duhove','Duhové',330],['zlateoci','Zlaté',0,0,0,5],DAR('hodinove','Hodinové',9)],
@@ -151,6 +152,7 @@ HAT.pruzkum=k=>{oe(k,.02,-.27,.42,.085,'#c9a05a');k.beginPath();k.moveTo(-.2,-.2
 HAT.sestra=k=>{ob(k,[-.26,-.26,.3,-.26,.38,-.52,.02,-.62,-.34,-.52],'#fff',.03);N(k,[-.27,-.32,.31,-.32],.05,'#ff9dbb');hrt(k,.02,-.46,.075)};BUD.knoflik=(k,t)=>{k.save();k.translate(0,.36+Math.abs(sin(t*3))*-.05);k.scale(.42,.42);plys(k,0,0,0,t,1);or(k,-.34,-1.72,.68,.2,.05,'#fff');B(k,-.05,-1.69,.1,.15,.01,'#e5484f');B(k,-.11,-1.645,.22,.06,.01,'#e5484f');k.restore()};
 HAT.viko=k=>{oe(k,.02,-.28,.36,.075,'#9aa6b8');k.beginPath();k.ellipse(.02,-.3,.29,.2,0,PI,0);k.closePath();k.lineWidth=.045;k.strokeStyle=OL;k.stroke();k.fillStyle='#c4d0de';k.fill();N(k,[-.05,-.5,-.05,-.57,.09,-.57,.09,-.5],.035,OL);N(k,[-.14,-.37,-.06,-.43],.03,'#fff');N(k,[-.2,-.31,.24,-.31],.02,'#8b98ab')};BUD.smetak=(k,t)=>{k.save();k.translate(0,.42);k.scale(.36,.36);k.translate(0,-Math.abs(sin(t*3))*.12);myvalK(k,t,{maly:1});k.restore()};
 const DARKY={1:['medaile','klubicko'],2:['slunecnice','kvetkridla'],3:['hvezdna','mesicocas'],4:['rytir','erb'],5:['kapitan','chobotnice'],6:['tykadla6','galaxie'],7:['usanka','lyze'],8:['dortik','pernik'],9:['budik','hodinove'],10:['rohy','drakkridla','kniha'],11:['vanocni','kaprbud'],12:['pruzkum','fira'],13:['viko','smetak'],14:['sestra','knoflik'],99:['mistr']},DRYB=150;
+for(const[,k,,w]of MEZV)DARKY[w]=[k];for(const w in NSV)DARKY[w]=NSV[w].veci.map(v=>v[1]);
 for(const w in DARKY)for(const k of DARKY[w])ITEM[k].w=+w;
 /* vzácnost: 0 běžná, 1 vzácná, 2 epická, 3 legendární */
 const VZAC=[['Běžná','#8fb0e8'],['Vzácná','#6fdc86'],['Epická','#cf8bff'],['Legendární','#ffcf3f']],vz=it=>it.z||it.w||it.p>=300?3:it.f?2:it.p>=150?2:it.p>=80?1:0;
@@ -158,4 +160,4 @@ const poradi=it=>it.w?3e4+it.w:it.z?2e4+it.z:it.f?1e4:it.p;SHOP.forEach(g=>g[2].
 ZLATE.splice(0,99,...Object.values(ITEM).filter(i=>i.z).sort((a,b)=>a.z-b.z));
 SETS.push(['Vánoční Mourek',{head:'santa',face:'vousy',back:'darek'}],['Sobík',{head:'sob',neck:'rolnicky',buddy:'snehulak'}],['Detektiv',{head:'detektiv',face:'lupa',neck:'klic'}],['Kovboj',{head:'kovboj',back:'kytara',tail:'vlajka'}],['Víla',{head:'venec',back:'vila',tail:'kvetocas'}],['Dráček',{eyes:'draci',back:'drakkridla',paws:'drapky'}],['Ledový král',{fur:'ledova',head:'ledkoruna',back:'krystal'}],['Ohnivák',{head:'ohkoruna',paws:'ohniboty',buddy:'ptakohnivak'}],['Duhový svět',{eyes:'duhove',back:'duhkridla',trail:'duha'}],['Zpěvák',{face:'hvezdbryle',neck:'mikrofon',voice:'opera'}]);
 /* dárky */
-const svHot=w=>w>98?count('done')>=allIds.length:count('done',w)>=10,darCeka=w=>svHot(w)&&DARKY[w].some(k=>!S.own.includes(k)),darku=()=>Object.keys(DARKY).filter(w=>darCeka(+w)).map(Number);
+const svHot=w=>MEZ[w]?count('done')>=MEZ[w]:count('done',w)>=10,darCeka=w=>svHot(w)&&DARKY[w].some(k=>!S.own.includes(k)),darku=()=>Object.keys(DARKY).filter(w=>darCeka(+w)).map(Number);
