@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Mourek: Noc v domě</title>
+<meta name="claude:search" content="Mourek je česká 2D plošinovka na šířku s logickými hádankami. Hráč vede kocoura domem a zahradou, na mapě světů odemyká úrovně, tahá krabice, přepíná páky, hraje pexeso, nastavuje hodiny a sbírá rybičky, klubka a zvonečky. Má profil, odznaky, šatník a ukládání postupu k účtu. Skákačka, puzzle platformer.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="description" content="Mourek: česká plošinovka s kocourem a hádankami."><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mourek"><meta name="theme-color" content="#0d0719"><link rel="icon" href="ikona.png"><link rel="apple-touch-icon" href="ikona.png"><link rel="manifest" href="hra.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@700;800&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff1d6;--or:#ff9a3d;--dk:#1b1030;--pl:#3a2358;--pn:#2a1844}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#0d0719;color:var(--ink);font:700 16px/1.3 Nunito,system-ui,sans-serif}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;font-weight:800;color:inherit;border:0;cursor:pointer;min-height:44px;border-radius:14px;background:var(--pl);touch-action:manipulation}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}button:disabled{opacity:.5;cursor:default}
+#stage{position:fixed;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#0d0719}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}h1,h2,h3{font:800 34px/1.05 "Baloo 2",Nunito,sans-serif;margin:0}h2{font-size:26px}h3{font-size:19px}p{margin:0}
+.go{background:var(--or);color:#331303}
+/* hra */
+#play,#play button{touch-action:none}
+#zone{position:absolute;left:0;top:50px;bottom:0;width:46%;touch-action:none}
+#base{position:absolute;width:116px;height:116px;border-radius:50%;background:#1b103066;border:3px solid #fff1d666;transform:translate(-50%,-50%);left:92px;top:calc(100% - 88px);pointer-events:none}
+#knob{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#fff1d6cc}
+#acts{position:absolute;right:14px;bottom:12px;width:226px;height:186px;pointer-events:none}
+#acts button{position:absolute;border-radius:50%;width:62px;height:62px;padding:0;background:#1b103090;border:3px solid #fff1d688;font-size:13px;line-height:1;display:grid;place-content:center;justify-items:center;gap:1px;pointer-events:auto}
+#acts svg{width:25px;height:25px}
+#acts #bj{width:86px;height:86px;right:0;bottom:0;background:#ff9a3dcc;color:#331303;border-color:#ffd9a8;font-size:15px}#bj svg{width:32px;height:32px}
+#bp{right:94px;bottom:0}#bg{right:76px;bottom:70px}#bm{right:4px;bottom:96px}
+#acts button.on{transform:scale(.9);background:#fff1d6cc;color:#331303}
+#acts button.can{border-color:#ffd23f;background:#8a5a00e0;box-shadow:0 0 0 5px #ffd23f55}
+#hud{position:absolute;left:12px;right:12px;top:8px;display:flex;align-items:center;gap:8px;pointer-events:none}
+#hud button{pointer-events:auto;width:44px;height:44px;padding:0;background:#1b1030b3;flex:none;font-size:20px}
+.cnt{display:flex;gap:12px;background:#1b1030b3;border-radius:14px;padding:6px 12px;align-items:center;flex:none}.cnt span{display:flex;align-items:center;gap:4px}.cnt svg{width:22px;height:22px}
+#say{margin:0 auto;background:#fff1d6;color:#331303;border-radius:14px;padding:7px 14px;font-size:15px;line-height:1.25;max-width:430px;transition:opacity .3s}#say.off{opacity:0}
+/* hlavolamy */
+#pan{background:#22123a;display:grid;grid-template-columns:minmax(0,1fr) 230px;grid-template-rows:minmax(0,1fr);gap:14px;padding:12px}
+#pb{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;min-height:0;touch-action:none}#pb>svg{flex:1 1 0;min-height:0;width:100%;display:block;font-family:Nunito,sans-serif}#pb [data-a]{cursor:pointer}#pb p{font-size:15px;line-height:1.25;text-align:center}#pb button{padding:0 18px;flex:none}#pb [aria-pressed=true]{background:#ffd23f;color:#331303}#pb .row{width:100%;max-width:460px;flex:none}
+#pbg{position:absolute;inset:0;width:100%;height:100%}#pb,#pan aside{position:relative}#pb>svg{filter:drop-shadow(0 4px 6px #0006)}.lab{background:#fff7dc;color:#3a2119;border-radius:10px;padding:6px 12px}#pan aside{display:flex;flex-direction:column;gap:8px;overflow-y:auto;background:#fff7dc;color:#3a2119;border-radius:12px;padding:12px;box-shadow:0 0 0 3px #8a5230,0 6px 0 3px #0005}#pan aside h2{color:#8a2f1a}#pan aside button{background:#e9d3a8;color:#3a2119}#pan aside #px{grid-column:1/-1;background:#ff9a3d}#how{position:absolute;inset:0;z-index:3;background:#0d0719a0;display:grid;place-items:center;padding:12px}#how>div{background:#fff7dc;color:#3a2119;border-radius:18px;padding:16px 20px;width:min(560px,100%);max-height:100%;overflow-y:auto;box-shadow:0 0 0 5px #8a5230;display:grid;gap:10px}#how h2{color:#8a2f1a}#how ol{margin:0;padding-left:22px;display:grid;gap:7px;line-height:1.3}#pt{font-size:15px;line-height:1.25}#pm{font-size:15px;line-height:1.25;color:#a3280f;flex:1}#pan aside .row{grid-template-columns:1fr 1fr}#pan aside button{font-size:15px;padding:0 6px}
+/* obrazovky */
+.scr{position:absolute;inset:0}
+#title{background:linear-gradient(270deg,#0d0719e6 0,#0d071999 48%,#0d071900 75%);display:grid;place-items:center end;padding:0 max(24px,5%) 0 0}
+#title div{width:320px;display:grid;gap:10px}#title h1{font-size:46px}#title .r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:auto}
+.top{position:absolute;left:12px;right:12px;top:8px;display:flex;align-items:center;gap:8px}.top button{padding:0 14px;background:#1b1030d0}.top h2{text-shadow:0 2px 0 #0d0719;white-space:nowrap}.top .sp{flex:1}
+.node{position:absolute;width:52px;height:52px;margin:-26px;border-radius:50%;padding:0;background:#fff1d6;color:#331303;border:4px solid #331303;font:800 20px/1 "Baloo 2",sans-serif}
+.node.done{background:var(--or)}.node.lock{background:#5b5170;color:#cfc4e0;border-color:#241636}.node.now{box-shadow:0 0 0 6px #ffd23f}
+.node.new::after{content:"nové";position:absolute;right:-20px;top:-12px;background:#e5483f;color:#fff;font:800 13px/18px Nunito,sans-serif;border-radius:9px;padding:0 6px}
+.node i{position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);display:flex;gap:1px}.node i svg{width:15px;height:15px}
+.arr{position:absolute;top:50%;width:46px;height:60px;margin-top:-30px;padding:0;background:#1b1030d0;font-size:24px}#wl{left:8px}#wr{right:8px}
+#wsay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#1b1030e8;border-radius:18px;padding:16px 22px;text-align:center;max-width:380px;display:grid;gap:6px}
+.ov{position:absolute;inset:0;display:grid;place-items:center;background:#0d0719b8;padding:10px;overflow:auto}
+.pan{background:var(--pn);border-radius:22px;padding:14px 18px;width:min(460px,100%);display:grid;gap:10px;box-shadow:0 0 0 4px var(--or)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.med{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;font-size:14px;line-height:1.2}.med svg{width:44px;height:44px;display:block;margin:0 auto 2px}.med .on svg{animation:pop .5s backwards}.med div:nth-child(2) svg{animation-delay:.25s}.med div:nth-child(3) svg{animation-delay:.5s}
+@keyframes pop{0%{transform:scale(0) rotate(-40deg)}70%{transform:scale(1.25)}}
+.page{background:#22123a;display:grid;grid-template-columns:minmax(150px,30%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);overflow:hidden}.page>*{max-height:100%}
+.page aside{background:linear-gradient(#8a4f6b,#5c3560);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:56px 10px 12px;text-align:center;gap:4px}.port{position:relative;width:100%;flex:1 1 0;min-height:0;overflow:hidden}.port canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}#buy{width:100%}
+.body{overflow-y:auto;padding:60px 18px 18px;display:grid;gap:12px;align-content:start;-webkit-overflow-scrolling:touch}
+.bar{height:12px;border-radius:6px;background:#ffffff26;overflow:hidden}.bar b{display:block;height:100%;background:var(--or)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 12px}.stats b{display:block;font:800 24px/1.1 "Baloo 2",sans-serif}.stats span{font-size:14px}
+.bad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.bad div{display:flex;gap:8px;align-items:center;font-size:14px;line-height:1.15;opacity:.5}.bad div.on{opacity:1}.bad svg{width:36px;height:36px;flex:none}.bad small{display:block;font-size:13px;font-weight:700;opacity:.85}
+.tabs{position:absolute;left:max(150px,30%);right:0;top:56px;display:flex;gap:6px;overflow-x:auto;padding:4px 14px 6px;scrollbar-width:none;background:#22123a}.tabs button{flex:none;padding:0 13px;font-size:14px;min-height:40px}.tabs [aria-pressed=true]{background:var(--or);color:#331303}#shop .body{padding-top:112px}#shop .items canvas{width:100%;height:62px;display:block;pointer-events:none}#shop .items button{padding:4px 4px 6px;border:3px solid transparent}#shop .items .t1{background:#33456b}#shop .items .t2{background:#5b3a86}#shop .items .t3{background:#8a5a14}#shop .items .rw{background:#2f6b4a}#shop .items [aria-pressed=true]{border-color:#ffd23f;color:#fff}#shop .items .try{border-style:dashed}.set{display:flex;align-items:center;gap:12px;background:#33205a;border-radius:14px;padding:8px 12px}.set canvas{width:86px;height:74px;flex:none}.set div{flex:1;font-size:14px;line-height:1.3}.set b{font-size:17px}.set button{padding:0 14px}#sinfo{font-size:14px}
+.items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.items button{font-size:14px;line-height:1.15;padding:7px 4px;min-height:56px}.items small{display:flex;justify-content:center;align-items:center;gap:3px;font-size:13px}.items svg{width:16px;height:16px}.items [aria-pressed=true]{background:var(--or);color:#331303}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="stage">
+<canvas id="cv" role="img" aria-label="Kocour Mourek"></canvas>
+<section class="scr" id="title"><div><h1>Mourek</h1><p id="tsub"></p><button class="go" id="start">Hrát</button><div class="r"><button id="tmap">Mapa</button><button id="tprof">Profil</button><button id="tshop">Šatník</button></div><p id="tsave" style="font-size:14px"></p><button id="tucet" hidden style="font-size:15px"></button><div class="r" id="tkod" hidden style="grid-template-columns:repeat(2,minmax(0,1fr))"><button id="tk1" style="font-size:14px">Uložit kód</button><button id="tk2" style="font-size:14px">Mám kód</button></div></div></section>
+<section class="scr" id="map" hidden><div id="nodes"></div><button class="arr" id="wl" aria-label="Předchozí svět">◀</button><button class="arr" id="wr" aria-label="Další svět">▶</button><div id="wsay" hidden><h2 id="wt"></h2><p id="wp"></p></div><div class="top"><button id="mhome">Domů</button><h2 id="wname"></h2><span class="sp"></span><div class="cnt wal"></div><button id="mprof">Profil</button><button id="mshop">Šatník</button></div></section>
+<section class="scr page" id="prof" hidden><aside><div class="port"><canvas id="pc1"></canvas></div><h3 id="pname"></h3><p id="prank"></p></aside><div class="body"><div><div class="bar"><b id="pbar"></b></div><p id="pnext" style="font-size:14px;margin-top:4px"></p></div><div class="stats" id="pst"></div><h3>Odznaky</h3><div class="bad" id="pbad"></div><button id="ptest" style="font-size:14px"></button><p id="psave" style="font-size:14px"></p><button id="pcode" style="font-size:14px">Kód postupu</button><div id="pbox" hidden><p id="pinfo" style="font-size:14px;margin:6px 0"></p><textarea id="ptxt" rows="2" spellcheck="false" autocomplete="off" aria-label="Kód postupu" style="width:100%;font:14px monospace;border-radius:10px;padding:8px;border:0;background:#fff7dc;color:#331303;user-select:text;-webkit-user-select:text"></textarea><div class="row" style="margin-top:6px"><button id="pcopy" style="font-size:14px">Kopírovat</button><button id="pload" style="font-size:14px">Načíst kód</button></div></div></div><div class="top"><button class="back">Zpět</button><h2>Profil</h2></div></section>
+<section class="scr page" id="shop" hidden><aside><div class="port"><canvas id="pc2"></canvas></div><p id="smsg"></p><button class="go" id="buy" hidden></button></aside><div class="body" id="sitems"></div><div class="tabs" id="stabs"></div><div class="top"><button class="back">Zpět</button><h2>Šatník</h2><span class="sp"></span><div class="cnt wal"></div></div></section>
+<div id="play" hidden>
+<div id="zone"><div id="base"><div id="knob"></div></div></div>
+<div id="acts">
+<button id="bm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"><path d="M4 9v6h3l5 4V5L7 9z" fill="currentColor"/><path d="M16 9q2 3 0 6M19 6q4 6 0 12"/></svg>Mňau</button>
+<button id="bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM2 14h5M2 14l3-3M2 14l3 3"/></svg>Chytit</button>
+<button id="bp"><svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="16" rx="5.500" ry="4.500"/><circle cx="4.500" cy="11" r="2.300"/><circle cx="9.300" cy="6.500" r="2.500"/><circle cx="14.700" cy="6.500" r="2.500"/><circle cx="19.500" cy="11" r="2.300"/></svg>Tlapka</button>
+<button id="bj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l7-7 7 7M12 6v14"/></svg>Skok</button>
+</div>
+<div id="hud"><button id="pause" aria-label="Pauza">II</button><button id="hint" aria-label="Poradit">?</button><div class="cnt" id="cnt"></div><p id="say" class="off" aria-live="polite"></p></div>
+</div>
+<section class="scr" id="pan" hidden><canvas id="pbg"></canvas><div id="how" hidden><div><h2 id="hn"></h2><ol id="hl"></ol><button class="go" id="hx">Rozumím, jdu na to</button></div></div><div id="pb"></div><aside><h2 id="pn"></h2><p id="pt"></p><p id="pm" aria-live="polite"></p><div class="row"><button id="pi">Jak na to</button><button id="ph">Poradit</button><button id="ps">Další krok</button><button id="pr">Znovu</button><button id="px" class="go">Zavřít</button></div></aside></section>
+<div class="ov" id="dlg" hidden><div class="pan"><h2 id="dh"></h2><p id="dp"></p><div class="med" id="dm"></div><div class="row" id="db"></div></div></div>
+</div>
+<script src="levels.js"></script><script src="moves.js"></script><script src="kouzla.js"></script><script src="art.js"></script><script src="wear.js"></script><script src="scenes.js"></script><script src="boards.js"></script><script src="panels.js"></script><script src="props.js"></script><script src="looks.js"></script><script src="castle.js"></script><script src="sea.js"></script><script src="save.js"></script><script src="nastaveni.js"></script><script src="ucet.js"></script><script src="voice.js"></script><script src="game.js"></script>
+</body></html>
