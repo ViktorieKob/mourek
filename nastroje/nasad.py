@@ -8,4 +8,4 @@ k='<link rel="stylesheet" href="https://fonts';assert h.count(k)==1;h=h.replace(
 def v(m):
     f=m[1];shutil.copy(z/f,w/f);return f'src="{f}?v={hashlib.sha256((w/f).read_bytes()).hexdigest()[:8]}"'
 h,n=re.subn(r'src="([a-z]+\.js)"',v,h);assert n>=17
-(w/'index.html').write_text(h);print(n,'skriptů')
+(w/"voice.js").unlink(missing_ok=True);(w/"index.html").write_text(h);print(n,'skriptů')
