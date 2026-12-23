@@ -73,7 +73,7 @@ function step(dt){T+=dt;const a=g.cat;g.time+=dt;
  g.tl.forEach((q,i)=>{if(!q.t)return;q.t+=dt;if(q.t>.6&&!q.off){q.off=1;const s=L.tiles[i];puff(s.x+s.w/2,s.y+.2,7,'#b0565a',3,.6);zv('zed',.35,1.3)}if(q.t>3.2){q.t=0;q.off=0}});
  L.movers.forEach((m,i)=>{const q=g.mv[i],x=m.c+m.a*Math.sin(g.time*1.1+m.ph-1.5708),d=x-q.x;for(const e of[a,...g.box])if(Math.abs(e.y+e.h-m.y)<.06&&e.x+e.w>q.x-m.w/2+.05&&e.x<q.x+m.w/2-.05&&e.vy>=0){const n={x:e.x+d,y:e.y-.01,w:e.w,h:e.h};if(!hit(n,e))e.x+=d}q.x=x});
  g.bl=0;for(const w of L.winds)if((g.time+w.ph)%5<2.4&&(g.time+w.ph)%5>.1&&cx0>w.l&&cx0<w.r&&a.y<w.y&&a.y>w.y-8&&!g.win){const n={...a,x:a.x+w.d*2.6*dt};if(!hit(n,a))a.x=n.x;g.bl=w.d}
- for(const[hx,hw,f]of L.holes)if(cx0>hx&&cx0<hx+hw&&a.y+a.h>8*f+8.75&&a.y+a.h<8*f+(hw>3?9.3:10)&&hw!=3)dead('Hop! Ještě že má kočka víc životů. Zkus to znovu.');
+ for(const[hx,hw,f]of L.holes)if(cx0>hx&&cx0<hx+hw&&a.y+a.h>8*f+8.75&&a.y+a.h<8*f+(hw>3?9.3:10)&&hw!=3&&!(typeof oblacek=='function'&&oblacek(a,hx,hw,f)))dead('Hop! Ještě že má kočka víc životů. Zkus to znovu.');
  for(const j of L.jets)if((g.time+j.ph)%3.4<1.7&&(g.time+j.ph)%3.4>.12&&ov(a,{x:j.x-.3,y:j.y-3.2,w:.6,h:3.2}))dead('Brr, voda! Počkej, až přestane stříkat.');
  if(g.die&&g.die<9)return;
  a.sw=Math.max(0,a.sw-dt);a.mw=Math.max(0,a.mw-dt);a.sq=Math.max(0,a.sq-dt*4);for(const b of g.box)if(b.sq)b.sq=Math.max(0,b.sq-dt*3);
