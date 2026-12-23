@@ -87,7 +87,7 @@ const FIN0=FINALE;FINALE=function(){const L=FIN0();L.vacs=[L.vacs[0]];L.sol.push
 /* ZÁVĚR ÚROVNĚ: pokaždé trochu jiné kočičí chování. w je čas od příchodu, vrací polohu a postoj. */
 const KON_T=5.2;
 function zaver(w,xm){const v=(L.w*3+ +L.id.split('-')[1])%8,D0=pelW(),hb=D0?D0[6]*.9:.32,bx=D0?D0[7]*.9:0,E1=q=>cl(q,0,1),lie=q=>({y:hb,x:bx,idle:q<1.1?36+q:46+q}),zv1=(q,n)=>({y:hb,x:bx,idle:5.5+E1(q)*4.55,nz:n}),up=q=>{const k=E1(q/.3);return{y:hb*k+sin(k*PI)*.35,x:bx*k,idle:0,gr:k>=1}};
- if(v==1){const X=xm-.75;if(w<.7)return{x:X*w/.7,y:0,sp:3,ph:w*2,d:1};if(w<3)return{x:X,y:0,d:1,r:.16+.05*sin(w*13),mw:.2+.2*sin(w*13),srd:w>2.4,jidlo:1};if(w<3.5)return{x:X*(1-(w-3)/.5),y:0,sp:3,ph:w*2,d:-1};return w<3.8?up(w-3.5):lie(w-3.8)}
+ if(v==1){const X=xm-.75;if(w<.7)return{x:X*w/.7,y:0,sp:3,ph:w*2,d:1};if(w<3)return{x:X-.1,y:0,d:1,P:{ji:cl((w-.7)*4,0,1)*cl((3-w)*4,0,1)},srd:w>2.4};if(w<3.5)return{x:X*(1-(w-3)/.5),y:0,sp:3,ph:w*2,d:-1};return w<3.8?up(w-3.5):lie(w-3.8)}
  if(v==2){if(w<2.9){const q=w*2.3;return{x:sin(q)*.45,y:0,sp:1.6,ph:w*1.1,d:cos(q)>0?1:-1,r:.13*(cos(q)>0?1:-1)*Math.abs(sin(q*2)),srd:1}}return w<3.2?up(w-2.9):lie(w-3.2)}
  if(w<.3)return up(w);const q=w-.3;
  if(v==3)return q<3?zv1(q/3,4):lie(q-3);
