@@ -19,9 +19,9 @@ const hasSet=s=>Object.values(s[1]).every(k=>S.own.includes(k)),wearsSet=w=>SETS
 const ITEM={};SHOP.forEach(g=>g[2].forEach(i=>ITEM[i[0]]={k:i[0],n:i[1],p:i[2],f:i[3],r:i[4],z:i[5],d:i[6],s:g[0]}));
 const ZLATE=Object.values(ITEM).filter(i=>i.z).sort((a,b)=>a.z-b.z);
 /* zlatá rybka: jedna za každou úroveň dokončenou bez ztráty života */
-const zlata=()=>Object.values(S.lv).filter(l=>l.z).length,zlatych=()=>Math.max(0,zlata()-S.own.reduce((a,k)=>a+(ITEM[k]?.z||0),0)-domZl()),zivMax=()=>S.wear.neck=='amulet'?10:9;
+const zlata=()=>Object.values(S.lv).filter(l=>l.z).length,zlatych=()=>Math.max(0,zlata()-S.own.reduce((a,k)=>a+(ITEM[k]?.z||0),0)-domZl()),zivMax=()=>9+(S.wear.neck=='amulet'?1:0)+(umi(8)?1:0);
 /* příjem: rybičky, tlapky, odznaky, hotové sady a opakování úrovní */
-const income=()=>count('fish')+medCount()*5+BADGE.filter(b=>b[2]()).length*15+SETS.filter(hasSet).length*40+(S.st.rep||0)*15+zlata()*10+Object.keys(DARKY).filter(w=>svHot(+w)).length*DRYB+(S.st.mys||0)*MYSR+(S.fot||[]).length*15;
+const income=()=>count('fish')+medCount()*5+BADGE.filter(b=>b[2]()).length*15+SETS.filter(hasSet).length*40+(S.st.rep||0)*15+zlata()*10+Object.keys(DARKY).filter(w=>svHot(+w)).length*DRYB+(S.st.mys||0)*MYSR+(S.fot||[]).length*15+Math.min(50,Math.floor((S.st.hon||0)/100))*10;
 const paidFor=k=>S.gift.includes(k)?0:S.paid?.[k]??OLDP[k]??ITEM[k]?.p??0;
 const wallet=()=>Math.max(0,income()-S.own.reduce((a,k)=>a+paidFor(k),0)-domCena());
 const RB=['#ff5a6d','#ff9a3d','#ffd23f','#5fcf6a','#4aa8ff','#b77bff'],OL='#1b1030';
