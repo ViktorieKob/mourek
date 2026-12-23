@@ -221,7 +221,7 @@ const copyCode=async()=>{const v=mkCode();try{await navigator.clipboard.writeTex
 $('pcopy').onclick=async()=>{const ok=await copyCode();if(!ok){$('ptxt').value=mkCode();$('ptxt').focus();$('ptxt').select()}$('pinfo').textContent=ok?CPOK:'Kód je označený, zkopíruj ho podržením prstu.'};
 $('tk1').onclick=async()=>{if(await copyCode())$('tsave').textContent=CPOK;else openCode('Kód podrž prstem a zkopíruj.',mkCode())};$('tk2').onclick=()=>openCode('Sem vlož svůj uložený kód a dej Načíst kód.','');
 $('pload').onclick=()=>{const o=rdCode($('ptxt').value);if(!o){$('pinfo').textContent='Tenhle kód nejde přečíst. Zkontroluj, že je celý.';return}S=merge(S,o);save(true);profUI();$('pinfo').textContent='Hotovo! Postup z kódu je načtený, nic z tohohle zařízení se neztratilo.'};
-$('tucet').onclick=()=>ucet();$('ptest').onclick=()=>{S.test=!S.test;save(true);profUI()};
+$('tucet').onclick=()=>ucet();$('ptest').onclick=()=>{S.test=!S.test;if(WEB)lset('mourek-zk',S.test);save(true);profUI()};
 $('wl').onclick=()=>{world--;mapUI()};$('wr').onclick=()=>{world++;mapUI()};$('nodes').onclick=e=>{const b=e.target.closest('button');if(b)card(+b.dataset.i)};
 $('pause').onclick=pause;$('hint').onclick=()=>{if(cur>=0&&L.rooms[cur].hint){S.st.hint++;say(L.rooms[cur].hint,11)}};
 /* ---------- hlavolamy ---------- */
