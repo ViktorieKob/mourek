@@ -1,3 +1,3 @@
-/* Nastavení účtů pro web. Oba údaje jsou veřejné, přístup k datům hlídají pravidla databáze (firestore.rules).
-   Dokud je apiKey prázdný, hra běží bez přihlašování. */
-const UCET={apiKey:'',projekt:''};
+/* Nastavení účtů pro web (Supabase). Oba údaje jsou veřejné, k datům se dá dostat jen přes funkce v supabase/ucty.sql.
+   Dokud jsou prázdné, hra běží bez přihlašování. */
+const UCET={url:'',klic:''};
