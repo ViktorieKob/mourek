@@ -2,7 +2,9 @@
 const mickaJe=()=>umi(3),micW=()=>({...MICW,...(S.mic||{})}),FIRA='#e5484f';
 const KZ={x:0,y:0,w:.84,h:.85,vx:0,vy:0,d:1,gr:true,idle:.1,sq:0,sw:0,mw:0,push:0,sp:0,ph:0},GY=5;
 const P1=(q,a=0,b=1)=>cl((q-a)/(b-a),0,1),PE=q=>q*q*(3-2*q);
-const kc=(k,x,y,o={},w=S.wear,z=1)=>{k.save();if(o.gr!==false)E(k,x,y,.5*z,.06,'#00000035');k.translate(x,y);k.scale(z,z);drawCat(k,{...KZ,...o},{wear:{...w,trail:0}});k.restore()},
+/* kočka ve scénce: krok se řídí tím, jak rychle se po obraze opravdu pohybuje, aby neklouzala */
+const KCM={T:0,i:0,p:[]},kcKrok=(x,o,z)=>{if(KCM.T!=T){KCM.dt=T-KCM.T;KCM.T=T;KCM.i=0}const m=KCM.p[KCM.i]=KCM.p[KCM.i]||{x,ph:0,sp:0};KCM.i++;const v=KCM.dt>0&&KCM.dt<.2?Math.abs(x-m.x)/KCM.dt/z:0;m.x=x;if(!(o.sp>0)||v<.2||v>12)return o;m.sp=lerp(m.sp||v,Math.min(5.6,v),.2);m.ph=(m.ph+v*KCM.dt*krokF(m.sp))%1;return{...o,sp:m.sp,ph:m.ph}};
+const kc=(k,x,y,o={},w=S.wear,z=1)=>{o=kcKrok(x,o,z);k.save();if(o.gr!==false)E(k,x,y,.5*z,.06,'#00000035');k.translate(x,y);k.scale(z,z);drawCat(k,{...KZ,...o},{wear:{...w,trail:0}});k.restore()},
  mkc=(k,x,y,o,z)=>kc(k,x,y,o,micW(),z),jde=(t,v=1)=>({sp:2.6*v,ph:t*1.5*v%1,idle:0});
 const klb=(k,x,y,r=.34,a=0)=>{E(k,x,y+.02,r*.9,.05,'#00000035');k.save();k.translate(x,y-r);oe(k,0,0,r,r,'#e5484f');k.rotate(a);for(let i=0;i<3;i++){k.rotate(PI/3);k.beginPath();k.ellipse(0,0,r*.88,r*.32,0,0,7);k.lineWidth=r*.09;k.strokeStyle='#a8202f';k.stroke()}star(k,0,0,r*.42,'#ffd23f');k.restore()},
  fir=(k,x,y,d=1,run=0,z=1,s=FIRA)=>{E(k,x,y,.35*z,.05,'#00000030');mouse(k,x,y,z,d,run,s)},nit=(k,p)=>{N(k,p,.07,'#7a1426',1);N(k,p,.04,'#ff6d7a',1)},

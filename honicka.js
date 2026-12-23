@@ -42,7 +42,7 @@ function honKrok(dt){const h=ho;h.t+=dt;h.mt-=dt;h.ne=Math.max(0,h.ne-dt);h.sq=M
  /* ořechy, které Fířa hází za sebe */
  const X=h.x+h.D;if(h.x>180&&(h.hod-=dt)<0){h.hod=6+Math.random()*7-3*cl(h.x/900,0,1);if(h.D<17&&h.D>7&&honY(X)!=null){(h.O=h.O||[]).push({x:X-.5,y:h.fy-.9,vy:-3,r:0});zv('plop',.3,1.5);honPrvni('orech','Fířa hází ořechy! Přeskakuj je.')}}
  for(const o of h.O||[]){o.vy+=22*dt;o.y+=o.vy*dt;o.x-=dt*1.6;o.r-=dt*6;const y=honY(o.x);if(y!=null&&o.y>y-.26&&o.y<y+.4){o.y=y-.26;o.vy=o.vy>3?-o.vy*.35:0}if(h.P.some(p=>!p.pr&&Math.abs(p.x-o.x)<p.w/2+1.7)||h.N.some(n=>Math.abs(n.x-o.x)<1.6)||h.S.some(s=>Math.abs(s.x-o.x)<h.v*.32||Math.abs(s.x+s.w-o.x)<1.2)||h.B.some(b=>!b.u&&Math.abs(b.x-o.x)<4.5)){o.z=1;honFx(o.x,o.y,'#a8703a',7)}if(!o.z&&Math.abs(o.x-h.x)<.5&&h.y>o.y-.2&&h.y<o.y+1.1){o.z=1;honFx(o.x,o.y,'#a8703a',10);honAu('Ořech!')}}h.O=(h.O||[]).filter(o=>!o.z&&o.y<11&&o.x>h.x-6);
- h.ph=(h.ph+dt*(1.6+h.v*.14))%1;const fy=honY(X)??honY(X+1.2)??honY(X-1.2)??HG,sk=honY(X)==null||h.P.some(p=>Math.abs(p.x-X)<1.1);h.fy=lerp(h.fy,fy-(sk?1.5:0),Math.min(1,dt*9));h.st.unshift([h.x,h.y]);if(h.st.length>60)h.st.pop();
+ h.ph=(h.ph+dt*Math.min(4.6,h.v*krokF(5.3)))%1;const fy=honY(X)??honY(X+1.2)??honY(X-1.2)??HG,sk=honY(X)==null||h.P.some(p=>Math.abs(p.x-X)<1.1);h.fy=lerp(h.fy,fy-(sk?1.5:0),Math.min(1,dt*9));h.st.unshift([h.x,h.y]);if(h.st.length>60)h.st.pop();
  $('hsk').innerHTML=`<span>${IC.srdce}${h.ziv}</span><span>${IC.fish}${h.ryb}</span><span>${h.m} m</span>`}
 /* ---------- kreslení: každých 320 metrů jiné počasí ---------- */
 const HSTR=['#a8434c','#6a549c','#3f7694','#8a6a3f','#4f8a72'],HZON=[
