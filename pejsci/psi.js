@@ -1,6 +1,9 @@
 /* DŽEJNA A MEGGIE: kreslicí pomůcky a obě psí hrdinky. Všechno je kreslené v jednotkách, tlapky v bodě y = 0, hlava doprava. */
 const PI=Math.PI,sin=Math.sin,cos=Math.cos,abs=Math.abs,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t,hl=(a,b,x)=>{const u=cl((x-a)/(b-a),0,1);return u*u*(3-2*u)},rnd=n=>{const s=sin(n*127.1)*43758.5453;return s-Math.floor(s)},SEQ=(n,f)=>Array.from({length:n},(_,i)=>f?f(i):i);
 let T=0;const OB='#3b2618';
+/* měkké světlo: v krajině mají věci obrys v tmavším odstínu své barvy a jemný přechod, postavy si nechávají tmavou linku */
+let JEM=0;const TMc={},HEX=f=>typeof f=='string'&&f[0]=='#'?(f.length<6?[1,2,3].map(i=>parseInt(f[i]+f[i],16)):[1,3,5].map(i=>parseInt(f.slice(i,i+2),16))):null,MIX=(a,b,q)=>{const x=HEX(a),y=HEX(b);return x&&y?'#'+x.map((v,i)=>Math.round(v+(y[i]-v)*q).toString(16).padStart(2,'0')).join(''):a},TMO=f=>TMc[f]||(TMc[f]=HEX(f)?MIX(f,'#2a1430',.62):OB),SVE={},SVET2=f=>SVE[f]||(SVE[f]=[MIX(f,'#fff4d8',.2),f,MIX(f,'#3a1c40',.2)]),
+OBO=(o,f)=>JEM&&o===OB?TMO(f):o,PLN=(k,f,y,h)=>JEM&&h>.34&&typeof f=='string'&&f.length==7?GR(k,0,y,0,y+h,...SVET2(f)):f;
 const E=(k,x,y,a,b,f,r=0)=>{k.beginPath();k.ellipse(x,y,Math.max(0,a),Math.max(0,b),r,0,7);k.fillStyle=f;k.fill()},
 B=(k,x,y,w,h,r,f)=>{k.beginPath();r?k.roundRect(x,y,w,h,r):k.rect(x,y,w,h);k.fillStyle=f;k.fill()},
 /* čára; s=1 zakulacená přes dvojice [řídicí bod, bod] */
@@ -8,10 +11,10 @@ C=(k,p,w,f,s)=>{k.beginPath();k.moveTo(p[0],p[1]);if(s)for(let i=2;i<p.length;i+
 PG=(k,p,f)=>{k.beginPath();k.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=2)k.lineTo(p[i],p[i+1]);k.closePath();k.fillStyle=f;k.fill()},
 /* hladký uzavřený tvar přes body */
 OBL=(k,p)=>{const n=p.length/2,g=i=>[p[((i+n)%n)*2],p[((i+n)%n)*2+1]];k.beginPath();const a=g(0);k.moveTo(a[0],a[1]);for(let i=0;i<n;i++){const p0=g(i-1),p1=g(i),p2=g(i+1),p3=g(i+2);k.bezierCurveTo(p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6,p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6,p2[0],p2[1])}k.closePath()},
-TV=(k,p,f,w=.045,o=OB)=>{OBL(k,p);if(w){k.lineWidth=w;k.strokeStyle=o;k.lineJoin='round';k.stroke()}k.fillStyle=f;k.fill()},
-EO=(k,x,y,a,b,f,r=0,w=.045,o=OB)=>{k.beginPath();k.ellipse(x,y,a,b,r,0,7);k.lineWidth=w;k.strokeStyle=o;k.stroke();k.fillStyle=f;k.fill()},
-BO=(k,x,y,w,h,r,f,l=.05,o=OB)=>{k.beginPath();k.roundRect(x,y,w,h,r);k.lineWidth=l;k.strokeStyle=o;k.lineJoin='round';k.stroke();k.fillStyle=f;k.fill()},
-PO=(k,p,f,l=.05,o=OB)=>{k.beginPath();k.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=2)k.lineTo(p[i],p[i+1]);k.closePath();k.lineWidth=l;k.strokeStyle=o;k.lineJoin='round';k.stroke();k.fillStyle=f;k.fill()},
+TV=(k,p,f,w=.045,o=OB)=>{OBL(k,p);if(w){k.lineWidth=JEM?w*.8:w;k.strokeStyle=OBO(o,f);k.lineJoin='round';k.stroke()}if(JEM&&w){let a=9,b=-9;for(let i=1;i<p.length;i+=2){if(p[i]<a)a=p[i];if(p[i]>b)b=p[i]}k.fillStyle=PLN(k,f,a,b-a)}else k.fillStyle=f;k.fill()},
+EO=(k,x,y,a,b,f,r=0,w=.045,o=OB)=>{k.beginPath();k.ellipse(x,y,a,b,r,0,7);k.lineWidth=JEM?w*.8:w;k.strokeStyle=OBO(o,f);k.stroke();k.fillStyle=PLN(k,f,y-b,b*2);k.fill()},
+BO=(k,x,y,w,h,r,f,l=.05,o=OB)=>{k.beginPath();k.roundRect(x,y,w,h,r);k.lineWidth=JEM?l*.8:l;k.strokeStyle=OBO(o,f);k.lineJoin='round';k.stroke();k.fillStyle=PLN(k,f,y,h);k.fill()},
+PO=(k,p,f,l=.05,o=OB)=>{k.beginPath();k.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=2)k.lineTo(p[i],p[i+1]);k.closePath();k.lineWidth=JEM?l*.8:l;k.strokeStyle=OBO(o,f);k.lineJoin='round';k.stroke();if(JEM){let a=9,b=-9;for(let i=1;i<p.length;i+=2){if(p[i]<a)a=p[i];if(p[i]>b)b=p[i]}k.fillStyle=PLN(k,f,a,b-a)}else k.fillStyle=f;k.fill()},
 GR=(k,x,y,X,Y,...s)=>{const q=k.createLinearGradient(x,y,X,Y);s.forEach((v,i)=>q.addColorStop(i/(s.length-1),v));return q},
 TX=(k,s,x,y,z,f='#3b2618',a='center')=>{k.fillStyle=f;k.font=`700 ${z}px "Baloo 2",Nunito,sans-serif`;k.textAlign=a;k.fillText(s,x,y)};
 /* krok jedné tlapky: p fáze, D jak dlouho stojí, L délka došlapu, H zdvih */
@@ -26,7 +29,8 @@ M:{jm:'Meggie',w:1.1,h:1.2,rych:5.5,skok:2.12,vaha:3,f:'#bd8650',s:'#966339',b:'
 /* o kolik kroků posunout fázi na jednotku dráhy, aby tlapky neklouzaly */
 const cyk=(w,sp)=>{const q=PSI[w],r=hl(q.rych*.55,q.rych*.95,sp);return lerp(q.D[0],q.D[1],r)/lerp(q.L[0],q.L[1],r)};
 /* pose: sp rychlost, ph fáze kroku, gr stojí na zemi, vy, cich 0..1 čumák u země, stek 0..1, sed 0..1, leh 0..1, spi 0..1, hrab fáze nebo 0, okl 0..1 oklepání, nese míček, mok 0..1, tah 0..1 táhne/tlačí, rad 0..1 vrtí ocasem, look -1..1 */
-function pes(k,w,P={},o={}){const q=PSI[w],t=o.t??T,M=w=='M',sp=P.gr===false?0:P.sp||0,beh=hl(q.rych*.55,q.rych*.95,sp),jde=cl(sp/.8,0,1),D=lerp(q.D[0],q.D[1],beh),L=lerp(q.L[0],q.L[1],beh)*jde,ph=P.ph||0,air=P.gr===false,vy=P.vy||0,si=P.sed||0,le=Math.max(P.leh||0,P.spi||0),spi=P.spi||0,ci=P.cich||0,hr=P.hrab||0,st=P.stek||0,ok=P.okl||0,z=M?1:.62,rad=P.rad||0,dy=sin(t*2.3)*.012*z*(1-jde);
+function pes(k,w,P,o){const j=JEM;JEM=0;pes0(k,w,P,o);JEM=j}
+function pes0(k,w,P={},o={}){const q=PSI[w],t=o.t??T,M=w=='M',sp=P.gr===false?0:P.sp||0,beh=hl(q.rych*.55,q.rych*.95,sp),jde=cl(sp/.8,0,1),D=lerp(q.D[0],q.D[1],beh),L=lerp(q.L[0],q.L[1],beh)*jde,ph=P.ph||0,air=P.gr===false,vy=P.vy||0,si=P.sed||0,le=Math.max(P.leh||0,P.spi||0),spi=P.spi||0,ci=P.cich||0,hr=P.hrab||0,st=P.stek||0,ok=P.okl||0,z=M?1:.62,rad=P.rad||0,dy=sin(t*2.3)*.012*z*(1-jde);
  const F=q.f,S0=q.s;k.save();k.scale(P.d||1,1);if(ok){k.translate(sin(t*34)*.035*z*ok,0);k.transform(1,0,sin(t*34+.6)*.09*ok,1,0,0)}
  /* natočení těla: sed zvedne předek, hrabání ho skloní, skok naklopí */
  const hop=beh*sin(2*PI*(ph+.18))*.07*z,bob=jde*(1-beh)*abs(sin(ph*2*PI))*-.02*z;
@@ -43,7 +47,7 @@ function pes(k,w,P={},o={}){const q=PSI[w],t=o.t??T,M=w=='M',sp=P.gr===false?0:P
   if(P.pac&&pred&&!far){bx=lerp(bx,A[0]+.42*z,P.pac);by=lerp(by,A[1]+.14*z,P.pac)}
   let pts;if(pred){const e=KL(A[0],A[1],bx,by-.03,l1,l2,1);if(!air)e[1]=Math.min(e[1],-na0*.5-.02);pts=[A[0],A[1],e[0],e[1],bx-.015,by-.05*z]}else{const kx=bx-.13*z*(1-si)*(1-le)-.18*z*Math.max(si,le),ky=by-lerp(.22,.06,Math.max(si,le))*z;const e=KL(A[0],A[1],kx,ky,l1,l2,-1);pts=[A[0],A[1],e[0],e[1],kx,ky,bx-.02,by-.05*z]}
   const W=na0*(pred?1:1.02);C(k,pts,W+.05,OB);if(!pred){C(k,[pts[0],pts[1],pts[2],pts[3]],W*1.75+.05,OB);C(k,[pts[0],pts[1],pts[2],pts[3]],W*1.75,f)}C(k,pts,W,f);if(!far){if(pred)E(k,A[0],A[1]-.02*z,W*.62+.03,W*.72+.05,f);else{const u=.12;E(k,lerp(A[0],pts[2],u),lerp(A[1],pts[3],u)-.02,W*.92+.045,W*.92+.05,f)}}
-  /* tlapka: Meggie má bílé špičky, Džejna světlé */EO(k,bx+.045*z,by-.045*z,.1*z+.02,.055*z+.012,far?(M?'#8f6038':'#c8aa80'):(M?'#c69060':'#ead3ae'),0,.035);if(0){k.save();k.beginPath();k.ellipse(bx+.045*z,by-.045*z,.12,.067,0,0,7);k.clip();E(k,bx+.13,by-.03,.055,.07,far?'#d8ccbb':q.b);k.restore()}if(o.boty){const b=typeof o.boty=='function'?o.boty(t):o.boty;BO(k,bx-.07*z,by-.23*z,.15*z+.01,.17*z,.03,far?b[1]:b[0],.035);EO(k,bx+.045*z,by-.05*z,.12*z+.02,.06*z+.014,far?b[1]:b[0],0,.035);B(k,bx-.06*z,by-.018*z-.004,.24*z,.025*z,.01,b[2]||'#fff')}else if(!far)for(const e of[.03,.085])C(k,[bx+e*z+.02,by-.07*z,bx+e*z+.03,by-.02*z],.014,OB)};
+  /* tlapka: Meggie má bílé špičky, Džejna světlé */EO(k,bx+.045*z,by-.045*z,.1*z+.02,.055*z+.012,far?q.t1||(M?'#8f6038':'#c8aa80'):q.t2||(M?'#c69060':'#ead3ae'),0,.035);if(0){k.save();k.beginPath();k.ellipse(bx+.045*z,by-.045*z,.12,.067,0,0,7);k.clip();E(k,bx+.13,by-.03,.055,.07,far?'#d8ccbb':q.b);k.restore()}if(o.boty){const b=typeof o.boty=='function'?o.boty(t):o.boty;BO(k,bx-.07*z,by-.23*z,.15*z+.01,.17*z,.03,far?b[1]:b[0],.035);EO(k,bx+.045*z,by-.05*z,.12*z+.02,.06*z+.014,far?b[1]:b[0],0,.035);B(k,bx-.06*z,by-.018*z-.004,.24*z,.025*z,.01,b[2]||'#fff')}else if(!far)for(const e of[.03,.085])C(k,[bx+e*z+.02,by-.07*z,bx+e*z+.03,by-.02*z],.014,OB)};
  noha(1,1);noha(0,1);
  /* ocásek */
  {const v=(rad?sin(t*(12+rad*6))*(.2+.35*rad):sin(t*2)*.08),A=tr(M?-.62:-.45,M?-.93:-.5);if(M){const u=cl((air?.9:0)+beh*.75+rad*.8-ci*.1,0,1.1),p=[A[0]+.05,A[1]+.02,A[0]-.2-.08*u,A[1]+.04-u*.12+v*.15,A[0]-lerp(.26,.56,u)-v*.12,Math.min(A[1]+lerp(.46,-.22,u)+v*.4,-.06)],m=[A[0]-.12,A[1]+.05-u*.04];C(k,p,.105,OB,1);C(k,[A[0]+.05,A[1]+.02,(A[0]+p[2])/2,(A[1]+p[3])/2,lerp(p[2],p[4],.3),lerp(p[3],p[5],.3)-.0],.15,OB,1);C(k,[A[0]+.05,A[1]+.02,(A[0]+p[2])/2,(A[1]+p[3])/2,lerp(p[2],p[4],.3),lerp(p[3],p[5],.3)],.105,F,1);C(k,p,.06,F,1);void m}else{EO(k,A[0]-.01,A[1]-.02+v*.05,.07,.06,F,-.6+v,.035)}}
