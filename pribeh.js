@@ -1,5 +1,5 @@
 /* PŘÍBĚH: po každém dohraném světě krátké obrázky. Od třetího světa bydlí s Mourkem Micka. */
-const mickaJe=()=>umi(3),micW=()=>({...MICW,...(S.mic||{})}),FIRA='#e5484f';
+const MICUR=['4-7','5-4','8-8','9-7','10-7','11-6'],mickaJe=()=>count('done',3)>=10||MICUR.some(q=>S.lv[q]?.done),micW=()=>({...MICW,...(S.mic||{})}),FIRA='#e5484f';
 const KZ={x:0,y:0,w:.84,h:.85,vx:0,vy:0,d:1,gr:true,idle:.1,sq:0,sw:0,mw:0,push:0,sp:0,ph:0},GY=5;
 const P1=(q,a=0,b=1)=>cl((q-a)/(b-a),0,1),PE=q=>q*q*(3-2*q);
 /* kočka ve scénce: krok se řídí tím, jak rychle se po obraze opravdu pohybuje, aby neklouzala */
