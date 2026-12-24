@@ -12,7 +12,7 @@ function stavba(i){const P=PRIP[i-1];L={i,sv:svet(i),P,sol:[],pl:[],ob:[],sec:[]
  if(P.volno)L.vys=VYS(L,1+P.sek.filter(q=>q[0]!='Kd'&&q[0]!='K').length); P.sek.forEach(([t,d],n)=>{const X0=x,s={a:x,t,d,hot:0,ob:[],sto:P.volno&&t!='Kd'&&t!='K'};L.sec.push(s);const b={w:14,n,X:l=>X0+l,
   sol(l,h,w,v,k='zed'){const q={x:X0+l,y:-(h+v),w,h:v,k};L.sol.push(q);return q},pl(l,h,w,k='prkno'){const q={x:X0+l,y:-h,w,k};L.pl.push(q);return q},
   ob(t,o){const q={t,sec:n,...o};if(o.l!==undefined)q.x=X0+o.l;q.X0=X0;L.ob.push(q);s.ob.push(q);return q},
-  vykop(l,w,v){L.vyk.push([X0+l,w,v])},kost(...a){for(const[l,h]of a)L.kost.push([X0+l,-h])},mic(l,h){L.mic.push([X0+l,-h])},deco(k,l,o){L.deco.push([k,X0+l,o])},msg(m,r){s.msg=m;s.rad=r},plan(...p){p.forEach(q=>L.plan.push([n,...q]))}};
+  vykop(l,w,v){L.vyk.push([X0+l,w,v])},kost(...a){for(const[l,h]of a)L.kost.push([X0+l,-h])},mic(l,h){L.mic.push([X0+l,-h])},deco(k,l,o){L.deco.push([k,X0+l,o])},msg(m,r){s.msg=m;s.rad=r},kroky(...k){s.kr=k},plan(...p){p.forEach(q=>L.plan.push([n,...q]))}};
   SEK[t](b,d,P);x=X0+b.w;s.b=x;if(n<P.sek.length-1&&(!P.volno||P.sek[n][0]=='Kd'||P.sek[n][0]=='Pg')){b.ob('branka',{l:b.w-.35});}});
  L.w=x;/* tráva se skládá z kusů mezi výkopy */let a=-14;for(const[vx,vw]of L.vyk.sort((p,q)=>p[0]-q[0])){L.sol.push({x:a,y:0,w:vx-a,h:9,k:'zem'});a=vx+vw}L.sol.push({x:a,y:0,w:L.w+14-a,h:9,k:'zem'});L.sol.push({x:-1.4,y:-20,w:1,h:20,k:'neviditelny'},{x:L.w-.2,y:-20,w:1,h:20,k:'neviditelny'});return L}
 const pesN=(w,x)=>({w,x,y:0,vx:0,vy:0,gr:true,d:1,ph:0,sp:0,on:null,t0:0,cich:0,sed:0,stek:0,hrab:0,okl:0,mok:0,nese:null,vrch:0,ko:0,tah:0,rad:0,leh:0});
@@ -25,7 +25,9 @@ function hotovo(n,m){const s=L.sec[n];if(s.hot)return;s.hot=1;ukol();for(const o
 const puff=(x,y,n,f,v=3,z=.08,gr=6)=>{for(let i=0;i<n;i++)g.fx.push({x,y,vx:(Math.random()-.5)*v,vy:-Math.random()*v,t:0,l:.5+Math.random()*.5,z:z*(.6+Math.random()*.8),f,gr})};
 /* krátký úkol místnosti, svítí nahoře pořád */
 const UKOL={S:'Dostaňte se obě za bránu',A:['Hoď míček do koše','Hoď míček do koše','Dostaňte míček do jamky'],R:'Prohrab se k lanu a zatáhni',H:'Vystřel Džejnu k lanu',P:'Dostaňte se nahoru k lanu',W:'Zalijte všechny květiny',C:'Jdi po stopě a vyhrab věc',Q:'Vyřeš hádanku na vývěsce',Z:'Zažeňte straku k zrcátku',K:'Dones ztracenou věc majiteli',O:['Zažeň ovečky do ohrady','Zažeňte ovečky doprostřed','Bílé doprava, černé doleva'],V:['Vyvez Džejnu k lanu','Vyvez Meggie k lanu','Vyvaž koše a dostaň Džejnu k lanu'],U:'Doveď kuřátka ke slepičce',B:'Projdi k lanu',E:'Dostaň Džejnu k lanu',G:'Naveď kozla do tří kopek sena'};
-function ukol(){const s=L.sec[g.cp],u=UKOL[s.t],e=$('uko');const V=L.P.volno?L.sec.filter(q=>q.sto):0,z=V?V.filter(q=>q.hot).length:0;e.textContent=s.hot?(V?(z==V.length?'Všechny stopy máte, běžte k nástěnce':`Stopy ${z} z ${V.length}, pátrejte dál`):'Hotovo, běžte doprava'):'Úkol: '+(Array.isArray(u)?u[(s.d||1)-1]:u||'')}
+/* kroky: [hotovo?, co teď udělat, kde] – nahoře je vždycky první nesplněný */
+const krokT=()=>{const s=L.sec[g.cp];return s.kr&&!s.hot?s.kr.find(k=>!k[0]())||null:null};
+function ukol(){const s=L.sec[g.cp],u=UKOL[s.t],e=$('uko'),kt=krokT();g.kt=kt;if(kt){e.textContent=kt[1];return}const V=L.P.volno?L.sec.filter(q=>q.sto):0,z=V?V.filter(q=>q.hot).length:0;e.textContent=s.hot?(V?(z==V.length?'Všechny stopy máte, běžte k nástěnce':`Stopy ${z} z ${V.length}, pátrejte dál`):'Hotovo, běžte doprava'):'Úkol: '+(Array.isArray(u)?u[(s.d||1)-1]:u||'')}
 let sayT=0;function say(m,t=4){const e=$('zpr');e.textContent=m;e.hidden=!m;sayT=t}
 /* ---------- srážky ---------- */
 const PRES=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
@@ -59,7 +61,7 @@ function prepni(){if(mode!='hra'||g.kon)return;const a=akt();a.t0=0;g.kdo=g.kdo=
 function stekni(){const p=akt();if(mode!='hra'||g.kon||p.stek>.3)return;p.stek=1;p.t0=0;haf(p.w);g.fx.push({kruh:1,x:p.x+p.d*.7,y:p.y-PSI[p.w].h,t:0,l:.5,vx:0,vy:0,gr:0});for(const o of L.ob)OBJ[o.t].haf?.(o,o.s,p)}
 function krok(dt){g.t+=dt;if(sayT>0&&(sayT-=dt)<=0)$('zpr').hidden=true;
  if(g.au){g.au+=dt;if(g.au>.75&&g.au<9){znovu(g.auM);g.au=10}if(g.au>10.3)g.au=0;if(g.au&&g.au<9)return}
- for(const o of L.ob)OBJ[o.t].step?.(o,o.s,dt);
+ for(const o of L.ob)OBJ[o.t].step?.(o,o.s,dt);if((g.kz=(g.kz||0)-dt)<0){g.kz=.2;if(L.sec[g.cp].kr&&krokT()!==g.kt){if(g.kt&&!L.sec[g.cp].hot)zv('ton',.25,1.3);ukol()}}
  const a=akt(),b=dal(),sk=buf>0;buf=Math.max(0,buf-dt);
  {const m=g.p.M;ZM.px=ZM.x;ZM.py=ZM.y}
  const poradi=[g.p.M,g.p.D];for(const p of poradi){if(p===a){const j=sk&&p.ko>0;if(j)buf=0;if(!g.kon)akce(p,dt);pesKrok(p,dt,g.kon?0:inp.x,j)}else{const[x,j]=partak(p,a,dt);p.cich=lerp(p.cich,0,Math.min(1,dt*6));pesKrok(p,dt,x,j)}if(p.w=='M'){const D0=g.p.D;if(D0.on===ZM){ZM.px=ZM.x}zadaM(p)}}
@@ -86,7 +88,7 @@ function kresli(dt){const a=akt();let tx=a.x+a.d*1.1,ty=Math.min(-2.1,a.y-1.1);i
  for(const s of L.deco)if(vidi(s[1],4))DEK[s[0]]?.(c,s[1],s[2]);
  for(const o of L.ob)if(vidi(o.x??o.X0,14))OBJ[o.t].zad?.(o,o.s);svetP(c);for(const o of L.ob)if(vidi(o.x??o.X0,14))OBJ[o.t].draw?.(o,o.s);
  const R=rec(L.i);L.kost.forEach(([x,y],i)=>{if(!R.k.includes(i)&&vidi(x,1))KOST(c,x,y+sin(T*2.6+i)*.05,.24,-.5)});L.mic.forEach(([x,y],i)=>{if(!R.m.includes(i)&&vidi(x,1)){alfa(c,.35,()=>E(c,x,y,.36+.04*sin(T*3),.36+.04*sin(T*3),'#fff9b0'));MICEK(c,x,y+sin(T*2.4+i)*.05,.19,T)}});
- const p1=dal(),p2=akt();kresliPsa(p1);kresliPsa(p2);for(const o of L.ob)if(vidi(o.x??o.X0,14))OBJ[o.t].pred?.(o,o.s);TEM('pred',svetF)(c);
+ if(g.kt&&g.kt[2]!==undefined&&!L.sec[g.cp].hot){const x=L.sec[g.cp].a+g.kt[2],y=-(g.kt[3]||0)-1.75+sin(T*4)*.12;alfa(c,.95,()=>{PO(c,[x-.24,y-.3,x+.24,y-.3,x+.24,y-.02,x+.42,y-.02,x,y+.42,x-.42,y-.02,x-.24,y-.02],'#ffd24a',.055)})}const p1=dal(),p2=akt();kresliPsa(p1);kresliPsa(p2);for(const o of L.ob)if(vidi(o.x??o.X0,14))OBJ[o.t].pred?.(o,o.s);TEM('pred',svetF)(c);
  for(const f of g.fx){const u=1-f.t/f.l;if(f.kruh){alfa(c,u*.8,()=>{for(let i=0;i<3;i++){c.beginPath();c.arc(f.x,f.y,.3+f.t*3+i*.22,0,7);c.lineWidth=.05;c.strokeStyle='#fff';c.stroke()}})}else if(f.dr)alfa(c,u*1.4,()=>{c.save();c.translate(f.x,f.y);c.scale(1.3,1.3);f.dr(c,1-u,f.i);c.restore()});else if(f.srd)alfa(c,u,()=>SRD(c,f.x,f.y,f.z));else alfa(c,Math.min(1,u*2),()=>E(c,f.x,f.y,f.z,f.z,f.f))}
  {const[m,o]=g.nab||['',0];const e=$('bA');if(e.dataset.m!=m){e.dataset.m=m;e.querySelector('span').textContent=m;e.classList.toggle('sviti',!!o)}}}
 const SRD=(k,x,y,r,f='#ff5a7a')=>{k.beginPath();k.moveTo(x,y+r);k.bezierCurveTo(x-r*2,y-r*.3,x-r*.9,y-r*1.6,x,y-r*.5);k.bezierCurveTo(x+r*.9,y-r*1.6,x+r*2,y-r*.3,x,y+r);k.fillStyle=f;k.fill()},
