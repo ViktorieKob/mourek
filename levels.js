@@ -144,7 +144,7 @@ function buildLevel(w,i){const def=WORLDS[w-1].lv[i-1],taj=w==12;if(taj)w=i;if(d
   put('start',{sec:def[2],msg:def[0]});if(def[2]){rng[f][0]=Math.min(rng[f][0],cx-6-3);mn=Math.min(mn,cx-9)}
   for(const[n,p]of mods){put(n,p);last=n;if(M[n].up){f--;dir=-dir;cx=dir>0?rng[f+1][0]:rng[f+1][1];if(dir<0)cx=rng[f+1][1];const e=L.rooms[L.rooms.length-1];cx=dir<0?e.b:e.a;put('land',{})}}
   put('goal',{});min=Math.min(...rng.map(r=>r[0]));mx=Math.max(...rng.map(r=>r[1]));if(off==0)return null;
-  L.W=mx+1;L.H=8*F+2.95;for(let q=0;q<F;q++){const[a,z]=rng[q],th=TH(w,F,q,i);L.sol.push({x:0,y:q*8,w:a,h:8,th,o:1},{x:z,y:q*8,w:L.W-z,h:8,th,o:1});
+  L.W=mx+1;L.H=8*F+2.95;for(let q=0;q<F;q++){const[a,z]=rng[q],th=TH(w,F,q,i);const y9=q?q*8+1:0,h9=q?7:8;/* vršek patří podlaze nad tím, jinak by zdivo zasypalo její propasti */L.sol.push({x:0,y:y9,w:a,h:h9,th,o:1},{x:z,y:y9,w:L.W-z,h:h9,th,o:1});
    const hs=L.holes.filter(h=>h[2]==q).sort((u,v)=>u[0]-v[0]);let x=0;for(const[h,hw]of hs){L.sol.push({x,y:8*q+8,w:h-x,h:q==F-1?3:1,th,fl:1});x=h+hw}L.sol.push({x,y:8*q+8,w:L.W-x,h:q==F-1?3:1,th,fl:1})}
   L.sol.push({x:0,y:0,w:L.W,h:1,th:gar||w>2?'sky':'house',o:1});if(L._sec){const[x,ww,q]=L._sec;L.covers.push({x,y:q*8+1,w:ww,h:7,th:TH(w,F,q,i),f:q})}
   L.cps=L.cps.filter((q,j,A)=>!j||!A[j+1]||A[j+1][1]!=q[1]||Math.abs(A[j+1][0]-q[0])>3);return L}}
