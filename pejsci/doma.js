@@ -10,7 +10,7 @@ const stavUI=()=>{$('ucs').textContent=acc?(cloud=='ok'?`Uloženo v účtu ${acc
 const obnov=()=>{if(mode=='doma')domaUI();else if(mode=='mapa')mapaUI();else if(mode=='svety')svetyUI();else if(mode=='nast')nastUI();else if(mode=='satna'||mode=='zarid')obchUI();else cnt()};
 /* ---------- světy ---------- */
 const SVETY=[];let svN=1;const svet=i=>Math.ceil(i/10),cis=i=>(i-1)%10+1,hotS=w=>SEQ(10,q=>S.lv[(w-1)*10+q+1]?.done?1:0).reduce((a,b)=>a+b,0),
-otevr=i=>i==1||(TROJ[svet(i)]&&i%10!=1?(q=>SEQ(q?3:1,j=>S.lv[i-cis(i)+(q?(q-1)*3+j+1:0)]?.done).every(Boolean))(Math.floor((cis(i)-1)/3)):!!S.lv[i-1]?.done)||!!S.lv[i]?.done||!!acc?.z,dalsi=()=>{for(let i=1;i<=PRIP.length;i++)if(!S.lv[i]?.done)return i;return PRIP.length};
+otevr=i=>i==1||VOLNY[svet(i)]&&i%10==1||VOLNY[svet(i)-1]&&i%10==1&&!!S.lv[i-11]?.done||(TROJ[svet(i)]&&i%10!=1?(q=>SEQ(q?3:1,j=>S.lv[i-cis(i)+(q?(q-1)*3+j+1:0)]?.done).every(Boolean))(Math.floor((cis(i)-1)/3)):!!S.lv[i-1]?.done)||!!S.lv[i]?.done||!!acc?.z,dalsi=()=>{for(let i=1;i<=PRIP.length;i++)if(!S.lv[i]?.done)return i;return PRIP.length};
 /* ---------- kostičky ---------- */
 const hot=()=>PRIP.filter((_,i)=>S.lv[i+1]?.done).length,CEN=k=>VEC[k]||VECP[k],
 vydel=()=>Object.values(S.lv).reduce((a,l)=>a+(l.k?.length||0)+(l.m?.length||0)*3+(l.done?10:0)+(l.z?5:0),0)+S.pam.length*15+Math.floor(S.pam.length/5)*25+SVETY.filter((_,w)=>hotS(w+1)==10).length*100+Math.min(400,S.st.op||0)*8,
