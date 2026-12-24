@@ -90,7 +90,7 @@ st1:STP('Tlapičky',90,(k,u)=>TLAP(k,0,0,.1,'#fff')),st2:STP('Bublinky',110,(k,u
 st6:STP('Hvězdný prach',220,(k,u,i)=>{HVE(k,0,-u*.45,.1*(1-u*.6),['#ffe27a','#fff','#ffc84a'][i%3],u*5+i);JISK(k,.12,-u*.7-.05,.05*(1-u),'#fff')}),st7:STP('Duhová stuha',280,(k,u,i)=>{['#e8604a','#f0a03a','#ffe05a','#6ac06a','#4aa0e0','#8a6ad0'].forEach((f,j)=>B(k,-.16,-.42+j*.06+sin(u*9+T*3)*.03,.34,.064,0,f))}),st8:STP('Motýlci',300,(k,u,i)=>{const m=abs(sin(T*13+i))*.9+.1;k.translate(sin(u*7+i)*.2,-u*.9);k.rotate(-.3);for(const e of[-1,1]){k.save();k.scale(e*m,1);TV(k,[0,0,.07,-.12,.15,-.08,.1,.01,.12,.08,.04,.08],['#ff9a3a','#5ab8f0','#f07ab8'][i%3],.018);k.restore()}C(k,[0,-.06,0,.06],.022,OB)})};
 const KAT_S=[['hlava','Čepice','ksilt'],['oci','Brýle','brejle3'],['krk','Šátky','satek1'],['obojek','Obojky','obj4'],['postroj','Kšíry','ks2'],['telo','Oblečky','svetr3'],['zada','Na záda','kridM'],['boty','Botičky','hol1'],['stopa','Stopy','st3']];
 /* vzácnost podle ceny */
-const VZ=v=>v.za||v.zs?['Za úspěch','#e88a2a']:v.c>=200?['Legendární','#e8a81c']:v.c>=120?['Epická','#9a5ad8']:v.c>=65?['Vzácná','#3a90d8']:['Běžná','#8aa878'];
+const VZ=v=>v.za||v.zs?['Za úspěch','#e88a2a',4]:v.c>=200?['Legendární','#e0a010',3]:v.c>=120?['Epická','#9a5ad8',2]:v.c>=65?['Vzácná','#3a90d8',1]:['Běžná','#7a9a68',0];
 let zkus={D:{},M:{}},kdoO='D';
 /* co mají holky na sobě od začátku */
 const DEF={D:{obojek:'obj0'},M:{postroj:'ks0'}},BV=b=>typeof b=='function'?b(T):b;
