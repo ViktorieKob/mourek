@@ -41,7 +41,7 @@ function pokoj(k,t,o={}){kus(k,'tapeta',t);kus(k,'podlaha',t);B(k,-6,PY-.17,28,.
  const P=vPok('pelisek').b;k.save();k.translate(7.7,6.5);k.scale(1.12,1.12);P.zad(k,t);if(o.spi)spaci(k,t);P.pred(k,t);k.restore();
  kus(k,'misky',t,{j:o.j});kus(k,'hracky',t)}
 /* dvě spící holky pod zelenou dekou, jako na fotce */
-function spaci(k,t){const d1=sin(t*1.5)*.012,d2=sin(t*1.9+1)*.012,bz={...satH('M')};k.save();k.translate(-.62,-.13);k.scale(1.08,1.08+d1);pes(k,'M',{leh:1,spi:1,sp:0},{...bz,pod:null,bezpostroje:false});k.restore();
+function spaci(k,t){const d1=sin(t*1.5)*.012,d2=sin(t*1.9+1)*.012,bz={...satH('M')};k.save();k.translate(-.62,-.13);k.scale(1.08,1.08+d1);pes(k,'M',{leh:1,spi:1,sp:0},{...bz,pod:null,nazad:null});k.restore();
  TV(k,[-1.66,-.12,-1.58,-.7,-1.1,-.88+d1*2,-.6,-.88+d1*2,-.3,-.64,-.22,-.14,-.6,.0,-1.2,.0],'#a3b59a',.045);C(k,[-.4,-.77,-.28,-.45,-.32,-.1],.11,'#c0cfb6',1);for(const[a,b,e,f]of[[-1.38,-.62,-1.2,-.14],[-1.02,-.74,-.94,-.16],[-.68,-.72,-.62,-.16]])C(k,[a,b,(a+e)/2-.07,(b+f)/2,e,f],.03,'#8a9d82',1);
  k.save();k.translate(1.2,-.05);k.scale(1.05,1.05+d2);pes(k,'D',{leh:1,spi:1},satH('D'));k.restore();for(let i=0;i<3;i++){const u=(t*.32+i/3)%1;alfa(k,sin(u*PI)*.8,()=>TX(k,'z',1.95+u*.3,-.95-u*.75,.2+u*.16,'#7a6a8a'))}}
 /* ---------- pejsci v pokojíčku: chodí, sedí, lehnou si, jedí, nosí míček ---------- */

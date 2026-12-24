@@ -16,13 +16,16 @@ function stavba(i){const P=PRIP[i-1];L={i,sv:svet(i),P,sol:[],pl:[],ob:[],sec:[]
   SEK[t](b,d,P);x=X0+b.w;s.b=x;if(n<P.sek.length-1){b.ob('branka',{l:b.w-.35});}});
  L.w=x;/* tráva se skládá z kusů mezi výkopy */let a=-14;for(const[vx,vw]of L.vyk.sort((p,q)=>p[0]-q[0])){L.sol.push({x:a,y:0,w:vx-a,h:9,k:'zem'});a=vx+vw}L.sol.push({x:a,y:0,w:L.w+14-a,h:9,k:'zem'});L.sol.push({x:-1.4,y:-20,w:1,h:20,k:'neviditelny'},{x:L.w-.2,y:-20,w:1,h:20,k:'neviditelny'});return L}
 const pesN=(w,x)=>({w,x,y:0,vx:0,vy:0,gr:true,d:1,ph:0,sp:0,on:null,t0:0,cich:0,sed:0,stek:0,hrab:0,okl:0,mok:0,nese:null,vrch:0,ko:0,tah:0,rad:0,leh:0});
-function hrat(i,n=0){stavba(i);const R=rec(i);g={prv:!R.done,t:0,p:{D:pesN('D',1.2),M:pesN('M',2.6)},kdo:'M',sleduj:false,cp:0,fx:[],chyb:0,kon:0,zp:null,cel:0};for(const o of L.ob)o.s=OBJ[o.t].init?.(o)||{};mode='hra';if(n){for(let q=0;q<n;q++){L.sec[q].hot=1;for(const o of L.sec[q].ob)if(o.t=='branka')o.s.o=o.s.a=1}g.cp=n;postav(n)}cam.x=g.p.M.x+3;cam.y=-2.1;zobraz('hra');say(cis(i)+'. případ: '+L.P.n,3);const s=L.sec[g.cp];const g0=g;setTimeout(()=>{if(mode=='hra'&&g===g0&&g.cp==n&&s.msg)say(s.msg,7)},n?100:2600);cnt();void R}
+function hrat(i,n=0){stavba(i);const R=rec(i);g={prv:!R.done,t:0,p:{D:pesN('D',1.2),M:pesN('M',2.6)},kdo:'M',sleduj:false,cp:0,fx:[],chyb:0,kon:0,zp:null,cel:0};for(const o of L.ob)o.s=OBJ[o.t].init?.(o)||{};mode='hra';if(n){for(let q=0;q<n;q++){L.sec[q].hot=1;for(const o of L.sec[q].ob)if(o.t=='branka')o.s.o=o.s.a=1}g.cp=n;postav(n)}cam.x=g.p.M.x+3;cam.y=-2.1;zobraz('hra');ukol();say(cis(i)+'. případ: '+L.P.n,3);const s=L.sec[g.cp];const g0=g;setTimeout(()=>{if(mode=='hra'&&g===g0&&g.cp==n&&s.msg)say(s.msg,7)},n?100:2600);cnt();void R}
 function postav(n){const s=L.sec[n],x=s.a;g.p.D=pesN('D',x+1);g.p.M=pesN('M',x+2.3)}
 /* začne místnost znovu, vyřešené místnosti a posbírané věci zůstanou */
 function znovu(m){const n=g.cp,s=L.sec[n];if(!s.hot)for(const o of s.ob)o.s=OBJ[o.t].init?.(o)||{};postav(n);g.sleduj=false;if(m)say(m,4)}
 function au(m){if(g.au)return;g.auP=[g.p.D.x,g.p.D.y,g.p.M.x,g.p.M.y].map(v=>+v.toFixed(1)).join();g.au=.001;g.auM=m;g.chyb++;zv('ne',.5,.9)}
-function hotovo(n,m){const s=L.sec[n];if(s.hot)return;s.hot=1;for(const o of s.ob)if(o.t=='branka'){o.s.o=1;puff(o.x+.3,-1.6,16,'#ffe27a',5)}jing();g.sleduj=true;g.oslav=1.6;say(m||'Hotovo! Branka je otevřená.',4);uiHra()}
+function hotovo(n,m){const s=L.sec[n];if(s.hot)return;s.hot=1;ukol();for(const o of s.ob)if(o.t=='branka'){o.s.o=1;puff(o.x+.3,-1.6,16,'#ffe27a',5)}jing();g.sleduj=true;g.oslav=1.6;say(m||'Hotovo! Branka je otevřená.',4);uiHra()}
 const puff=(x,y,n,f,v=3,z=.08,gr=6)=>{for(let i=0;i<n;i++)g.fx.push({x,y,vx:(Math.random()-.5)*v,vy:-Math.random()*v,t:0,l:.5+Math.random()*.5,z:z*(.6+Math.random()*.8),f,gr})};
+/* krátký úkol místnosti, svítí nahoře pořád */
+const UKOL={S:'Dostaňte se obě za bránu',A:['Hoď míček do koše','Hoď míček do koše','Dostaňte míček do jamky'],R:'Prohrab se k lanu a zatáhni',H:'Vystřel Džejnu k lanu',P:'Dostaňte se nahoru k lanu',W:'Zalijte všechny květiny',C:'Jdi po stopě a vyhrab věc',Q:'Vyřeš hádanku na vývěsce',Z:'Zažeňte straku k zrcátku',K:'Dones ztracenou věc majiteli',O:['Zažeň ovečky do ohrady','Zažeňte ovečky doprostřed','Bílé doprava, černé doleva'],V:['Vyvez Džejnu k lanu','Vyvez Meggie k lanu','Vyvaž koše a dostaň Džejnu k lanu'],U:'Doveď kuřátka ke slepičce',B:'Projdi k lanu',E:'Dostaň Džejnu k lanu',G:'Naveď kozla do tří kopek sena'};
+function ukol(){const s=L.sec[g.cp],u=UKOL[s.t],e=$('uko');e.textContent=s.hot?'Hotovo, běžte doprava':'Úkol: '+(Array.isArray(u)?u[(s.d||1)-1]:u||'')}
 let sayT=0;function say(m,t=4){const e=$('zpr');e.textContent=m;e.hidden=!m;sayT=t}
 /* ---------- srážky ---------- */
 const PRES=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
@@ -64,7 +67,7 @@ function krok(dt){g.t+=dt;if(sayT>0&&(sayT-=dt)<=0)$('zpr').hidden=true;
  if(g.oslav>0)g.oslav-=dt;
  /* koupená stopa za psem */for(const p of poradi){const s=VEC[S.wear[p.w].stopa];if(s&&p.sp>1.2&&(p.sT=(p.sT||0)-dt*p.sp)<0){p.sT=.42;g.fx.push({dr:s.f,i:g.sN=(g.sN||0)+1,x:p.x-p.d*PSI[p.w].w*.55,y:p.y-.14,vx:0,vy:0,t:0,l:1.3,gr:0})}}
  for(const p of poradi){const y=p.y-PSI[p.w].h/2;L.kost.forEach(([x,Y],i)=>{const R=rec(L.i);if(!R.k.includes(i)&&Math.abs(x-p.x)<.75&&Math.abs(Y-y)<.85){R.k.push(i);puff(x,Y,8,'#fff4d8',3);zv('ryba',.4,1.2);cnt();uloz()}});L.mic.forEach(([x,Y],i)=>{const R=rec(L.i);if(!R.m.includes(i)&&Math.abs(x-p.x)<.8&&Math.abs(Y-y)<.95){R.m.push(i);puff(x,Y,12,'#d4e44a',4);jing();cnt();uloz()}})}
- const n=L.sec.findIndex(s=>a.x>=s.a+.6&&a.x<s.b+.6);if(n>g.cp&&L.sec[n-1].hot){g.cp=n;const s=L.sec[n];if(s.msg)say(s.msg,7);const q=b;/* parťačka doběhne, i když zůstala daleko mimo obraz */if(q.x<s.a-7){q.x=s.a-5.5;q.y=0;q.vy=0;q.on=null}g.sleduj=true;uiHra()}
+ const n=L.sec.findIndex(s=>a.x>=s.a+.6&&a.x<s.b+.6);if(n>g.cp&&L.sec[n-1].hot){g.cp=n;ukol();const s=L.sec[n];if(s.msg)say(s.msg,7);const q=b;/* parťačka doběhne, i když zůstala daleko mimo obraz */if(q.x<s.a-7){q.x=s.a-5.5;q.y=0;q.vy=0;q.on=null}g.sleduj=true;uiHra()}
  if(g.sleduj&&g.cp&&b.x<L.sec[g.cp].a-1&&a.x>L.sec[g.cp].a+2){g.zp=(g.zp||0)+dt;if(g.zp>2.5&&b.x<cam.x-W/U/2-1){b.x=Math.max(b.x,L.sec[g.cp].a-1.5);b.y=0;b.vy=0;b.on=null;g.zp=0}}else g.zp=0;
  for(const f of g.fx){f.t+=dt;f.x+=f.vx*dt;f.y+=f.vy*dt;f.vy+=(f.gr??6)*dt}g.fx=g.fx.filter(f=>f.t<f.l);if(g.kon){g.kon+=dt;if(g.kon>4.6&&mode=='hra')konec()}}
 /* tlačítko Akce: podle toho, co je zrovna u čumáku */
