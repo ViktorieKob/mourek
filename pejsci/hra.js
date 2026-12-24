@@ -43,7 +43,7 @@ function pohyb(p,dt){const q=PSI[p.w],dx=p.vx*dt,S0=[...PEVNE(p.x-2.5,p.x+2.5).f
 /* Meggiina záda jako schůdek pro Džejnu */
 const ZM={x:0,y:0,w:1.05,px:0,py:0};const zadaM=m=>{ZM.x=m.x-.58;ZM.y=m.y-1.05;ZM.m=1;return ZM};
 /* ---------- jeden psí krok ---------- */
-function pesKrok(p,dt,ix,skok){const q=PSI[p.w],mok=1,stoj=p.okl>0||p.hrab>0||p.zam>0;if(p.zam>0)p.zam-=dt;const v=stoj||p.vk?0:(Math.abs(ix)<.18?0:Math.sign(ix)*(Math.abs(ix)>.72?q.rych:q.rych*.5))*(p.pom||1)*mok;p.vx+=(v-p.vx)*Math.min(1,dt*(p.gr?13:p.let?5:7));if(Math.abs(p.vx)<.03)p.vx=0;if(v)p.d=Math.sign(v);
+function pesKrok(p,dt,ix,skok){const q=PSI[p.w],mok=1,stoj=p.okl>0||p.hrab>0||p.zam>0;if(p.zam>0)p.zam-=dt;const v=stoj||p.vk?0:(Math.abs(ix)<.18?0:Math.sign(ix)*(Math.abs(ix)>.72?q.rych:q.rych*.5))*(p.pom||1)*mok;p.vx+=(v-p.vx)*Math.min(1,dt*(p.gr?p.klz||13:p.let?5:7));if(Math.abs(p.vx)<.03)p.vx=0;p.klz=0;if(v)p.d=Math.sign(v);
  p.ko=p.gr?.09:Math.max(0,p.ko-dt);if(skok&&p.ko>0&&!stoj){p.vy=-Math.sqrt(2*GV*q.skok);p.gr=false;p.ko=0;p.on=null;p.let=0;zv('skok',.22,p.w=='D'?1.25:.85);puff(p.x,p.y,3,'#e8dcb0',1.5,.05)}
  pohyb(p,dt);if(p.gr)p.let=0;p.pom=1;
  p.sp=lerp(p.sp,p.gr?Math.abs(p.vx):0,Math.min(1,dt*14));if(p.vk&&p.kol){p.d=Math.sign(p.kol);p.sp=lerp(p.sp,abs(p.kol),Math.min(1,dt*24))}p.kol=0;p.ph=(p.ph+p.sp*dt*cyk(p.w,p.sp))%1;const kl=p.gr&&p.sp<.15&&!stoj;p.t0=kl?p.t0+dt:0;p.stek=Math.max(0,p.stek-dt*4);p.okl=Math.max(0,p.okl-dt);p.hrab=Math.max(0,p.hrab-dt);p.mok=Math.max(0,p.mok-dt/(p.mT||8));p.tah=Math.max(0,p.tah-dt*4)}
