@@ -4,7 +4,7 @@ create or replace function public.nacti_psi(p_token text) returns jsonb language
 declare h uuid := public.m_hrac(p_token);
 begin
   if h is null then return '{"chyba":"RELACE"}'; end if;
-  return (select jsonb_build_object('postup', psi, 'verze', psi_verze) from public.hraci where id = h);
+  return (select jsonb_build_object('postup', psi, 'verze', psi_verze, 'heslo', heslo is not null, 'klicu', (select count(*) from public.klice k where k.hrac = h), 'zkouska', zkouska) from public.hraci where id = h);
 end $$;
 create or replace function public.uloz_psi(p_token text, p_postup jsonb, p_verze bigint) returns jsonb language plpgsql security definer set search_path to '' as $$
 declare h uuid := public.m_hrac(p_token); v bigint;

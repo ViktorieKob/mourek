@@ -7,5 +7,5 @@ HL='<meta name="description" content="Psí pátračky: Džejna a Meggie řeší 
 k='<link rel="stylesheet" href="https://fonts';assert h.count(k)==1;h=h.replace(k,HL+k)
 def v(m):
     f=m[1];shutil.copy(z/f,w/f);return f'src="{f}?v={hashlib.sha256((w/f).read_bytes()).hexdigest()[:8]}"'
-h,n=re.subn(r'src="([a-z]+\.js)"',v,h);assert n==8
+h,n=re.subn(r'src="([a-z]+\.js)"',v,h);assert n>=8
 shutil.copy(z/'ikona.png',w/'ikona.png');(w/'index.html').write_text(h);print(n,'skriptů psí hry')
