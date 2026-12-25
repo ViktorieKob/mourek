@@ -4,7 +4,7 @@ let S=blank(),uid=null,uname='',cloud='zkouším',busy=false,again=false;
 let prov=null;const LK=()=>'mourek3-'+(uid||prov||'anon'),lget=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const uni=(a=[],b=[])=>[...new Set([...a,...b])];
 /* Od základu předělané světy se hrají znovu. Odměny zůstávají: staré tlapky, rybičky a klubíčka jsou v S.old = {úroveň:[tlapky, rybičky, klubíčka]} */
-const ZNOVU=[2,3,4,5,6,7,8,9,10,11,13,14,15,16,17,18,19,20],stare=id=>S.old?.[id],byla=id=>!!(S.lv[id]?.done||stare(id)?.[0]&1);
+const ZNOVU=[2,3,4,5,6,7,8,9,10,11,13,14,15,16,17,18,19,20,21],stare=id=>S.old?.[id],byla=id=>!!(S.lv[id]?.done||stare(id)?.[0]&1);
 function znovu(o){if(!o||typeof PREST!='function')return o;o.old={...o.old};for(const id of Object.keys(o.lv)){if(!ZNOVU.includes(+id.split('-')[0])||!allIds.includes(id))continue;const l=o.lv[id],V=VERS(id);if((l.ver||0)>=V||(l.rv||0)>=V)continue;if(!l.done&&!l.fish?.length&&!l.yarn?.length&&!l.m){l.rv=V;continue}const S0=S;S=o;let b=0;try{b=medBits(id)}catch(e){}S=S0;const q=o.old[id]||[0,0,0];o.old[id]=[q[0]|b|(l.done?1:0)|(l.m||0),Math.max(q[1],(l.fish||[]).length),Math.max(q[2],(l.yarn||[]).length)];o.lv[id]={done:false,fish:[],yarn:[],bell:l.bell||0,...(l.z?{z:1}:{}),rv:V}}return o}
 const oldM=(a={},b={})=>{const r={...a};for(const k in b)r[k]=r[k]?[r[k][0]|b[k][0],Math.max(r[k][1],b[k][1]),Math.max(r[k][2],b[k][2])]:b[k];return r};
 function clean(o){const r=clean0(o);return r&&znovu(r)}
