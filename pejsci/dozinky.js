@@ -88,10 +88,10 @@ balik2:{ak:'Klín',R:.92,init:o=>({b:o.P[0][0]+1.7,v:0,e:1,kl:0,ne:1,ch:0,im:0,r
   for(const w of['D','M']){const p=g.p[w],l=p.x-o.X0,a=-Math.atan(F.sk(o,l))*.8;if(s.im>.7&&Math.floor(T*13)%2)continue;JZD.pes(w,p.x,p.y+.02,w=='M'?{tah:s.kl?0:.8,sp:Math.max(p.sp,!s.kl&&inp.x>.3?1.2:0)}:{},a)}
   /* síly */const M=g.p.M,yy=M.y-1.85;BO(c,M.x-.75,yy,1.5,.26,.12,'#2c2a3c',.05);B(c,M.x-.69,yy+.05,1.38*s.e,.16,.07,s.e<.3?'#ff5a4a':s.e<.6?'#ffb03a':'#6ad06a');if(!s.kl&&s.e<.42&&F.sk(o,s.b)>.05)JZD.bub(M.x,yy-.42,'KLÍN!',s.e<.25?'#e8402a':'#e8822a');if(s.kl&&s.e>.75)JZD.bub(M.x,yy-.42,'TLAČ!','#3aa84a');(o.G||[]).forEach((l,i)=>{const d=l-s.b,h=F.hus(o,i,g.t);if(d>0&&d<4.5&&h>0&&h<.95&&!s.kl)JZD.bub(x,Y-R-.45,'STŮJ!','#e8402a')});JZD.srd(s)}}});
 const M9D=()=>g.p.M.d;
-UKOL.Ci='Najdi zajíčky podle vůně';UKOL.Hl='Zaštěkej na každou lišku';UKOL.Sp='Dovez seno do stodoly';UKOL.Bk='Vytlač balík do stodoly';
+UKOL.Ci='Najdi zajíčky podle vůně';UKOL.Hk='Zaštěkej na každou lišku';UKOL.Sp='Dovez seno do stodoly';UKOL.Bk='Vytlač balík do stodoly';
 Object.assign(SEK,{
 Ci(b,d){const R=mkR(d*77+5),n=[3,4,5][d-1],Z=[];for(let i=0;i<n;i++)Z.push([3.2+i*(7.4/(n-1)),(i==n-1?2.4+R()*1.8:.6+R()*3.6)]);b.w=21.5;b.bezB=0;b.ob('cich2',{l:11,d,Z,T:[52,50,48][d-1]});b.kost([1.8,.6],[2.6,.6]);b.mic(20,1.4);b.msg('V obilí spí malí zajíčci a kombajn už jede! Najdi je čumákem.','Drž tlačítko Větři a uvidíš vůni jako barevné obláčky. Vůni nese vítr, takže zajíček sedí vždycky tam, odkud vítr fouká. Dojdi k němu dřív než kombajn.');b.plan(['M','B','jizda'])},
-Hl(b,d){b.w=20.5;b.sol(8.15,.95,3.7,.95,'nic');b.ob('hlid2',{l:10,F:[['L','P','R','U','L'],['P','L','U','R','P','U','L'],['U','P','L','R','P','U','R','L','P']][d-1],T:[8,6.8,6.2][d-1],S:[0,0,3.6][d-1]});b.kost([5,.6],[10,.4],[9,2.7],[11,2.7],[15,.6]);b.mic(10,4.2);b.msg('Lišky mají zálusk na vajíčka! Doběhni k lišce a zaštěkej.','Pod kurník se vejde jen Džejna, na střechu vyskočí jen Meggie. Nech každou na jejím místě a přepínej mezi nimi. Kde svítí vykřičník, tam jde liška.');b.plan(['M','B','hlidka'])},
+Hk(b,d){b.w=20.5;b.sol(8.15,.95,3.7,.95,'nic');b.ob('hlid2',{l:10,F:[['L','P','R','U','L'],['P','L','U','R','P','U','L'],['U','P','L','R','P','U','R','L','P']][d-1],T:[8,6.8,6.2][d-1],S:[0,0,3.6][d-1]});b.kost([5,.6],[10,.4],[9,2.7],[11,2.7],[15,.6]);b.mic(10,4.2);b.msg('Lišky mají zálusk na vajíčka! Doběhni k lišce a zaštěkej.','Pod kurník se vejde jen Džejna, na střechu vyskočí jen Meggie. Nech každou na jejím místě a přepínej mezi nimi. Kde svítí vykřičník, tam jde liška.');b.plan(['M','B','hlidka'])},
 Sp(b,d){const R=mkR(d*131+9),v=[4.9,5.4,5.9][d-1],w=[62,78,96][d-1],P=[];let x=11,l=R()<.5?'M':'D';while(x<w-11){P.push([+x.toFixed(1),l,Math.floor(R()*5)]);if(d>1&&R()<(d==3?.32:.18))P.push([+(x+(d==3?0:.1)).toFixed(1),l=='M'?'D':'M',Math.floor(R()*5)]);x+=v*(d==1?1.35+R()*.7:d==2?1.1+R()*.65:.95+R()*.6);l=R()<.68?(l=='M'?'D':'M'):l}b.w=w;b.ob('sprez2',{l:w/2,P,v,wd:w});b.kost([1.8,.6]);for(let i=0;i<5;i++)b.kost([10+i*(w-20)/4.4,i%2?1.1:.5]);b.mic(w/2,1.5);b.msg('Meggie a Džejna táhnou vůz sena. Každá skáče svým tlačítkem!','Skok patří Meggie, která běží vpředu. Tlačítko s nápisem Džejna patří Džejně, která běží vzadu. Nad každou se včas ukáže, že má skočit.');b.plan(['M','B','jizda'])},
 Bk(b,d){const P=[[[4,0],[6.5,0],[12.5,2.2],[14.5,2.2],[20,0]],[[4,0],[6.5,0],[11,1.8],[13,1.8],[15.5,.9],[18,.9],[23,3],[25,3],[30.5,0]],[[4,0],[6.5,0],[10.5,1.9],[12,1.9],[14.5,1],[17,1],[21.5,3],[23.5,3],[26,2],[28.5,2],[32.5,3.5],[34.5,3.5],[41,0]]][d-1],w=P[P.length-1][0]+7.5;b.w=w;b.ob('balik2',{l:w/2,P,wd:w,G:[0,[17],[16,27.6]][d-1]||[]});b.kost([1.8,.6]);P.forEach(([x,h],i)=>{if(i>1&&i<P.length-1)b.kost([x-1,h+.7])});b.mic(P[3][0]-.6,P[3][1]+.9);b.msg('Meggie tlačí balík do kopce a Džejna má klín.','Tlač páčkou doprava. Když Meggie docházejí síly, klepni na Klín, balík zůstane stát a ona si odpočine. Pak zase tlač. Před husami balík taky zastav klínem.');b.plan(['M','B','jizda'])}});
 PEV.nic=()=>{};
@@ -132,11 +132,11 @@ Z.dekQ='balik';Object.defineProperty(Z,'trava',{get:()=>urS()<0?tr:STAQ().k[0]})
 [['Žně začínají',[['Ci',1],['O',1],['V',1]]],
  ['Dvůr plný peří',[['U',1],['Q',['pastviny',1]],['Sp',1]]],
  ['Bláto po uši',[['B',1],['Bk',1],['E',1]]],
- ['Noc u kurníku',[['Hl',1],['V',2],['Q',['traktor',1]]]],
+ ['Noc u kurníku',[['Hk',1],['V',2],['Q',['traktor',1]]]],
  ['Vítr nad strání',[['O',2],['Bk',2],['Ci',2]]],
- ['Seník ve výšce',[['B',2],['Q',['staje',1]],['E',2],['Hl',2]]],
+ ['Seník ve výšce',[['B',2],['Q',['staje',1]],['E',2],['Hk',2]]],
  ['Když kvete sad',[['Sp',2],['V',3],['U',2]]],
  ['Jablečná neděle',[['O',3],['Q',['pastviny',2]],['Bk',3],['E',3]]],
  ['Husí stezka',[['U',3],['B',3],['Q',['traktor',2]],['Ci',3]]],
- ['Dožínky',[['Hl',3],['Sp',3],['Q',['staje',2]],['G']]]].forEach(([n,s],i)=>{const P=PRIP[10+i];P.n=n;P.sek=[...s,['Fi']]});
+ ['Dožínky',[['Hk',3],['Sp',3],['Q',['staje',2]],['G']]]].forEach(([n,s],i)=>{const P=PRIP[10+i];P.n=n;P.sek=[...s,['Fi']]});
 PREDV[2]=2;
