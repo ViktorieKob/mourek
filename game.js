@@ -1,6 +1,6 @@
 /* Hra: pohyb, hádanky, kreslení, obrazovky */
 const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),VH=9.5;
-let L=null,g=null,mode='title',fx=[],cam={x:9,y:4.9},cur=-1,sayT=0,cover=1,buf=0,world=1,endT=0;const inp={x:0};
+let L=null,g=null,mode='title',fx=[],cam={x:9,y:4.9},cur=-1,sayT=0,cover=1,buf=0,world=1,endT=0;const inp={x:0,y:0};
 const N5=[523,587,659,784,880,988];
 /* ---------- zvuk ---------- */
 let AC;const NT=1916,zbuf={};
@@ -190,7 +190,7 @@ const IC={srdce:'<svg viewBox="0 0 24 24"><path d="M12 21C5 15.500 2 12 2 8a5 5 
 const cnt=h=>{const R=rec(),n=(a,m)=>a.filter(i=>i<m).length;$('cnt').innerHTML=`<span class="ziv${h?' bum':''}${g.zv<=2?' malo':''}" aria-label="Životy">${IC.srdce}${g.zv}</span><span>${IC.fish}${n(R.fish,L.fish.length)}/${L.fish.length}</span><span>${IC.yarn}${n(R.yarn,L.yarn.length)}/${L.yarn.length}</span>${R.bell?`<span>${IC.bell}</span>`:''}`};
 const wal=()=>document.querySelectorAll('.wal').forEach(e=>e.innerHTML=`<span>${IC.fish}${wallet()}</span><span>${IC.zryb}${zlatych()}</span><span>${IC.bell}${count('bell')}</span>`);
 let from='title';
-function show(m){mode=m;for(const s of['title','map','prof','shop','doma','album','hon'])$(s).hidden=s!=m;$('play').hidden=m!='play';$('dlg').hidden=true;$('pan').hidden=true;inp.x=0;if(m=='map')mapUI();if(m=='prof')profUI();if(m=='shop'){tryOn={};pickd=null;$('smsg').textContent='Ťukni na věc a Mourek si ji zkusí.';if(!tabK)tab='menu';tabK=0;shopUI();$('sitems').scrollTop=0}if(m=='doma'||m=='shop')pelMig();if(m=='doma'){$('doma').classList.remove('ed');domStart()}if(m=='album')albUI();if(m=='title')titleUI()}
+function show(m){mode=m;inp.y=0;for(const s of['title','map','prof','shop','doma','album','hon'])$(s).hidden=s!=m;$('play').hidden=m!='play';$('dlg').hidden=true;$('pan').hidden=true;inp.x=0;if(m=='map')mapUI();if(m=='prof')profUI();if(m=='shop'){tryOn={};pickd=null;$('smsg').textContent='Ťukni na věc a Mourek si ji zkusí.';if(!tabK)tab='menu';tabK=0;shopUI();$('sitems').scrollTop=0}if(m=='doma'||m=='shop')pelMig();if(m=='doma'){$('doma').classList.remove('ed');domStart()}if(m=='album')albUI();if(m=='title')titleUI()}
 const next=()=>{for(const id of allIds)if(!S.lv[id]?.done){const[w,i]=id.split('-').map(Number);if(unlocked(w,i))return id}return allIds[allIds.length-1]};
 function titleUI(){const n=count('done'),r=S.run&&lvTot(S.run.id);$('tsub').textContent=r?`${CIS(S.run.id)} ${r.name}`:`${CIS(next())} ${lvTot(next()).name}`;$('startt').textContent=n||r?'Pokračovat':'Hrát';if(typeof menuTecky=='function')menuTecky();$('tkod').hidden=WEB||cloud!='jen tady';$('tk1').hidden=!n&&!r;ucUI();$('tsave').textContent=saveMsg()}
 function mapUI(){const W=WORLDS[world-1],n=count('done',world),lk=!W.lv||wlock(world);$('wname').textContent=(world==12?'':CISW(world)+'. ')+W.name+(W.lv?`  ${n}/10`:'');wal();$('mvan').hidden=world==11;$('mkou').hidden=world==12||!(umi(1)||Object.keys(KOUT).some(k=>pri('k'+k)));$('mkou').classList.toggle('ceka',Object.keys(KOUT).some(k=>pri('k'+k)&&!S.lv['12-'+k]?.done));$('mpri').hidden=!PRBH[world]||!umi(world);$('mpri').classList.toggle('ceka',!!prCeka(world));$('mdar').innerHTML=dsvg(darCeka(world)||!svHot(world));$('mdar').classList.toggle('ceka',darku().length>0);$('wl').hidden=world==1;$('wr').hidden=PORW.indexOf(world)<0||world==PORW[PORW.length-1];$('wsay').hidden=!lk;if(lk){$('wt').textContent=W.name;$('wp').textContent=W.lv?`Odemkne se, až dokončíš celý svět ${WORLDS[PRED(world)-1].name}. ${(n=>n==1?'Zbývá 1 úroveň':n<5?`Zbývají ${n} úrovně`:`Zbývá ${n} úrovní`)(10-count('done',PRED(world)))}.`:'Tenhle svět se teprve staví.'}
@@ -258,9 +258,9 @@ $('ps').onclick=()=>{if(pdn)return;const a=panNext();if(!a){$('pm').textContent=
 for(const[id,k]of[['bj','j'],['bp','p'],['bg','g'],['bm','m']]){const b=$(id);b.addEventListener('pointerdown',e=>{e.preventDefault();b.classList.add('on');act(k)});for(const x of['pointerup','pointercancel','pointerleave'])b.addEventListener(x,()=>b.classList.remove('on'));b.addEventListener('click',e=>{if(e.detail==0)act(k)})}
 const kd=new Set();let sid=null,sx=0,sy=0;const pos=e=>rot?[e.clientY,vW-e.clientX]:[e.clientX,e.clientY-(vH>SH?(vH-SH)/2:0)],Z=$('zone'),bs=$('base').style,kn=$('knob').style;
 /* Páčka: nový dotek vždy převezme řízení, takže ztracené puštění prstu ji nikdy nezablokuje. */
-const stBase=()=>{bs.left=Math.max(62,sx)+'px';bs.top=Math.min(SH-112,sy-50)+'px'},stOff=()=>{sid=null;if(!kd.size)inp.x=0;kn.transform='';bs.left='';bs.top=''},
+const stBase=()=>{bs.left=Math.max(62,sx)+'px';bs.top=Math.min(SH-112,sy-50)+'px'},stOff=()=>{sid=null;inp.y=0;if(!kd.size)inp.x=0;kn.transform='';bs.left='';bs.top=''},
  stOn=e=>{sid=e.pointerId;[sx,sy]=pos(e);sx=Math.max(46,sx);stBase();stMove(e)},
- stMove=e=>{const[x,y]=pos(e),m=46;let dx=x-sx,dy=y-sy;if(Math.abs(dx)>m+14){sx=x-Math.sign(dx)*(m+14);sx=Math.max(46,sx);dx=x-sx;stBase()}const l=Math.hypot(dx,dy);if(l>m){dx*=m/l;dy*=m/l}kn.transform=`translate(${dx}px,${dy}px)`;inp.x=Math.abs(dx)<9?0:cl(dx/m*1.15,-1,1)};
+ stMove=e=>{const[x,y]=pos(e),m=46;let dx=x-sx,dy=y-sy;if(Math.abs(dx)>m+14){sx=x-Math.sign(dx)*(m+14);sx=Math.max(46,sx);dx=x-sx;stBase()}const l=Math.hypot(dx,dy);if(l>m){dx*=m/l;dy*=m/l}kn.transform=`translate(${dx}px,${dy}px)`;inp.x=Math.abs(dx)<9?0:cl(dx/m*1.15,-1,1);inp.y=Math.abs(dy)<9?0:cl(-dy/m*1.15,-1,1)};
 Z.addEventListener('pointerdown',e=>{if(mode!='play')return;e.preventDefault();stOn(e);try{Z.setPointerCapture(e.pointerId)}catch(_){}});
 Z.addEventListener('pointermove',e=>{if(mode!='play')return;if(e.pointerId===sid)stMove(e);else if(sid===null&&e.pointerType!='mouse')stOn(e)});
 for(const x of['pointerup','pointercancel'])addEventListener(x,e=>{if(e.pointerId===sid)stOff()},true);
