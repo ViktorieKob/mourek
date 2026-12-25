@@ -12,6 +12,8 @@ const HL={bezny:4,kote:3,hluboky:3,robot:2,duchh:2,opera:2},mlast={};let hlas=nu
 const meowS=(vo=S.wear.voice)=>{if(VOX[vo]){mluv(VOX[vo](zv));return}const k=HL[vo]?vo:'bezny',n=HL[k];let i=Math.floor(Math.random()*n);if(i==mlast[k])i=(i+1)%n;mlast[k]=i;mluv(zv(k+i,.75,k=='opera'?1:.96+Math.random()*.08))},purrS=()=>mluv(zv('predeni',.8));
 const jing=()=>[660,880,1320].forEach((f,i)=>zv('ton',.5,f/735,i*.08));
 const audio=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume?.();zload()}catch(e){}};
+/* rybička i klubíčko se sebere kteroukoli částí těla: hlavou, uchem, tlapkou i ocasem */
+const telo9b=(a,cx,x,y)=>{const u=(x-cx)*(a.d||1),v=a.y+a.h-y;return u>-1.15&&u<1.05&&v>-.4&&v<(u<-.35?1.6:1.75)};
 const say=(s,t=6)=>{$('say').textContent=s;$('say').classList.toggle('off',!s);sayT=t};
 const puff=(x,y,n,col,v=2,up=1,l=.6,s=.07)=>{for(let i=0;i<n;i++)fx.push({x,y,vx:(Math.random()-.5)*v,vy:-Math.random()*v*up,l,m:l,s:s*(.6+Math.random()*.8),col,gr:up>1.2?9:.5})};
 /* ---------- stav úrovně ---------- */
@@ -89,7 +91,7 @@ function step(dt){T+=dt;const a=g.cat;g.time+=dt;
  a.sp=lerp(a.sp,a.gr?Math.abs(a.vx):0,Math.min(1,dt*14));const st=.42+.3*cl(a.sp/5,0,1);if(a.gr)a.ph=(a.ph+a.vx*a.d*dt*krokF(a.sp)+10)%1;
  {const i0=a.idle;a.idle=Math.abs(a.vx)<.1&&a.gr&&!a.sw&&!a.mw&&g.grab<0&&!a.lq?a.idle+dt:0;if(!a.idle&&i0>5)a.nz=Math.floor(Math.random()*5);if(i0<45&&a.idle>=45)mluv(zv('predeni',.45));else if(i0>45&&!a.idle){try{hlas?.stop()}catch(e){}puff(a.x+.4,a.y,4,'#fff1d6aa',2,1,.4)}}
  if(S.wear.trail&&a.sp>2&&(g.tr=(g.tr||0)+dt)>.16){g.tr=0;fx.push({tr:S.wear.trail,x:a.x+a.w/2-a.d*.5,y:a.y+a.h-.08,i:g.ti=(g.ti||0)+1,vx:0,vy:0,gr:0,l:.9,m:.9,s:.1})}
- const cx=a.x+a.w/2,cy=a.y+a.h/2,R=rec(),pick=(A,s,cb)=>A.forEach(([x,y],i)=>{if(!s.includes(i)&&(Math.abs(x-cx)<.65&&Math.abs(y-cy)<.7||(UM[6]&&A===L.fish||UM[22]&&A===L.yarn)&&Math.hypot(x-cx,y-cy)<1.9)){s.push(i);cb(x,y);cnt();save()}});
+ const cx=a.x+a.w/2,cy=a.y+a.h/2,R=rec(),pick=(A,s,cb)=>A.forEach(([x,y],i)=>{if(!s.includes(i)&&(telo9b(a,cx,x,y)||(UM[6]&&A===L.fish||UM[22]&&A===L.yarn)&&Math.hypot(x-cx,y-cy)<1.9)){s.push(i);cb(x,y);cnt();save()}});
  pick(L.fish,R.fish,(x,y)=>{g.nf=(g.nf||0)+1;puff(x,y,7,'#aee3ff',2.5,1);zv('ryba',.5)});pick(L.yarn,R.yarn,(x,y)=>{puff(x,y,12,'#ff9db4',3,1);jing()});
  if(L.secret&&!R.bell&&Math.abs(L.secret[0]-cx)<.7&&Math.abs(L.secret[1]-cy)<.9){R.bell=1;puff(...L.secret,24,'#ffd23f',4,1.2,1);jing();cnt();save();say('Našel jsi schovaný zlatý zvoneček!')}
  L.cps.forEach(([x,y],i)=>{if(i>g.cp&&Math.abs(cx-x)<.6&&Math.abs(a.y+a.h-y)<.3){g.cp=i;puff(x,y-.3,10,'#ffd98a',2,1.1);zv('zvonek',.35,.7);keep(true)}});
