@@ -23,7 +23,7 @@ rameno6:{w:p=>[29,42,43][p.d-1],b(b,p){/* A = ramena: x patky, T = cíl [x od pa
 /* kočka ve skafandru, volně natočená; (x,y) = střed těla */
 const koc6=(x,y,rot,z,d,P={})=>{c.save();c.translate(x,y);c.rotate(rot);c.scale(z,z);c.translate(0,.42);paintCat(c,{...g.cat,vx:0,vy:0,gr:true,sp:0,sw:0,mw:0,sq:0,push:0,lo:0,idle:0,d,...P},{key:false,wear:S.wear});if(!S.wear.head){c.beginPath();c.arc(d*.3,-.66,.5,0,7);c.fillStyle='#bfe8ff20';c.fill();c.lineWidth=.05;c.strokeStyle='#e6f4ffc0';c.stroke()}c.restore()},
 drz6=(o,a,x,h)=>{a.x=wx(o,x)-a.w/2;a.y=o.y-h-a.h/2;a.vx=a.vy=0;a.gr=false;a.skt=g.time},
-pust6=(o,s,a,vy=-3,sv=5)=>{s.on=0;a.nj=false;a.vy=vy;a.sn=o.d;a.sv=sv;s.let=.01},
+pust6=(o,s,a,vy=-3,sv=5)=>{s.on=0;a.nj=false;a.y-=.04;a.vy=vy;a.sn=o.d;a.sv=sv;s.let=.01},
 let6=(s,a)=>{if(s.let&&(s.let+=1/120)&&(a.gr||s.let>1.4)){s.let=0;delete a.sn;delete a.sv}},
 dom6=o=>({x:o.w-.4}),ven6=(o,l,h)=>({x:o.w-.4,k:l>o.w-.7&&h<.1});
 Object.assign(EXT,{

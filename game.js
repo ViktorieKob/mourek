@@ -43,7 +43,7 @@ function press(p,i,j,x){const s=g.pz[i];
  else if(p.t=='port'){const a=g.cat,[X,Y]=p.pts[p.to[j]],c0=LC[p.col[j]];puff(a.x+.4,a.y+.4,16,c0,5,1,.7);a.x=X-a.w/2;a.y=Y-a.h;a.vx=0;a.vy=0;puff(X,Y-.6,16,c0,5,1,.7);zv('nahoru',.5,1.2);zv('dolu',.35,1.2,.12)}
  else if(p.t=='pex'){s.up.push(j);zv('klik',.5);if(s.up.length==2){if(p.c[s.up[0]]==p.c[s.up[1]]){s.hit.push(...s.up);s.up=[];jing();if(s.hit.length==p.c.length)solved(i,'Všechny dvojice! Dveře jsou otevřené.')}else s.t=1.1}}}
 const pawX=()=>L.ex.findIndex((o,i)=>EXT[o.t].can?.(o,g.ex[i],g.cat));
-function act(k){if(mode=='play'&&g.win>1.2){g.win=KON_T;return}if(mode!='play'||g.die||g.win)return;const a=g.cat;a.idle=0;
+function act(k){if(mode=='play'&&g.win>1.2){g.win=KON_T;return}if(mode!='play'||g.die&&g.die<9||g.win)return;const a=g.cat;a.idle=0;
  if(k=='j'){buf=.13;return}
  if(k=='m'){if(a.mw>0)return;a.mw=.6;S.st.meow++;if(L.ech.length){g.son=3.6;zv('bublina',.35,1,.1);zv('bublina',.18,.9,.5)}meowS();fx.push({ring:1,x:a.x+a.w/2+a.d*.5,y:a.y+.2,l:.7,m:.7});const x=a.x+a.w/2;L.mice.forEach((m,i)=>{if(a.y<m.y&&a.y>m.y-7&&x>m.l-.6&&x<m.r+.6){const q=g.mouse[i];if(q.ji>0)return;q.m=1;q.tx=cl(x,m.l+.9,m.r-.9);if(Math.abs(q.tx-m.bx)<1.5)q.tx=m.bx;q.t=2.7}});L.dogs.forEach((m,i)=>{if(a.y<m.y&&a.y>m.y-7&&x>m.l-2&&x<m.r+2){const q=g.dog[i];q.m=1;q.tx=cl(x,m.l+.8,m.r-.8)}});return}
  if(k=='g'){const di=duoIx();if(di>=0){EXT.duo.swap(L.ex[di],g.ex[di],a);return}if(g.grab>=0){g.grab=-1;return}const t=grabT();if(!t)return;if(t[0]=='drop'){const q=g.keys[g.held];q.vis=1;q.x=a.x+a.w/2-.3;q.y=a.y+.4;q.vy=0;g.held=-1}else if(t[0]=='key'){g.held=t[1];g.keys[t[1]].vis=0;jing();say('Máš klíč. Dones ho k zamčeným dveřím.')}else{g.grab=t[1];a.d=t[2];zv('drevo',.5)}return}
