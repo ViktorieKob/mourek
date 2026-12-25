@@ -134,13 +134,13 @@ function vesBg(c,ox,oy,VW,VH,G,t,n){const Q=VES[n],d=Q.d,mod=(v,m)=>((v%m)+m)%m,
 }
 {const s0=spaceSky,Z0=[THW.mesic,THW.stanice],J0=JAM[6],b1=buildLevel;spaceSky=function(c,ox,oy,VW,VH,b,t){const n=mode=='map'?-1:urV();return n>=0?vesBg(c,ox,oy,VW,VH,8,t,n):s0(c,ox,oy,VW,VH,b,t)};
  buildLevel=function(w,i){const q=w==6&&VES[i-1]?.z;THW.mesic=q||Z0[0];THW.stanice=q||Z0[1];JAM[6]=q?[mixH(q[0],'#02030c',.5),mixH(q[0],'#02030c',.78),'#0a0a22','#b0a0ff50']:J0;return b1(w,i)}}
-{const nb=nabytek;nabytek=function(k,s,w){if(s.k!='stan6')return nb(k,s,w);const x=s.x,y=s.y,W=s.w,h=s.h,Q=VES[Math.max(0,urV())];bx(k,x,y,W,h,.08,Q.z[1],.06);for(let r=0;r<h-.2;r+=.9)for(let e=0;e<W-.2;e+=1.1){const q=Math.min(1.02,W-e-.16),j=Math.min(.82,h-r-.16);if(q>.15&&j>.12){B(k,x+e+.09,y+r+.09,q,j,.06,Q.z[(Math.round(r/.9)+Math.round(e/1.1))%2?2:3]);if(q>.5&&j>.4)for(const[a,b]of[[.09,.09],[q-.09,.09],[.09,j-.09],[q-.09,j-.09]])E(k,x+e+.09+a,y+r+.09+b,.03,.03,'#00000060')}}if(y>8*Math.floor(y/8)+1.05)B(k,x-.04,y,W+.08,.13,.05,Q.k[1]);if(y+h<8*Math.floor(y/8)+7.9)B(k,x-.04,y+h-.12,W+.08,.12,.05,'#ffd23f');return 1}}
+{const nb=nabytek;nabytek=function(k,s,w){if(s.k!='stan6'&&!(w==6&&s.k=='nizko'))return nb(k,s,w);const x=s.x,y=s.y,W=s.w,h=s.h,Q=VES[Math.max(0,urV())];bx(k,x,y,W,h,.08,Q.z[1],.06);for(let r=0;r<h-.2;r+=.9)for(let e=0;e<W-.2;e+=1.1){const q=Math.min(1.02,W-e-.16),j=Math.min(.82,h-r-.16);if(q>.15&&j>.12){B(k,x+e+.09,y+r+.09,q,j,.06,Q.z[(Math.round(r/.9)+Math.round(e/1.1))%2?2:3]);if(q>.5&&j>.4)for(const[a,b]of[[.09,.09],[q-.09,.09],[.09,j-.09],[q-.09,j-.09]])E(k,x+e+.09+a,y+r+.09+b,.03,.03,'#00000060')}}if(y>8*Math.floor(y/8)+1.05)B(k,x-.04,y,W+.08,.13,.05,Q.k[1]);if(y+h<8*Math.floor(y/8)+7.9)B(k,x-.04,y+h-.12,W+.08,.12,.05,'#ffd23f');return 1}}
 {const W=WORLDS[5],D=(k,d)=>[k,{d}],pn=(k,d)=>['pan',{k,d}],vs=W.lv.flatMap(l=>l[1]),f=k=>vs.find(q=>q[0]==k),
  Q=[['Přistání na Měsíci',[D('rover6',1),['nizka',{}],D('rover6',2)]],
  ['Duhová laboratoř',[D('zmensi6',1),pn('rotace',1),D('lovec',2),D('barvy',2)]],
  ['Vesmírná stanice',[D('rameno6',1),D('gravitace',1),D('rameno6',2)]],
  ['Robotí dvojče',[D('robot2',1),D('zmensi6',2),D('robot',2)]],
- ['Bez tíže',[D('beztize6',1),pn('skoky',2),D('beztize6',2)]],
+ ['Bez tíže',[D('beztize6',1),pn('skoky',2),D('beztize6',2),['dvirka',{i:6,k:'odraz',u:7}]]],
  ['Pás asteroidů',[D('planety6',1),D('dlazdice',2),D('planety6',2)]],
  ['Řídicí středisko',[D('odpocet',2),pn('planety',1),D('rameno6',3)]],
  ['Odvrácená strana',[D('dira6',1),D('bubl',2),D('dira6',2)]],
