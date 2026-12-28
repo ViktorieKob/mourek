@@ -1,1 +1,1 @@
-const _wD={url:"https://zqmzaktxlxifwazvmmii.supabase.co",klic:"sb_publishable_ravkaKCce2dBG2hjniaYBw_vMd83ecX"};
+const _wN={url:"https://zqmzaktxlxifwazvmmii.supabase.co",klic:"sb_publishable_ravkaKCce2dBG2hjniaYBw_vMd83ecX"};

@@ -757,7 +757,7 @@
     },
     {
      "m": "Košťata se splašila! Utíkej!",
-     "r": "Nezastavuj se, bedny a díry přeskakuj. Když tě košťata dohoní, vymetou tě zpátky na začátek chodby.",
+     "r": "Nezastavuj se a dívej se dopředu. Když tě košťata dohoní, vymetou tě zpátky na začátek chodby.",
      "u": [
       7,
       10
@@ -1367,7 +1367,7 @@
    ],
    "umi": [
     "Cukrový život",
-    "Každou úroveň začínáš s jedním životem navíc."
+    "Jednou v každé úrovni ti cukrový život zachrání poslední život."
    ],
    "h": [
     "8-2",
@@ -2612,7 +2612,7 @@
    ],
    "umi": [
     "Dinosauří skořápka",
-    "V každé úrovni ti první nehoda neubere život. Skořápka praskne místo tebe."
+    "Jednou v každé úrovni skořápka praskne místo tebe, když jde o poslední život."
    ],
    "h": [
     "17-7",
