@@ -728,8 +728,7 @@
      "m": "Do myší chodby se vejde jen malinká kočka.",
      "r": "Lahvičky chytíš výskokem. Každé napití tě změní o jeden stupeň: malý, normální, obří.",
      "u": [
-      5,
-      8
+      5
      ]
     },
     {
@@ -766,6 +765,13 @@
     {
      "m": "Bludička tě promění v ducha. Duch projde zdí!",
      "r": "Duch projde mlžnou zdí, ale most ho neunese. Svíčka tě změní zpátky, tak si rozmysli, kdy ji přeskočit.",
+     "u": [
+      8
+     ]
+    },
+    {
+     "m": "Tady pomůže Micka. Ona je lehká, Mourek těžký.",
+     "r": "Koše visí na jednom laně a těžší jde vždycky dolů. Pavučina unese jen toho lehčího. Tlačítkem Vyměnit přepínáš mezi kočkami.",
      "u": [
       8
      ]
@@ -869,8 +875,7 @@
      "r": "Nafouklý přeletíš skálu. Když potřebuješ dolů, zamňoukej a vyfoukneš se.",
      "u": [
       1,
-      5,
-      9
+      5
      ]
     },
     {
@@ -942,6 +947,13 @@
      "u": [
       9,
       10
+     ]
+    },
+    {
+     "m": "Přes nádrž se dostane jen Micka v bublině.",
+     "r": "Bublina ve vodě pomalu klesá a měch dole ji zvedá. Kdo nastoupí nahoru na můstek a kdo bude foukat?",
+     "u": [
+      9
      ]
     }
    ],
@@ -1080,8 +1092,7 @@
      "m": "Robotická paže tě přenese. Skoč do košíku!",
      "r": "Skoč do žlutého košíku. Pak kolečkem ukazuj, kam má košík letět: nahoru, dolů i do stran. Doleť s ním k zelené šipce a vyhni se červeným paprskům.",
      "u": [
-      3,
-      7
+      3
      ]
     },
     {
@@ -1132,6 +1143,13 @@
     {
      "m": "Odpočet do startu! Stoupni na čísla od nejvyššího k jedničce.",
      "r": "Splněná čísla svítí zeleně a už nevadí. Ostatní přeskakuj, jinak odpočet začne znovu.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Mourek a Micka jsou spojení jedním lanem.",
+     "r": "Vyskoč na první kroužek. Jedna kočka se drží a druhá kolem ní krouží. Když proletí u kroužku, zmáčkni Skok a chytí se.",
      "u": [
       7
      ]
