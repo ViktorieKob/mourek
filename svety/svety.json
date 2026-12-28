@@ -1285,8 +1285,7 @@
      "m": "Tlapkou zmrazíš vodotrysky v ledové sloupy!",
      "r": "Počkej, až budou vodotrysky tak vysoko, abys po nich přeskákal, a klepni Tlapkou. Led po chvilce roztaje, začne blikat.",
      "u": [
-      5,
-      9
+      5
      ]
     },
     {
@@ -1336,6 +1335,13 @@
       "zahrada",
       "zamek",
       "vesmir"
+     ]
+    },
+    {
+     "m": "Led drží, jen dokud na něj svítí lucerna.",
+     "r": "Na věži sedí Micka u lucerny. Když ji máš ty, páčkou posouváš světlo. Osvícený led ztuhne a chvilku vydrží, nad teplými prameny roztaje dřív.",
+     "u": [
+      9
      ]
     },
     {
@@ -1410,8 +1416,7 @@
      "m": "Vystříkej si šlehačku pod tlapky!",
      "r": "Vyskoč a ve vzduchu klepni na Tlapku. Pod Mourkem se objeví kopeček šlehačky, ze kterého můžeš skočit dál. Máš čtyři, třešnička ti je doplní.",
      "u": [
-      1,
-      9
+      1
      ]
     },
     {
@@ -1493,6 +1498,13 @@
      "r": "Šlápni do polevy a pak na sušenku. Sušenka si nechá poslední barvu, tak přeskoč všechno, na co šlápnout nechceš.",
      "u": [
       7
+     ]
+    },
+    {
+     "m": "Oba běží naráz a každý má své tlačítko.",
+     "r": "Skokem skáče Mourek dole. Tlačítko Micka skočí s Mickou nahoře. Když jeden zakopne, vrátí se oba kousek zpátky.",
+     "u": [
+      9
      ]
     }
    ],
@@ -1645,8 +1657,8 @@
      ]
     },
     {
-     "m": "Plošiny lítají jako splašené. Zastav čas!",
-     "r": "Dívej se a vyskoč do modrých hodin ve chvíli, kdy plošiny stojí jako schody. Čas se zastaví na čtyři vteřin.",
+     "m": "Kdo zrovna není na řadě, tomu se zastaví čas.",
+     "r": "Zastaví se úplně přesně tam, kde je, třeba i ve vzduchu. A pak se na něj dá šlápnout.",
      "u": [
       8
      ]
@@ -1795,8 +1807,8 @@
      ]
     },
     {
-     "m": "Doplň písmenko a slovo ožije!",
-     "r": "Písmenko chytíš výskokem, u slova ho vložíš Tlapkou. Obrázek u slova ukazuje, jaká překážka tě čeká. Některé písmenko se hodí na víc míst, tak si je rozmysli. Tlapkou ho můžeš zase vzít zpátky.",
+     "m": "Micka má tlapky od inkoustu.",
+     "r": "Tlapkou zavře knihu a její obrázek se obtiskne na druhou stránku. Na obrázku se dá stát. Vydrží tam jen dva poslední.",
      "u": [
       7
      ]
