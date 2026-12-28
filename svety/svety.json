@@ -709,16 +709,16 @@
      ]
     },
     {
-     "m": "Obří knihy! Skákej z jedné na druhou.",
-     "r": "Běž doprava a na každé knize zmáčkni Skok. Na levé stránce tě list vymrští výš, takže dosáhneš i na rybičky nahoře.",
+     "m": "Obří knihy! Vyskoč z levé stránky.",
+     "r": "Na obyčejný skok je propast moc široká. Na levé stránce zmáčkni Skok, list se otočí a vymrští tě až na další knihu. Z pravé stránky nedoskočíš.",
      "u": [
       3,
       9
      ]
     },
     {
-     "m": "Létají tu šípy! Vlez do brnění a projdi jimi.",
-     "r": "V brnění ti šípy nevadí, ale neskáče se v něm. Tlačítkem Skok z něj vyskočíš ven.",
+     "m": "Létají tu šípy! Jak se dostat na druhou stranu?",
+     "r": "Na kožíšek jsou šípy moc ostré. Rozhlédni se po sále, co z toho by takový déšť šípů vydrželo.",
      "u": [
       4,
       10
