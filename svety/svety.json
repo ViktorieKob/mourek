@@ -709,8 +709,8 @@
      ]
     },
     {
-     "m": "Obří knihy! Stoupni si na levou stránku a dej Tlapka.",
-     "r": "Stránka se otočí a vymrští tě na další knihu. Čím blíž stojíš ke kraji, tím dál letíš. Moc blízko u hřbetu nedoletíš.",
+     "m": "Obří knihy! Skákej z jedné na druhou.",
+     "r": "Běž doprava a na každé knize zmáčkni Skok. Na levé stránce tě list vymrští výš, takže dosáhneš i na rybičky nahoře.",
      "u": [
       3,
       9
