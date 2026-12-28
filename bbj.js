@@ -1,0 +1,1 @@
+const _wE={url:"https://zqmzaktxlxifwazvmmii.supabase.co",klic:"sb_publishable_ravkaKCce2dBG2hjniaYBw_vMd83ecX"};

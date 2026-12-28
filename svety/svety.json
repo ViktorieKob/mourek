@@ -1,0 +1,6226 @@
+{
+ "mourek": [
+  {
+   "k": "dum",
+   "o": "dum",
+   "n": 1,
+   "nazev": "Dům",
+   "text": "Tady všechno začíná. Je noc, všichni spí a Mourek konečně může zjistit, co se skrývá za zamčenými dveřmi. Otevírá trezor, hraje na obří klavír a v jedné chodbě ho doprovodí jen stíny od svíčky.",
+   "konec": [
+    "Obří vysavač",
+    "Rozjede se přímo na tebe. Vyskoč na polici, nech ho narazit do zdi a skoč mu na červené tlačítko!"
+   ],
+   "umi": [
+    "Šplhání",
+    "Kde visí závěs se zlatou tlapkou, drž se u něj a klepej na Skok. Mourek vyleze nahoru."
+   ],
+   "h": [
+    "1-3",
+    -1,
+    4.5
+   ],
+   "urovne": [
+    "Zamčený trezor",
+    "Jiskřivý koberec",
+    "Obří klavír",
+    "Tekutá kočka",
+    "Starý sklep",
+    "Lhavé vázy",
+    "Stíny na zdi",
+    "Výpadek proudu",
+    "Tajná chodba",
+    "Noc v domě"
+   ],
+   "w": 1,
+   "ukoly": [
+    {
+     "m": "Dveře drží otevřené jen to, co leží na červeném polštáři.",
+     "r": "Krabici přeskoč a dotlač ji na polštář z druhé strany.",
+     "u": [
+      1,
+      7
+     ]
+    },
+    {
+     "m": "Pozor na vysavač! Drž se nahoře.",
+     "r": "Z police na polici, dolů skoč až úplně na konci.",
+     "u": [
+      1,
+      6,
+      8
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Klíč leží na skříni. Krabici za bednou musíš nejdřív odtáhnout.",
+     "r": "Stoupni si vpravo od krabice, dej Chytit a couvej. Pak ji přeskoč a dotlač ke skříni.",
+     "u": [
+      2,
+      7
+     ],
+     "j": [
+      "kniha"
+     ]
+    },
+    {
+     "m": "Chlupatý koberec dělá jiskry! Nabij se a rozsviť lampy.",
+     "r": "Každé přejití koberce ti dá jeden blesk. Číslo na lampě říká, kolik jich chce, ani víc, ani míň. Když koberec přeskočíš, nic nepřibude.",
+     "u": [
+      2,
+      9
+     ]
+    },
+    {
+     "m": "Pexeso! Otáčej obrázky tlapkou a najdi všechny dvojice.",
+     "r": "Pamatuj si, co kde bylo. Dvě stejné karty zůstanou otočené.",
+     "u": [
+      2
+     ],
+     "j": [
+      "kniha"
+     ]
+    },
+    {
+     "m": "Obraz ukazuje páky, ale přečti si i cedulku pod nimi.",
+     "r": "Která páka je na obraze vpravo, ta má být vlevo, a obráceně.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Obří klavír! Zahraj tlapkami melodii z notového papíru.",
+     "r": "Barvy na papíře jdou zleva doprava. Klávesu, která nemá znít, přeskoč. Když se spleteš, začni melodii znovu.",
+     "u": [
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Pod podlahou bydlí myš. Postav se pod žlutou šipku nad sýrem a zamňoukej. Myš přiběhne, a dokud jí, dveře jsou otevřené.",
+     "r": "Myš nech u sýra a běž ke dveřím. Kolečko nad sýrem ukazuje, jak dlouho ještě bude jíst.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Kočka je tekutá! U topení se Mourek rozteče.",
+     "r": "Tekutý proteče i tou nejmenší škvírou, ale neumí skákat a mříží v podlaze by vytekl. Led ho zase dá dohromady.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Dva polštáře, dvě krabice. Jedna je v tunelu, druhá nahoře.",
+     "r": "Krabici z tunelu dotlač až na modrý polštář. Horní shoď dolů, protlač tunelem a nech na červeném.",
+     "u": [
+      4,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Nastav hodiny přesně podle cedule.",
+     "r": "Levá šňůra posune hodiny o hodinu, pravá o čtvrthodinu. Čtvrt na pět je 4:15 a tři čtvrtě na pět je 4:45.",
+     "u": [
+      5
+     ],
+     "j": [
+      "vez"
+     ]
+    },
+    {
+     "m": "Výtah nemá proud. Najdi páku.",
+     "r": "Páka je na horní polici. Přepni ji tlapkou a stoupni si do výtahu.",
+     "u": [
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Myši ti tancují nad hlavou! Zažeň je mňoukáním do jejich děr.",
+     "r": "Myš uteče tři kroky od tebe. Každá zaleze jen do díry své barvy. Šipka u myši ukazuje, kam poběží, když teď mňoukneš.",
+     "u": [
+      5,
+      9
+     ],
+     "j": [
+      "strechy"
+     ]
+    },
+    {
+     "m": "Klíč je tam, kde svítí jen jedna fajfka. Postav se ke každé váze a podívej se.",
+     "r": "Postav se ke každému a uvidíš, co by platilo, kdyby klíč měl zrovna on. Správně je to tam, kde svítí jen jedna fajfka.",
+     "u": [
+      6
+     ],
+     "j": [
+      "kniha"
+     ]
+    },
+    {
+     "m": "Polštář stáhne plošinu dolů. Jak z něj slezeš, zase stoupá.",
+     "r": "Počkej na polštáři, až je plošina úplně dole. Pak naplno běž a skoč na ni.",
+     "u": [
+      6,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Svíčka dělá na zdi stíny. Trefíš se do světlého obrysu?",
+     "r": "Blíž ke svíčce je stín větší, dál menší. Stoupni si tak, aby stín obrys přesně vyplnil, a chvilku počkej. Dej pozor, kam se Mourek dívá.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Rozsviť všechny lampy. Tečky ukazují, které lampy šňůra přepne.",
+     "r": "Začni třeba šňůrou, která přepíná zhasnutou lampu. Dvojí zatažení za stejnou šňůru se vyruší. Stačí zatáhnout 2×.",
+     "u": [
+      8
+     ]
+    },
+    {
+     "m": "Klíč leží na vysoké skříni. Krabici u zdi chytíš a odtáhneš.",
+     "r": "Stoupni si ke krabici, dej Chytit a táhni ji doprava. Pak ji dotlač ke skříni a vyskoč na ni.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "Čtyři páky otevírají dveře. Jak mají stát, ukazuje obraz v kuchyni.",
+     "r": "Obraz visí nad skříní. Dívej se na barvy: modrá, žlutá a červená vpravo, zelená vlevo.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "Výtah nemá proud a po chodbě jezdí vysavač. Drž se nahoře.",
+     "r": "Po policích doskáčeš až k páce. Tlapkou ji přepni a seskoč vpravo k výtahu.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "V podlaze bydlí myš. Přijde tam, odkud zamňoukáš.",
+     "r": "Zamňoukej přesně nad sýrovým tlačítkem a hned utíkej doleva ke dveřím.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "Klíč je v jedné váze. Pravdu říká jen jedna, ostatní lžou.",
+     "r": "Postav se ke každé váze a uvidíš, co by platilo, kdyby byl klíč zrovna v ní. Správně je to tam, kde svítí jen jedna fajfka.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "Rozsviť všechny čtyři lampy. Tečky ukazují, které lampy šňůra přepne.",
+     "r": "Zatáhni za první, druhou a třetí šňůru. Čtvrté si nevšímej.",
+     "u": [
+      10
+     ]
+    },
+    {
+     "m": "Obří vysavač ti stojí v cestě k hostině!",
+     "r": "Rozjede se přímo na tebe. Vyskoč na polici, nech ho narazit do zdi a skoč mu na červené tlačítko!",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Trezor",
+     "r": "Nastav čísla tak, aby u všech vět byla zelená fajfka. Pak dej Otevřít.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Rozházený obraz",
+     "r": "Poskládej obrázek. Klepni na dílek vedle mezery.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Podezřelé klubko",
+     "r": "Jedno klubko je těžší než ostatní. Najdi ho.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Sklad",
+     "r": "Dotlač krabice na polštáře. Krabici umíš jen tlačit.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Kočky na gauči",
+     "r": "Posaď kočky tak, aby platilo všechno, co je napsané.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Dráty",
+     "r": "Propoj stejné barvy. Dráty se nesmí křížit a musí zaplnit všechna políčka.",
+     "u": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "k": "zahrada",
+   "o": "zahrada",
+   "n": 2,
+   "nazev": "Zahrada",
+   "text": "Za dveřmi voní tráva a hned vedle hlídá sousedův pes. Mourek se veze na kutálející se dýni, létá na čmelákovi a hadicí vypěstuje květiny tak vysoké, že se po nich dá vylézt.",
+   "konec": [
+    "Krtek Hrabal",
+    "Sleduj hromádku hlíny. Ukazuje, kterou dírou krtek vykoukne. Sedni si na ni dřív než on!"
+   ],
+   "umi": [
+    "Hrabání",
+    "Hromádku hlíny se zlatou tlapkou rozhrabeš tlačítkem Tlapka."
+   ],
+   "h": [
+    "2-2",
+    0,
+    4
+   ],
+   "urovne": [
+    "Dýňové pole",
+    "Rozkvetlé záhony",
+    "Dětské hřiště",
+    "Růžový oblouk",
+    "Čmeláčí louka",
+    "Sousedův pes",
+    "Krtčí chodby",
+    "Bouřka v sadu",
+    "Koruna stromu",
+    "Zahradní slavnost"
+   ],
+   "w": 2,
+   "ukoly": [
+    {
+     "m": "Myška ukradla klíč! Drž Lov, připlíž se k ní, zastav a pusť.",
+     "r": "Drž tlačítko Lov a kolečkem se plíž, tak tě myška neslyší. Kousek před ní se zastav, Mourek zavrtí zadečkem, a pak Lov pusť. Když půjdeš normálně, uteče do díry. Pod nízkou zdí se dá taky jen plížit.",
+     "u": [
+      1
+     ],
+     "j": [
+      "zamek",
+      "vesmir",
+      "hory"
+     ]
+    },
+    {
+     "m": "Vyskoč na dýni a dojeď do cíle!",
+     "r": "Dýně jede sama. Skokem ji přeneseš přes louže a ježky, skoč na svítícím kousku trávy. Páčkou dopředu zrychlíš, dozadu brzdíš. Cíl je pruhovaná brána.",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Med lepí! Umedlená kočka vyleze i po kolmé skále.",
+     "r": "Vyskoč do včelího úlu a pak se prostě tlač na skálu.",
+     "u": [
+      1,
+      7
+     ]
+    },
+    {
+     "m": "Zalij květiny hadicí a vyrostou ti z nich schody!",
+     "r": "Postav se ke kohoutku. Páčkou doprava zaliješ další květinu, doleva předchozí. Vodu na ní chvíli podrž, než vyroste. Až rozkvetou všechny, přeskáčeš po nich.",
+     "u": [
+      2,
+      9
+     ]
+    },
+    {
+     "m": "Posbírej tři motýly a přeletíš s nimi celou propast!",
+     "r": "Ke dvěma stačí doběhnout a vyskočit. Třetí spí nahoře, probuď ho zamňoukáním. Pak se rozběhni přes okraj a motýli tě ponesou. Skokem vyletíš výš.",
+     "u": [
+      2,
+      10
+     ]
+    },
+    {
+     "m": "Přeskákej po houpačkách na druhou stranu!",
+     "r": "Skoč na první houpačku, Mourek se rozhoupe sám. Dej Skok, když letí dopředu a tečky zezelenají. Když ho dáš moc brzy, nic se nestane.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Ťukni na ptáčka a poslouchej. Pak zahraj na zvonky stejnou melodii.",
+     "r": "Sleduj, které zvonky se rozsvítí a v jakém pořadí. Ptáček ti melodii zopakuje, kolikrát chceš.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Růže poroste tam, kam jí ukážeš!",
+     "r": "Sedni na poupě a kolečkem veď růži mezi trním až ke zlatému oblouku. Když kolečko pustíš, počká. Kolem nůžek projdi, když jsou zavřené.",
+     "u": [
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Čmelák tě sveze! Naber pyl a otevři květinové brány.",
+     "r": "Kolečkem řídíš let na všechny strany. Dotkni se květu s pylem a dones ho k bráně stejné barvy. Vyhni se pavučinám a vlaštovkám.",
+     "u": [
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Přetahovaná se psem! Tahá se tlačítkem Skok.",
+     "r": "Tahá se tlačítkem Skok. Nahoře běhá tlapka po liště: když je v zeleném, zmáčkni Skok a Mourek zatáhne. Mimo zelenou mu to podklouzne.",
+     "u": [
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Pes hlídá cestu a běhá rychleji než ty. Slyší ale na mňoukání!",
+     "r": "Na první plošině zamňoukej. Pes přiběhne pod tebe a chvíli čenichá. Mezitím přeskákej na druhou stranu.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Postřikovače! Kočky vodu nesnáší.",
+     "r": "Počkej těsně před vodou. Až přestane stříkat, proběhni.",
+     "u": [
+      7
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Namoč se v rybníčku a zalij semínko. Květina tě vynese nahoru!",
+     "r": "Mokrá kočka se u semínka oklepe a květina vyroste i s ní. Pak skoč z květu na skálu.",
+     "u": [
+      8,
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Převozník",
+     "r": "Převez všechny na druhý břeh.",
+     "u": [
+      4,
+      10
+     ]
+    },
+    {
+     "m": "Konve",
+     "r": "Klepni na konev, ze které liješ, a pak na tu, do které liješ. Zkus pořád plnit střední konev a z ní přelévat do nejmenší.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Včelí cesta",
+     "r": "Projdi jedním tahem všechny pláství. Žádnou nesmíš navštívit dvakrát.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Zavlažování",
+     "r": "Otáčej trubky, až voda doteče ke všem květinám.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Květinové záhony",
+     "r": "V každém řádku, sloupci i záhonu smí být každá květina jen jednou.",
+     "u": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "strechy",
+   "o": "strechy",
+   "n": 3,
+   "nazev": "Střechy v noci",
+   "text": "Město spí a nad ním vedou úplně jiné cesty. Po taškách se klouže, z prádelní šňůry je lanovka, z holubů výtah a přes bouřku pomůže jen starý deštník.",
+   "konec": [
+    "Sova Hůvalda",
+    "Střemhlav letí na místo, kde stojíš. Schovej se těsně za komín, ať do něj narazí!"
+   ],
+   "umi": [
+    "Plachtění",
+    "U zlaté tlapky klepni ve vzduchu ještě jednou na Skok a Mourek pluje na šátku. Dalším klepnutím ho složí."
+   ],
+   "h": [
+    "3-1",
+    null,
+    5
+   ],
+   "urovne": [
+    "Klouzačka po střechách",
+    "Prádelní lanovka",
+    "Bouřka",
+    "Holubí pošta",
+    "Kdo bydlí za oknem",
+    "Poslední tramvaj",
+    "Ohňostroj",
+    "Soví hlídka",
+    "Sníh na střechách",
+    "Noc nad městem"
+   ],
+   "w": 3,
+   "ukoly": [
+    {
+     "m": "Šikmé střechy kloužou! Vyběhni nahoru a pak se nech svézt.",
+     "r": "Čím delší svah, tím větší rychlost. Na konci střechy tě okap sám vymrští na další. Když na konci zmáčkneš Skok, doletíš ještě dál.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Kočičí sbor zkouší písničku! Po liště běží světýlko. Zmáčkni Mňau pokaždé, když doběhne na tlapku.",
+     "r": "Nemusíš je trefit všechny najednou. Rozsvícená tlapka svítí dál a světýlko běží pořád dokola.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Prádelní šňůry! Naskoč do koše a jeď.",
+     "r": "Koš se rozjede, jakmile do něj skočíš. Než dojede na konec, přeskoč do dalšího. Kde na šňůře sedí holub, přeskoč do koše pod ním.",
+     "u": [
+      2,
+      9
+     ]
+    },
+    {
+     "m": "Bouřka! Vezmi si deštník a leť.",
+     "r": "S deštníkem padáš pomaličku. Nad komíny, ze kterých stoupá teplý kouř, tě to zvedne. Kde blikne mrak, tam za chvilku udeří blesk.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Vítr! Fouká proti tobě a skok pak zkrátí.",
+     "r": "Schovej se za komínek a skoč, až se vítr utiší. Pozná se to podle praporku.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Holubí výtahy! Zamňoukej, když na některém stojíš.",
+     "r": "Po každém zamňoukání se holubi prohodí: kdo byl dole, vyletí nahoru, a kdo byl nahoře, slétne. Na vysoký komín potřebuješ být nahoře.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Přes zeď se nedá přeskočit. Zkus to okny!",
+     "r": "Stoupni si před okno a dej Tlapka. Mourek vleze dovnitř a vykoukne z druhého okna se stejně barevným závěsem. Potřebuješ se dostat úplně nahoru doprava.",
+     "u": [
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Myši ti tancují nad hlavou! Zažeň je mňoukáním do jejich děr.",
+     "r": "Myš uteče tři kroky od tebe. Každá zaleze jen do díry své barvy. Šipka u myši ukazuje, kam poběží, když teď mňoukneš.",
+     "u": [
+      5
+     ],
+     "j": [
+      "dum"
+     ]
+    },
+    {
+     "m": "Poslední noční tramvaj! Vyskoč na střechu.",
+     "r": "Jakmile na ni naskočíš, rozjede se. Nízké cedule přeskakuj, pod visícími dráty zůstaň dole.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Ohňostroj! Naskoč na raketu a drž se.",
+     "r": "Raketa se pod tebou odpálí a nahoře vybuchne. Výbuch tě vyhodí dopředu, ve vzduchu si pak doveď Mourka na další raketu.",
+     "u": [
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Rozhrab Tlapkou hlínu a najdi zakopaný klíč.",
+     "r": "Šipka na vyhrabané hromádce ukazuje, kterým směrem klíč leží. Začni uprostřed, máš jen pár pokusů.",
+     "u": [
+      7
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Sovy hlídají! Černou kočku ve tmě neuvidí.",
+     "r": "Komín tě obalí sazemi a jsi neviditelný. Louže přeskakuj, jinak se umyješ.",
+     "u": [
+      8
+     ]
+    },
+    {
+     "m": "Hvězdné kameny drží, jen když Mourek svítí!",
+     "r": "Vyskoč do lucerny se světluškami a rozsvítíš se. Světlo vydrží pár vteřin, uprostřed je další lucerna.",
+     "u": [
+      8
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Měsíční paprsek",
+     "r": "Otáčej zrcadla, aby paprsek rozsvítil všechny hvězdy.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Co chybí?",
+     "r": "Najdi pravidlo a vyber, co patří na místo otazníku.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Věž z polštářů",
+     "r": "Přenes celou věž úplně doprava. Větší polštář nesmí ležet na menším.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Souhvězdí",
+     "r": "Obtáhni celé souhvězdí jedním tahem. Po každé čáře smíš jen jednou.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Ucpaná půda",
+     "r": "Posouvej nábytek a dostaň Mourka ke dveřím vpravo.",
+     "u": [
+      9
+     ]
+    },
+    {
+     "m": "Okno do tmy",
+     "r": "Čísla říkají, jak dlouhé řady svítících oken jsou v řádku a sloupci.",
+     "u": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "zamek",
+   "o": "zamek",
+   "n": 4,
+   "nazev": "Starý zámek",
+   "text": "Padací most se spouští šlapacím kolem a v knihovně jsou knihy větší než kočka. V brnění se špatně chodí, zato z děla se dá doletět docela daleko.",
+   "konec": [
+    "Železná stráž",
+    "Zazvoň na tři zvony Tlapkou. Hýbej se, jen když se stráž dívá jinam!"
+   ],
+   "umi": [
+    "Čmuchání",
+    "Když chvíli stojíš, Mourek zavětří a šipka ukáže k nejbližší rybičce nebo klubíčku, které ti chybí."
+   ],
+   "h": [
+    "4-6",
+    null,
+    5
+   ],
+   "urovne": [
+    "Padací most",
+    "Hostina",
+    "Obří knihovna",
+    "Zbrojnice",
+    "Alchymistova dílna",
+    "Dělostřelci",
+    "Splašená košťata",
+    "Hřbitůvek",
+    "Věž v oblacích",
+    "Trůnní sál"
+   ],
+   "w": 4,
+   "ukoly": [
+    {
+     "m": "Šlapací kolo! Vlez dovnitř a běž.",
+     "r": "Běháním se zvedá mříž nebo spouští most. Pak z kola vyskoč a utíkej, za chvilku se to zase vrátí. Čím déle běžíš, tím víc máš času.",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Hostina! Dort je moc vysoký, ale limonáda pomůže.",
+     "r": "Vyskoč na zátku a šestkrát pohni páčkou doleva a doprava. Až se rozsvítí všechna světýlka, zmáčkni Skok a limonáda tě vystřelí přímo na dort.",
+     "u": [
+      2,
+      9
+     ]
+    },
+    {
+     "m": "Myška ukradla klíč! Drž Lov, připlíž se k ní, zastav a pusť.",
+     "r": "Drž tlačítko Lov a kolečkem se plíž, tak tě myška neslyší. Kousek před ní se zastav, Mourek zavrtí zadečkem, a pak Lov pusť. Když půjdeš normálně, uteče do díry. Pod nízkou zdí se dá taky jen plížit.",
+     "u": [
+      2,
+      7,
+      9
+     ],
+     "j": [
+      "zahrada",
+      "vesmir",
+      "hory"
+     ]
+    },
+    {
+     "m": "Obří knihy! Stoupni si na levou stránku a dej Tlapka.",
+     "r": "Stránka se otočí a vymrští tě na další knihu. Čím blíž stojíš ke kraji, tím dál letíš. Moc blízko u hřbetu nedoletíš.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Létají tu šípy! Vlez do brnění a projdi jimi.",
+     "r": "V brnění ti šípy nevadí, ale neskáče se v něm. Tlačítkem Skok z něj vyskočíš ven.",
+     "u": [
+      4,
+      10
+     ]
+    },
+    {
+     "m": "Do myší chodby se vejde jen malinká kočka.",
+     "r": "Lahvičky chytíš výskokem. Každé napití tě změní o jeden stupeň: malý, normální, obří.",
+     "u": [
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Duch se stydí! Když se na něj díváš, schová si oči a stojí.",
+     "r": "Čelem k duchovi jsi v bezpečí. Přeskoč ho a pak rychle pryč. Když tě dohání, otoč se na něj.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Rytíři spí ve stoje. Probuď mňoukáním všechny najednou!",
+     "r": "Mňouknutí slyší jen rytíři poblízku, poznáš je podle kroužku. Kdo spal, ten se vzbudí. Kdo byl vzhůru, ten zase usne. Zkus stát i mezi nimi.",
+     "u": [
+      5,
+      6
+     ]
+    },
+    {
+     "m": "Dělová střela jsi ty! Vlez do děla.",
+     "r": "Dělo se pomalu kývá a tečky ukazují, kam poletíš. Když míří na další dělo, zmáčkni Skok.",
+     "u": [
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Košťata se splašila! Utíkej!",
+     "r": "Nezastavuj se, bedny a díry přeskakuj. Když tě košťata dohoní, vymetou tě zpátky na začátek chodby.",
+     "u": [
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Bludička tě promění v ducha. Duch projde zdí!",
+     "r": "Duch projde mlžnou zdí, ale most ho neunese. Svíčka tě změní zpátky, tak si rozmysli, kdy ji přeskočit.",
+     "u": [
+      8
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Lávky přes příkop",
+     "r": "Spoj věže lávkami. Číslo říká, kolik lávek z věže vede.",
+     "u": [
+      1
+     ]
+    },
+    {
+     "m": "Tajné písmo",
+     "r": "Znaky, které se opakují, prozradí nejvíc. Najdi na svitku stejný znak a podívej se, které písmeno mu patří.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Šachový kůň",
+     "r": "Projdi s koněm všechna políčka. Každé se po odskoku propadne.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Lektvary",
+     "r": "V každé lahvičce má zůstat jen jedna barva.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Spící duchové",
+     "r": "Odkryj všechna políčka, kde duch nespí.",
+     "u": [
+      8
+     ]
+    },
+    {
+     "m": "Vitráž",
+     "r": "Vybarvi sklíčka. Dvě stejné barvy se nesmí dotýkat.",
+     "u": [
+      9
+     ]
+    },
+    {
+     "m": "Kouzelný portál",
+     "r": "Natoč všechny kruhy tak, aby drahokamy byly nahoře.",
+     "u": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vrak",
+   "o": "vrak",
+   "n": 5,
+   "nazev": "Potopený vrak",
+   "text": "Na dně moře leží loď plná pokladů. Mourek pluje v proudech, řídí ponorku, krade se kolem murén a zjistí, že i chobotnice je lechtivá.",
+   "konec": [
+    "Chobotnice Inka",
+    "Vypustila inkoust a nic není vidět! Mňoukni a na chvilku ji uvidíš. Pak se posune o jeden kámen tam, kam se dívá. Ťukni Tlapkou do správného!"
+   ],
+   "umi": [
+    "Mňoukací bublina",
+    "U zlaté tlapky mňoukni a vyletí velká bublina. Naskoč na ni a vyveze tě nahoru."
+   ],
+   "h": [
+    "5-2",
+    null,
+    5
+   ],
+   "urovne": [
+    "Skok do vody",
+    "Korálový útes",
+    "Vrak na dně",
+    "Rybářská zátoka",
+    "Kapitánova kajuta",
+    "Žraločí zátoka",
+    "Strojovna",
+    "Temná hlubina",
+    "Chobotničí doupě",
+    "Poklad kapitána"
+   ],
+   "w": 5,
+   "ukoly": [
+    {
+     "m": "Rybář spustil háky. Chyť se a nech se vytáhnout!",
+     "r": "Vyskoč na hák a on tě zvedá. Jakmile jsi výš než skála, zmáčkni Skok a přeleť ji. Když to nestihneš, hák zase sjede dolů a jede znovu. Rezavý hák se utrhne.",
+     "u": [
+      1,
+      4
+     ]
+    },
+    {
+     "m": "Fuj, ježatá ryba! Mourek se po ní nafoukne a vznáší se.",
+     "r": "Nafouklý přeletíš skálu. Když potřebuješ dolů, zamňoukej a vyfoukneš se.",
+     "u": [
+      1,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Muréna si nevšimne toho, kdo má barvu jako její korál!",
+     "r": "Sasanky tě obarví. Vyskoč do té, která má stejnou barvu jako korálový útes před tebou.",
+     "u": [
+      2,
+      6
+     ]
+    },
+    {
+     "m": "Mořský proud! Skoč do něj a nech se unášet.",
+     "r": "Tlačítkem Skok přepínáš, jestli na rozcestí popluješ nahoru, nebo dolů. Podívej se dopředu, kde je mříž. Některé mříže se otevírají a zavírají.",
+     "u": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Tři rybičky se ztratily mamince. Najdi je a přiveď je k ní.",
+     "r": "Rybičky k tobě připlavou, když se jich dotkneš. Dvě jsou na policích na začátku. Když nějakou mineš, vrať se pro ni, šipka u Mourka ti ukáže kam.",
+     "u": [
+      2
+     ]
+    },
+    {
+     "m": "Kohout mění hladinu vody. Doplav na sudu k průlezu!",
+     "r": "Klepni Tlapkou na kohout a rychle si stoupni na sud. Voda ho zvedne. Průlezy jsou různě vysoko, tak zkoušej, která výška sedí.",
+     "u": [
+      3,
+      5
+     ]
+    },
+    {
+     "m": "Kameny tu nejsou vidět. Zkus zamňoukat!",
+     "r": "Mňouknutí se odrazí od neviditelných kamenů a na chvíli je rozsvítí. Zapamatuj si je, nebo mňoukej i cestou.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Žralok hlídá! Schovej se do vysokých řas.",
+     "r": "V řasách tě nevidí. Počkej, až propluje kolem, a běž do dalších, dokud je k tobě zády.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Tvoje vlastní ponorka! Vlez dovnitř.",
+     "r": "Kolečkem jedeš dopředu a dozadu. Každé klepnutí na Skok tě nadnese, jinak pomalu klesáš. Tlapkou vypustíš torpédo a rozbiješ kameny. Minám se vyhni.",
+     "u": [
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Pozor, murény! Drž Lov a proplíž se kolem nich.",
+     "r": "Muréna vyjede po každém, kdo běží nebo skáče. Plížení neslyší. Ta s otevřenýma očima tě ale i vidí, před ní počkej, až oči zavře.",
+     "u": [
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Chobotnice má zatočená chapadla. Polechtej ji!",
+     "r": "Každé lechtací místo hýbe několika chapadly najednou: natažené se stočí a stočené se natáhne. Barvy ukazují, která to jsou. Potřebuješ všechna natažená.",
+     "u": [
+      9,
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Nákladní prostor",
+     "r": "Narovnej náklad tak, aby nezbylo žádné volné místo.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Rybářské sítě",
+     "r": "Rozděl celé moře na obdélníkové sítě.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Kapitánova páka",
+     "r": "Zavěs všechna závaží tak, aby byla páka rovně.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Želva v proudu",
+     "r": "Doveď želvu k perle. Proud ji nese, dokud do něčeho nenarazí.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Ponorka na klíček",
+     "r": "Naplánuj cestu, která posbírá všechny perly.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Krabi u mušlí",
+     "r": "Každá mušle má vedle sebe jednoho kraba.",
+     "u": [
+      9
+     ]
+    },
+    {
+     "m": "Zamotaná lana",
+     "r": "Rozmotej lana, aby se žádná dvě nekřížila.",
+     "u": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vesmir",
+   "o": "vesmir",
+   "n": 6,
+   "nazev": "Vesmír",
+   "text": "Přitažlivost tu platí jen někdy. Obíhá se kolem malých planet, odráží se v beztíži a barvy se vylévají přímo na kožíšek, protože branou projde jen kočka správné barvy.",
+   "konec": [
+    "Kapitán Zorg",
+    "Talíř míří přímo na tebe. Stoupni si na zrcadlo, a až se paprsek nabije, uskoč. Paprsek se mu odrazí!"
+   ],
+   "umi": [
+    "Hvězdný magnet",
+    "Rybičky k Mourkovi přiletí samy, stačí jít kolem."
+   ],
+   "h": [
+    "6-1",
+    null,
+    4
+   ],
+   "urovne": [
+    "Přistání na Měsíci",
+    "Duhová laboratoř",
+    "Vesmírná stanice",
+    "Robotí dvojče",
+    "Bez tíže",
+    "Pás asteroidů",
+    "Řídicí středisko",
+    "Odvrácená strana",
+    "Mimozemská základna",
+    "Start rakety"
+   ],
+   "w": 6,
+   "ukoly": [
+    {
+     "m": "Měsíční vozítko! Nastup a rozjeď ho.",
+     "r": "Do prudkého kopce to samo nevyjede. Couvni, rozhoupej se a naber rychlost. Skokem vozítko nadskočí přes balvan. Gejzír tě vystřelí nahoru.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Na Měsíci doskočíš mnohem výš. Posbírej tři palivové články!",
+     "r": "Skákej z asteroidu na asteroid a články chytej cestou. Asteroid se pod tebou pomalu propadá.",
+     "u": [
+      1
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Tlapkou se zmenšíš, další Tlapkou zase vyrosteš!",
+     "r": "Malý Mourek proleze škvírou, unese ho sklo i vítr z větráku. Velký zase vyskočí výš. Velikost můžeš změnit i ve vzduchu.",
+     "u": [
+      2,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Myšky mají klíče! Přikrč se a chyť je. Pavučinu prorazíš skokem z Lovu.",
+     "r": "Drž tlačítko Lov a kolečkem se plíž, tak tě myška neslyší. Kousek před ní se zastav, Mourek zavrtí zadečkem, a pak Lov pusť. Když půjdeš normálně, uteče do díry. Pod nízkou zdí se dá taky jen plížit.",
+     "u": [
+      2
+     ],
+     "j": [
+      "zahrada",
+      "zamek",
+      "hory"
+     ]
+    },
+    {
+     "m": "Barevná brána pustí jen kočku správné barvy.",
+     "r": "Brána chce zelenou. Do barvy vyskoč, nechtěnou přeskoč. Voda tě umyje. Červená a žlutá dají oranžovou, červená a modrá fialovou, žlutá a modrá zelenou.",
+     "u": [
+      2
+     ]
+    },
+    {
+     "m": "Robotická paže tě přenese. Skoč do košíku!",
+     "r": "Skoč do žlutého košíku. Pak kolečkem ukazuj, kam má košík letět: nahoru, dolů i do stran. Doleť s ním k zelené šipce a vyhni se červeným paprskům.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Svítící kruhy otočí gravitaci. Choď i po stropě!",
+     "r": "Podívej se, kudy vede cesta u další překážky. Když jsi na správné straně, kruh přeskoč. Když ne, šlápni do něj.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Robůtek přijede, kam zamňoukáš. A dá se na něj vylézt!",
+     "r": "Zavolej ho tam, kde potřebuješ schod, a vyskoč mu na hlavu.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Jeden robot jde proti tobě, druhý s tebou. Všichni patří na značky.",
+     "r": "Když robot narazí na zarážku, stojí, i když jdeš dál. Tak se posunete vůči sobě. Zkus dojít až na kraj a pak zpátky.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Stav beztíže! Zamiř šipkou a odraz se.",
+     "r": "Kam ukážeš kolečkem, tam míří šipka. Skokem se odrazíš a letíš rovně k dalšímu madlu. Když tečky zezelenají, trefíš se. Od stěn a panelů se odrazíš jako míček.",
+     "u": [
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Každá planetka tě přitahuje. Běhej kolem dokola!",
+     "r": "Kolečkem ukaž, na kterou stranu planetky má Mourek doběhnout. Až bude nejblíž k další planetce, skoč. Chytí tě její přitažlivost. Krystalům se vyhni a oběhni planetku z druhé strany.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Dlaždice přepne sebe i obě sousední. Rozsviť všechny!",
+     "r": "Na dlaždici, kterou nechceš, nestoupej, přeskoč ji. Na každou stačí stoupnout nejvýš jednou. Tady stačí 3 došlapy.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Odpočet do startu! Stoupni na čísla od nejvyššího k jedničce.",
+     "r": "Splněná čísla svítí zeleně a už nevadí. Ostatní přeskakuj, jinak odpočet začne znovu.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Černé díry tě roztočí. Vystřel se ve správnou chvíli!",
+     "r": "Skoč k díře a začneš kolem ní obíhat. Tečky ukazují, kam poletíš, když zmáčkneš Skok. Neváhej moc dlouho, díra tě pomalu vtahuje.",
+     "u": [
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Mňoukni na kraji a naskoč. Vítr odnese bublinu přes díru.",
+     "r": "Bublina vyletí před Mourkem. Hned na ni skoč a drž se nad ní, za chvíli praskne.",
+     "u": [
+      8
+     ],
+     "j": [
+      "kouty"
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Otočné planetky",
+     "r": "Otáčej čtveřice, dokud nebudou planetky jako na vzoru.",
+     "u": [
+      2,
+      10
+     ]
+    },
+    {
+     "m": "Hvězdná cesta",
+     "r": "Číslo říká, o kolik políček odtud skočíš. Dostaň se k raketě.",
+     "u": [
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Vážení planet",
+     "r": "Zjisti, kolik která planeta váží, aby platily všechny řádky.",
+     "u": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hory",
+   "o": "hory",
+   "n": 7,
+   "nazev": "Sněhové hory",
+   "text": "Vlekem nahoru a na lyžích dolů. Pod sněhem se hrabou tunely, na jezeře se hraje curling a proti vichřici se musí Mourek pořádně naježit.",
+   "konec": [
+    "Yeti Chlupáč",
+    "Nalákej ho pod rampouch a mňoukni! Ale ty sám pod žádným nestůj."
+   ],
+   "umi": [
+    "Odraz od zdi",
+    "V komíně se zlatou tlapkou skoč na stěnu a hned klepni na Skok. Mourek se odrazí na druhou stranu."
+   ],
+   "h": [
+    "7-1",
+    0,
+    5
+   ],
+   "urovne": [
+    "První sjezd",
+    "Zamrzlé jezero",
+    "Lana nad údolím",
+    "Zaječí tunely",
+    "Ledové prameny",
+    "Sněhová vánice",
+    "Medvědí údolí",
+    "Lavinový svah",
+    "Polární záře",
+    "Yetiho hora"
+   ],
+   "w": 7,
+   "ukoly": [
+    {
+     "m": "Vlek tě vyveze nahoru a pak hurá na lyžích dolů!",
+     "r": "Kolečkem doprava jedeš rychleji, doleva brzdíš. Skokem přeskočíš kameny a propasti. Pod větvemi se přikrč: kolečko drž dolů.",
+     "u": [
+      1,
+      8
+     ]
+    },
+    {
+     "m": "Každá kra tě unese jen jednou. Posbírej vločky ze všech!",
+     "r": "Než skočíš, naplánuj si celou cestu tak, aby na žádnou kru nezbylo jít dvakrát. Když spadneš, kry se vrátí.",
+     "u": [
+      1
+     ]
+    },
+    {
+     "m": "Curling! Zastav kámen v barevném kruhu.",
+     "r": "Kolečko táhni doprava: čím dál, tím větší síla. Tečky ukazují, kam asi dojedeš. Skokem se odrazíš. Sníh kámen brzdí, vítr ho popohání.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Skoč na lano a jeď přes údolí!",
+     "r": "Kolečkem nahoru a dolů přeskakuješ mezi třemi lany. Vyhni se ledovým boulím, krkavcům a místům, kde je lano přetržené.",
+     "u": [
+      3,
+      10
+     ]
+    },
+    {
+     "m": "Ledová kostka klouže, dokud do něčeho nenarazí. Zakryj tlačítko!",
+     "r": "Když má kostka zastavit uprostřed, musí tam být něco, co ji zastaví. Třeba jiná kostka. Přes kostky můžeš skákat a tlačit je i zpátky. Když se vrátíš až k praporku na začátku, kostky se srovnají.",
+     "u": [
+      3
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Prohrab se sněhem na druhou stranu!",
+     "r": "Mourek hrabe tam, kam ukážeš kolečkem, i nahoru a dolů. Ledem se neprohrabe. Když podhrabeš balvan, za chvilku spadne, tak rychle uteč.",
+     "u": [
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Tlapkou zmrazíš vodotrysky v ledové sloupy!",
+     "r": "Počkej, až budou vodotrysky tak vysoko, abys po nich přeskákal, a klepni Tlapkou. Led po chvilce roztaje, začne blikat.",
+     "u": [
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Umíš se naježit! Klepni na Tlapku, až se zvedne vichr.",
+     "r": "Naježeného Mourka vítr neodfoukne, ale chodí pomalu a neskočí vysoko. Skákej, když se vítr utiší. Naježením taky zaženeš lišku z cesty.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Zapal pochodeň u ohně a rozsviť všechny lampy. Rychle, hoří jen chvíli!",
+     "r": "Každá rozsvícená lampa pochodeň zase rozhoří. Jdi od nejbližší k nejbližší.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Medvěd spí. Hýbej se, jen když chrápe!",
+     "r": "Když chrápe, nic neslyší. Jakmile se objeví žlutý vykřičník, pusť ovládání a stůj, dokud zase nezačne.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Doveď tučňáky do iglú. Jdou sami, jen jim musíš držet cestu!",
+     "r": "Když stojíš na modrém tlačítku, drží most, na žlutém zase vrátka. Počkej, až projdou všichni.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Rampouchy drží na strachu. Mňoukni a spadnou!",
+     "r": "Spadlý rampouch se zabodne do sněhu a je z něj schod. Stoupni si vedle, ne pod něj, a mňoukni.",
+     "u": [
+      8
+     ]
+    },
+    {
+     "m": "Myšky mají klíče! Přikrč se a chyť je. Pavučinu prorazíš skokem z Lovu.",
+     "r": "Drž tlačítko Lov a kolečkem se plíž, tak tě myška neslyší. Kousek před ní se zastav, Mourek zavrtí zadečkem, a pak Lov pusť. Když půjdeš normálně, uteče do díry. Pod nízkou zdí se dá taky jen plížit.",
+     "u": [
+      8
+     ],
+     "j": [
+      "zahrada",
+      "zamek",
+      "vesmir"
+     ]
+    },
+    {
+     "m": "Sněhová koule roste, když ji kutálíš. Udělej z ní schod!",
+     "r": "Koule je zatím malá. Přeskoč ji, odkutálej ji kousek zpátky a pak teprve ke stěně. Když se zasekne, můžeš ji odtáhnout tlačítkem Chytit.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Číselné iglú",
+     "r": "Na každé kostce je součet dvou kostek pod ní. Doplň prázdné.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Zrcadlová vločka",
+     "r": "Dokresli vločku, aby byla souměrná.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Lucerny ve sněhu",
+     "r": "Rozmísti lucerny, aby svítily všude a nesvítily na sebe.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "cukr",
+   "o": "cukr",
+   "n": 1,
+   "nazev": "Cukrárna",
+   "text": "Svět, ze kterého je hlad. Schody se tu stříkají ze šlehačky, na cukrové vatě se létá a perníková horská dráha má i smyčky.",
+   "konec": [
+    "Hladové želé",
+    "Pamatuj si, na co má chuť, a přines mu to Tlapkou ve správném pořadí!"
+   ],
+   "umi": [
+    "Cukrový život",
+    "Každou úroveň začínáš s jedním životem navíc."
+   ],
+   "h": [
+    "8-2",
+    0,
+    4
+   ],
+   "urovne": [
+    "Sladké uvítání",
+    "Cukrová pouť",
+    "Voňavá pekárna",
+    "Bonbonový automat",
+    "Perníkové hory",
+    "Želé zahrada",
+    "Tajná kuchyně",
+    "Čokoládovna",
+    "Ulice cukrářů",
+    "Svatební dort"
+   ],
+   "w": 8,
+   "ukoly": [
+    {
+     "m": "Vystříkej si šlehačku pod tlapky!",
+     "r": "Vyskoč a ve vzduchu klepni na Tlapku. Pod Mourkem se objeví kopeček šlehačky, ze kterého můžeš skočit dál. Máš čtyři, třešnička ti je doplní.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Postav si na hlavě zmrzlinu přesně podle cedule!",
+     "r": "Kopečky chytáš výskokem a skládají se zdola nahoru. První, který chytíš, bude úplně dole. Když to nesedí, věž spadne a začneš znovu.",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Kruž kolečkem dokola a namotej si cukrovou vatu!",
+     "r": "Čím víc vaty namotáš, tím výš Mourek letí. Když přestaneš kroužit, vata se smrskne a klesáš. Proplouvej mezi lízátky.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Kynuté těsto! Kam skočíš, tam se propadne a vedle vykyne.",
+     "r": "Skákej po kopečcích těsta tak, aby poslední vyrostl dost vysoko. Z něj pak vyskoč na oplatkovou polici.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Slož celý dort na podnos se svíčkou!",
+     "r": "Tlapkou vezmeš horní patro na hlavu a tlapkou ho zase položíš. Větší patro nesmí na menší. Odlož si malé stranou, ať se dostaneš k velkému.",
+     "u": [
+      3,
+      10
+     ]
+    },
+    {
+     "m": "Bonbonová stěna! Trefuj stejné barvy k sobě.",
+     "r": "Kolečkem miř, Skokem vystřelíš bonbon. Když se spojí tři stejné, prasknou. Potřebuješ uvolnit spodní řadu, pak projdeš.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Perníková dráha! Smyčku projedeš jen v plné rychlosti.",
+     "r": "Na růžovém turbu dej Skok a vozík vystřelí. Kolečkem doprava zrychluješ, doleva brzdíš. Když nedojedeš nahoru, vrať se a rozjeď se znovu.",
+     "u": [
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Dortové kolo! Nastup dole a nech se převézt.",
+     "r": "Skoč do košíčku, když je vlevo dole. Přes vrchol tě doveze na druhou stranu a tam vyskoč.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Mourek v cukrové kuličce! Nakláněj celé bludiště.",
+     "r": "Kulička se kutálí tam, kam ukážeš kolečkem, i nahoru. Dostaň ji až ven vpravo dole a vyhni se rozpálenému karamelu.",
+     "u": [
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Želé tě hodí tam, kam ukazuje šipka. Seber jedním letem všechny třešničky!",
+     "r": "Číslo na želé říká, o kolik políček poletíš. Najdi želé, ze kterého projdeš všechny třešničky. Pak vylez nahoru a spusť se do správné trubky.",
+     "u": [
+      6,
+      10
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Obarvi sušenky tlapkami podle vzoru nad nimi!",
+     "r": "Šlápni do polevy a pak na sušenku. Sušenka si nechá poslední barvu, tak přeskoč všechno, na co šlápnout nechceš.",
+     "u": [
+      7
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Tajný recept",
+     "r": "Vyber přísady, které dají dohromady přesnou váhu.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Zdobení dortu",
+     "r": "Otáčej patra, ať v žádném sloupci není stejný bonbón dvakrát.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Mlsné bonbony",
+     "r": "Přeskakuj bonbony. Přeskočený se sní. Má zůstat jediný.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vez",
+   "o": "vez",
+   "n": 2,
+   "nazev": "Věž času",
+   "text": "Uvnitř obřích hodin běží čas jen tehdy, když se Mourek hýbe. Skáče se po budících do rytmu a jedním ťuknutím se dá přejít do minulosti a zase zpátky.",
+   "konec": [
+    "Paní Kukačková",
+    "Sleduj, z jakých okýnek kukačka vykoukne. Pak do nich vyskoč ve stejném pořadí!"
+   ],
+   "umi": [
+    "Zvonečkový sluch",
+    "Když je poblízku schovaný zvoneček, Mourek ho uslyší a uvidíš notičky."
+   ],
+   "h": [
+    "9-1",
+    0,
+    3.4
+   ],
+   "urovne": [
+    "První tiknutí",
+    "Procházka časem",
+    "Ozubená kola",
+    "Dávno a za sto let",
+    "Za ciferníkem",
+    "Časový vír",
+    "Čtyři roční období",
+    "Pozpátku",
+    "Za pět minut dvanáct",
+    "Půlnoční zvon"
+   ],
+   "w": 9,
+   "ukoly": [
+    {
+     "m": "Tik ťak! Skákej přesně do rytmu.",
+     "r": "Kolem dalšího budíku se stahuje kruh. Skok zmáčkni ve chvíli, kdy se dotkne okraje budíku a kruh zezelená. Když se spleteš třikrát za sebou, spadneš.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Obě tlačítka musí držet najednou. Pomůže ti tvůj vlastní stín!",
+     "r": "Stoupni na hodiny na zemi a dojdi na tlačítko. Tam zamňoukej: čas se vrátí a tvůj stín všechno zopakuje a na tlačítku zůstane stát.",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Tady jde čas, jen když jdeš ty!",
+     "r": "Když se zastavíš, zastaví se kladiva i plošiny. Popocházej tam a zpátky, dokud nejsou, jak potřebuješ, a pak teprve vyraz.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Oprav hodinový stroj! Kola se musí přesně dotýkat.",
+     "r": "Tlapkou vezmi ozubené kolo ze stojanu a Tlapkou ho nasaď na kolík. Malé kolo nedosáhne, velké se nevejde. Až se roztočí všechna, brána se otevře.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Nastav hodiny přesně podle cedule.",
+     "r": "Levá šňůra posune hodiny o hodinu, pravá o čtvrthodinu. Čtvrt na pět je 4:15 a tři čtvrtě na pět je 4:45.",
+     "u": [
+      3
+     ],
+     "j": [
+      "dum"
+     ]
+    },
+    {
+     "m": "Tlapkou skočíš do budoucnosti a zase zpátky!",
+     "r": "Dávno stál most, ale i zeď. Za sto let se zeď rozpadla a ze stromečku je velký strom. Přepínat můžeš i ve vzduchu.",
+     "u": [
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Hodinky na řetízku! Chyť se háčku a houpej se.",
+     "r": "Skokem hodíš řetízek na svítící háček, dalším Skokem se pustíš. Pusť se, až letíš dopředu a nahoru, a hned se chyť dalšího.",
+     "u": [
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Modré hodiny tě omladí, zlaté ti přidají roky!",
+     "r": "Kotě proleze škvírou. Dědeček si pamatuje, kde bývaly staré schody, a tak po nich přejde.",
+     "u": [
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Časový vír! Proleť mezerami v kruzích.",
+     "r": "Kolečkem ukaž, na kterou stranu má Mourek letět. V každém kruhu je zlatá mezera. Buď tam, až k tobě kruh doletí.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Strop je kouzelné zrcadlo. A to nikdy nelže!",
+     "r": "Co v zrcadle nahoře není, to je jen přelud a propadneš se. Kámen, který je jen v zrcadle, je opravdový, i když ho dole nevidíš.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Hodiny s ročními obdobími! Každý výskok do nich posune rok.",
+     "r": "V zimě zamrzne jezero, v létě vyroste vysoká fazole a do podzimního listí se skáče jako na trampolínu. Některé hodiny jdou pozpátku.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Plošiny lítají jako splašené. Zastav čas!",
+     "r": "Dívej se a vyskoč do modrých hodin ve chvíli, kdy plošiny stojí jako schody. Čas se zastaví na čtyři vteřin.",
+     "u": [
+      8
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Hodinová řada",
+     "r": "Kolik bude na posledních hodinách?",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Přesýpací hodiny",
+     "r": "Odměř přesný čas dvěma přesýpacími hodinami.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Převrácený čas",
+     "r": "Klepni na kolečko a všechno od začátku po něj se otočí. Srovnej 1, 2, 3…",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "kniha",
+   "o": "kniha",
+   "n": 3,
+   "nazev": "Pohádková kniha",
+   "text": "Slova na cedulích tu nejsou jen na čtení. Když se vymění, změní se i svět. Potká se tu hrneček s kaší, sedmimílové boty a vlk, který se plíží, jen když se nikdo nedívá.",
+   "konec": [
+    "Drak Kouřil",
+    "Oranžovou ohnivou kouli odpal Tlapkou zpátky. Modrou nejde, tu přeskoč!"
+   ],
+   "umi": [
+    "Dvojitý skok",
+    "Ve vzduchu klepni ještě jednou na Skok a Mourek udělá salto ještě výš. Pomáhá nahoru, přes propast ale ne."
+   ],
+   "h": [
+    "10-4",
+    0,
+    3
+   ],
+   "urovne": [
+    "Bylo nebylo",
+    "Sedmimílové boty",
+    "Hrnečku, vař!",
+    "Létající stránky",
+    "Kouzelníkův klobouk",
+    "Karkulčin les",
+    "Ztracená písmenka",
+    "Dračí sluj",
+    "Perníková chaloupka",
+    "Šťastný konec"
+   ],
+   "w": 10,
+   "ukoly": [
+    {
+     "m": "Slova v téhle knize mění svět!",
+     "r": "Tlapkou vezmi slovo z cedule a Tlapkou ho vyměň za jiné. Co se stane, když bude plot MALIČKÝ? A hřib OBŘÍ?",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Pod kterým kloboukem je králík? Nespouštěj z něj oči!",
+     "r": "Králík se nejdřív ukáže a klobouky se pak míchají. Sleduj ten jeho a nakonec na něj ťukni Tlapkou. Když se spleteš, ukáže se znovu.",
+     "u": [
+      1
+     ]
+    },
+    {
+     "m": "Sedmimílové boty! Každý skok je stejně dlouhý.",
+     "r": "Kroužek ukazuje, kam boty doskočí. Popojdi tak, aby zezelenal, a skoč. Někdy musíš napřed skočit zpátky.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Hrnečku, vař! Zamňoukej na něj.",
+     "r": "Mňau = hrneček vaří a kaše stoupá i s tebou. Druhé Mňau = dost, kaše opadá. Přes zdi potřebuješ hodně kaše, pod stropem málo, jinak tě přimáčkne.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Balónky tě ponesou vzduchem. Čím víc jich máš, tím výš letíš!",
+     "r": "Každý průlet kolem trsu přidá jeden balónek, mňouknutí jeden pustí. Číslo u okna říká, kolik jich potřebuješ.",
+     "u": [
+      3
+     ],
+     "j": [
+      "kouty"
+     ]
+    },
+    {
+     "m": "Mourek je z papíru! Skládej se páčkou.",
+     "r": "Páčka nahoru = vlaštovka letí přes propast. Páčka dolů = plochý list proklouzne škvírou. Páčku pusť = lodička pluje po vodě.",
+     "u": [
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Klíč je v jedné váze. Pravdu říká jen jedna, ostatní lžou.",
+     "r": "Postav se ke každému a uvidíš, co by platilo, kdyby klíč měl zrovna on. Správně je to tam, kde svítí jen jedna fajfka.",
+     "u": [
+      5
+     ],
+     "j": [
+      "dum"
+     ]
+    },
+    {
+     "m": "Tahle stránka je prázdná. Nebo ne?",
+     "r": "Tlapkou hoď kapku inkoustu. Kam dopadne, tam se ukáže, co na stránce je. Páčkou míříš.",
+     "u": [
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Vlk se plíží, jen když se nedíváš!",
+     "r": "Otoč se k vlkovi zády a po očku ho sleduj. Až šlápne na kamennou desku, ohlédni se: vlk ztuhne a deska drží bránu otevřenou. Pak utíkej!",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Začarovaná žabka! Dotkni se jí a skočíš až ke stropu.",
+     "r": "Žabí Mourek neumí chodit, jen skákat. Korunka kouzlo zruší, aby se protáhl tunelem. Žabku před tunelem přeskoč.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Doplň písmenko a slovo ožije!",
+     "r": "Písmenko chytíš výskokem, u slova ho vložíš Tlapkou. Obrázek u slova ukazuje, jaká překážka tě čeká. Některé písmenko se hodí na víc míst, tak si je rozmysli. Tlapkou ho můžeš zase vzít zpátky.",
+     "u": [
+      7
+     ]
+    },
+    {
+     "m": "Pálivá paprička! Mourek se změní v dráčka a mňoukáním chrlí oheň.",
+     "r": "Oheň dosáhne kousek před tebe a spálí trní. Máš jen pár plamenů, tak nízké trní radši přeskoč. Na dřevěném mostě nechrli, shořel by. Louže oheň uhasí.",
+     "u": [
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Pexeso! Otáčej obrázky tlapkou a najdi všechny dvojice.",
+     "r": "Pamatuj si, co kde bylo. Dvě stejné karty zůstanou otočené.",
+     "u": [
+      8
+     ],
+     "j": [
+      "dum"
+     ]
+    },
+    {
+     "m": "Klíč leží na hromadě knih. Truhlu za knihami musíš nejdřív odtáhnout.",
+     "r": "Stoupni si vpravo od truhly, dej Chytit a couvej. Pak ji přeskoč a dotlač k hromadě knih.",
+     "u": [
+      8
+     ],
+     "j": [
+      "dum"
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Začarované bludiště",
+     "r": "Doveď Mourka k princezně. Zamčené dveře otevře klíč stejné barvy.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Popletené stránky",
+     "r": "Srovnej pohádku tak, jak se stala. Klepni na dvě věty a prohodí se.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Kouzelný čtverec",
+     "r": "Každá řada, sloupec i úhlopříčka musí dát dohromady 15.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vanoce",
+   "o": "vanoce",
+   "n": 4,
+   "nazev": "Vánoční městečko",
+   "text": "Sníh, světýlka a dárky, které se ze saní házejí do komínů. Pluje se ve skořápce se svíčkou, zachraňuje se kapr a kolem spícího dědečka se musí po špičkách. Tenhle svět je otevřený od začátku.",
+   "konec": [
+    "Čert Bertík",
+    "Sněhovou kouli odpal Tlapkou zpátky. Černé uhlí jen přeskoč!"
+   ],
+   "umi": null,
+   "h": [
+    "11-4",
+    null,
+    5
+   ],
+   "urovne": [
+    "První vločka",
+    "Ježíškova pošta",
+    "Kapr ve vaně",
+    "Sáňkařská dráha",
+    "Vůně cukroví",
+    "Micka a sníh",
+    "Zhasnuté městečko",
+    "Tichá noc",
+    "Půlnoční cesta",
+    "Štědrý večer"
+   ],
+   "w": 11,
+   "ukoly": [
+    {
+     "m": "Rybník zamrzl! Hurá na brusle.",
+     "r": "Páčkou se odrážej, kam chceš jet. Brusle kloužou, tak brzdi včas. Posbírej všechny zlaté vločky a vyhni se dírám v ledu.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Rozsviť celý vánoční řetěz! Žárovky přepínáš výskokem.",
+     "r": "Každý výskok přepne žárovku nad tebou a taky její sousedky. Dvakrát pod stejnou nemá smysl skákat. Stačí 2 výskoky.",
+     "u": [
+      1
+     ]
+    },
+    {
+     "m": "Pomoz Ježíškovi! Házej dárky do komínů.",
+     "r": "Tlapkou pusť dárek. Letí dál se saněmi, tak ho pusť s předstihem. Páčkou saně zrychlíš nebo zpomalíš.",
+     "u": [
+      2,
+      10
+     ]
+    },
+    {
+     "m": "Kapr z vany nechce na talíř! Odnes ho do rybníčka.",
+     "r": "Vezmi kapra Tlapkou a utíkej, bez vody vydrží jen chvilku. Když to nestihneš, vrátí se do vany.",
+     "u": [
+      3
+     ]
+    },
+    {
+     "m": "Lodička ze skořápky. Nedej svíčce zhasnout!",
+     "r": "Páčkou nakloň Mourka tam, odkud fouká, ať plamínek zakryje.",
+     "u": [
+      3,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Nasedni na sáně a drž se! Pařezy přeskakuj.",
+     "r": "Sáně jedou samy, ty jen skáčeš. Skoč kousek před pařezem.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Vykrajovátka! Z Mourka bude voňavý perníček.",
+     "r": "Projdeš jen zdí, která má stejnou díru, jako je tvůj tvar. Platí vždy poslední vykrajovátko, na které šlápneš. Ostatní přeskoč.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Dnes je Mourek Ježíšek! Rozdej dárky podle přání.",
+     "r": "Dárek vezmeš i předáš Tlapkou. Přečti si cedulku a vylučuj: kdo co nechce, na toho zbude něco jiného. Dárek se dá vzít i zpátky.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Koulovaná! Sněhulák tě nepustí dál.",
+     "r": "Tlapkou hoď kouli. Třikrát ho tref a rozsype se. Když se napřáhne, uhni stranou.",
+     "u": [
+      6,
+      10
+     ]
+    },
+    {
+     "m": "To je Micka! Tlačítkem Vyměnit se přepneš na ni a zase zpátky.",
+     "r": "Jedna kočka stojí na tlačítku, druhá projde. Přes vysokou bednu vyskoč Micce ze zad. Mňouknutím k sobě tu druhou zavoláš. Nakonec si obě stoupněte na polštářky se srdíčkem.",
+     "u": [
+      6
+     ]
+    },
+    {
+     "m": "Mourek je jiskra! Rozsviť celý řetěz.",
+     "r": "Páčkou ukaž, po kterém drátu se rozběhneš. Po každém drátu můžeš jen jednou, tak si cestu rozmysli.",
+     "u": [
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Psst! Dědeček spí u stromečku.",
+     "r": "Mourek má rolničku. Běhej a skákej, jen když dědeček chrápe. Když je ticho, stůj nebo se jen pomalu šourej.",
+     "u": [
+      8
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Betlémské hvězdy",
+     "r": "V každém řádku, sloupci i barvě je jedna hvězda. Hvězdy se nedotýkají.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Červené a zelené",
+     "r": "Tři stejné baňky nesmí být vedle sebe. V každé řadě je obou stejně.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Poslední perníček",
+     "r": "Hraješ proti myšce o poslední perníček.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "kouty",
+   "o": "kouty",
+   "n": 5,
+   "nazev": "Tajné kouty",
+   "text": "Deset úrovní navíc, které na mapě nejsou. Vedou do nich zlatá dvířka schovaná v prvních deseti světech. Kdo je najde všechna, dostane klobouk průzkumníka.",
+   "konec": null,
+   "umi": null,
+   "h": [
+    "12-1",
+    0,
+    3
+   ],
+   "tajny": 1,
+   "urovne": [
+    "Půda za závěsem",
+    "Krtčí pokladnice",
+    "Mezi mraky",
+    "Zazděná věž",
+    "Bublinová jeskyně",
+    "Kráter ozvěn",
+    "Ledová rozsedlina",
+    "Marcipánová šachta",
+    "Nad ciferníkem",
+    "Chybějící stránka"
+   ],
+   "w": 12,
+   "ukoly": [
+    {
+     "m": "Drž se závěsu, klepej na Skok a lezeš nahoru!",
+     "r": "Šňůra vymění, které závěsy jsou dole a které nahoře. Zatáhni za ni Tlapkou, až bude potřeba.",
+     "u": [
+      1,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Pozor na vysavač! Drž se nahoře.",
+     "r": "Z police na polici, dolů skoč až úplně na konci.",
+     "u": [
+      1
+     ],
+     "j": [
+      "dum"
+     ]
+    },
+    {
+     "m": "Rozhrab Tlapkou hlínu a najdi zakopaný klíč.",
+     "r": "Šipka na vyhrabané hromádce ukazuje, kterým směrem klíč leží. Začni uprostřed, máš jen pár pokusů.",
+     "u": [
+      2,
+      7,
+      10
+     ],
+     "j": [
+      "strechy"
+     ]
+    },
+    {
+     "m": "Postřikovače! Kočky vodu nesnáší.",
+     "r": "Počkej těsně před vodou. Až přestane stříkat, proběhni.",
+     "u": [
+      2
+     ],
+     "j": [
+      "zahrada"
+     ]
+    },
+    {
+     "m": "Dlouhá díra! Skoč a ve vzduchu klepni na Skok ještě jednou.",
+     "r": "Vyskoč z bedny, ve vzduchu rozbal šátek a drž směr. Popluješ až na druhou stranu.",
+     "u": [
+      3,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Mňoukni! Bublina tě vyveze nahoru.",
+     "r": "Bublina vyletí před Mourkem. Hned na ni skoč a drž se nad ní, za chvíli praskne.",
+     "u": [
+      4,
+      5,
+      8,
+      10
+     ],
+     "j": [
+      "vesmir"
+     ]
+    },
+    {
+     "m": "Kouzelné plošiny! Při každém skoku se jedna barva objeví a druhá zmizí.",
+     "r": "Plošina, na kterou skáčeš, má být před skokem průhledná. Když to nevychází, skoč si nejdřív jednou na místě.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Bublinkový proud tě vynese nahoru. Drž se u skály!",
+     "r": "Stoupni si do bublin a tlač se ke skále. Nahoře tě proud pustí na druhou stranu.",
+     "u": [
+      5
+     ]
+    },
+    {
+     "m": "Komín! Skoč na stěnu a klepej na Skok, odrazíš se od ní.",
+     "r": "Projdi pod visící stěnou, vyskoč a drž směr k vyšší stěně. U každé stěny klepni na Skok.",
+     "u": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Na Měsíci doskočíš mnohem výš. Posbírej tři palivové články!",
+     "r": "Skákej z asteroidu na asteroid a články chytej cestou. Asteroid se pod tebou pomalu propadá.",
+     "u": [
+      6
+     ],
+     "j": [
+      "vesmir"
+     ]
+    },
+    {
+     "m": "Ledová kostka klouže, dokud do něčeho nenarazí. Zakryj tlačítko!",
+     "r": "Když má kostka zastavit uprostřed, musí tam být něco, co ji zastaví. Třeba jiná kostka. Přes kostky můžeš skákat a tlačit je i zpátky. Když se vrátíš až k praporku na začátku, kostky se srovnají.",
+     "u": [
+      7
+     ],
+     "j": [
+      "hory"
+     ]
+    },
+    {
+     "m": "Želé tě hodí tam, kam ukazuje šipka. Seber jedním letem všechny třešničky!",
+     "r": "Číslo na želé říká, o kolik políček poletíš. Najdi želé, ze kterého projdeš všechny třešničky. Pak vylez nahoru a spusť se do správné trubky.",
+     "u": [
+      8
+     ],
+     "j": [
+      "cukr"
+     ]
+    },
+    {
+     "m": "Sekery se houpou sem a tam. Počkej na správnou chvíli.",
+     "r": "Stoupni si těsně před sekeru. Když je nejdál od tebe, proběhni pod ní bez zastavení.",
+     "u": [
+      9
+     ]
+    },
+    {
+     "m": "Balónky tě ponesou vzduchem. Čím víc jich máš, tím výš letíš!",
+     "r": "Každý průlet kolem trsu přidá jeden balónek, mňouknutí jeden pustí. Číslo u okna říká, kolik jich potřebuješ.",
+     "u": [
+      10
+     ],
+     "j": [
+      "kniha"
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "smeti",
+   "o": "smeti",
+   "n": 6,
+   "nazev": "Smetiště",
+   "text": "Co jeden vyhodí, z toho si druhý postaví cestu. Valí se tu koule z krámů, mosty se lepí páskou a Mourek na chvíli skončí i jako plechovka.",
+   "konec": [
+    "Mýval Smeták",
+    "Uhni slupce od banánu a nech ji ležet mezi vámi. Až se Mýval rozběhne, uklouzne na ní!"
+   ],
+   "umi": [
+    "Dupnutí",
+    "Ve vzduchu klepni na Tlapku a Mourek dupne, až se zem zatřese. Rybičky z okolí k němu přiskáčou a otevřou se truhly se zlatou tlapkou."
+   ],
+   "h": [
+    "13-2",
+    0,
+    3
+   ],
+   "urovne": [
+    "Za plotem",
+    "Kopce krámů",
+    "Žvýkačková řeka",
+    "Jeřáb neposlouchá",
+    "Plechová dráha",
+    "Odvaha se váží",
+    "Lepkavá noc",
+    "Třídírna",
+    "Srdce smetiště",
+    "Mýval Smeták"
+   ],
+   "w": 13,
+   "ukoly": [
+    {
+     "m": "Kutálej kouli z krámů! Co je menší, přilepí se.",
+     "r": "Koule sbírá jen věci menší, než je sama. Začni od nejmenších, klidně se vracej. Až bude dost velká, prorazí hromadu ledniček.",
+     "u": [
+      1,
+      10
+     ]
+    },
+    {
+     "m": "Prkno se kýve podle toho, kde Mourek stojí. Doveď kuličku do košíku s hvězdou!",
+     "r": "Kulička se kutálí na tu stranu, na které stojíš, a spadne do první díry. Díry s křížkem vedou do odpadu. Uprostřed prkna si můžeš v klidu rozmyslet další krok.",
+     "u": [
+      1,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Stará jednokolka ještě jezdí!",
+     "r": "Páčkou dopředu se rozjedeš, dozadu brzdíš. Skokem přeskočíš pneumatiky a díry. Cíl je pruhovaná brána.",
+     "u": [
+      2,
+      10
+     ]
+    },
+    {
+     "m": "Žvýkačka! Tlapky se lepí a Mourek leze po stěnách i vzhůru nohama.",
+     "r": "Krám obejdeš kolem dokola. Šipkou směrem k němu lezeš nahoru, od něj dolů. Skokem se odlepíš a doletíš na další. Pozor na vodu, žvýkačku smyje, a dole na střepy.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Lepicí páska udrží i kočku!",
+     "r": "Tlapkou vystřelíš pásku před sebe. Páčka nahoru = šikmo nahoru, dolů = šikmo dolů. Po pásce přejdeš jako po mostě.",
+     "u": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Drapák pouští bedny přesně tam, kde stojíš!",
+     "r": "Zastav se, kde chceš bednu, a včas uskoč. Postav si z nich schody až nahoru na kontejner.",
+     "u": [
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Magnet na jeřábu poslouchá Mourka! Postav si schody.",
+     "r": "Magnet visí nad hromádkou, ke které se Mourek dívá. Tlapkou krám zvedne a další Tlapkou pustí. Na televizi nic nepokládej, rozbila by se. Mourek na ní ale stát může. Páčkou vlevo vrátíš všechno zpátky.",
+     "u": [
+      4,
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Vlez do plechovky a kutálej se! Zastaví tě až náraz.",
+     "r": "Každý náraz do sloupku prohodí barvy: zvednuté se schovají a schované vyjedou. Zastav přesně pod otvírákem. Tlapkou z plechovky vylezeš a začneš znovu.",
+     "u": [
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Katapult! Vyber závaží, stoupni si na prkno a mňoukni.",
+     "r": "Číslo u okna říká, kolik kilo tě dostane přesně do něj. Závaží vybereš Tlapkou, dalším ťuknutím ho vrátíš. Když je to málo, nedoletíš. Když moc, praštíš se o strop.",
+     "u": [
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "nemoc",
+   "o": "nemoc",
+   "n": 7,
+   "nazev": "Nemocnice pro plyšáky",
+   "text": "Medvídkům se tu zašívají díry a poslouchá se jim srdíčko. Je potřeba dovést náměsíčného pacienta do postele a nenechat se odfouknout velkým kýchnutím.",
+   "konec": [
+    "Bacil Kýchal",
+    "Udělal si kopie! Pravý Bacil je ten, pod kterým není stín. Skoč mu na hlavu."
+   ],
+   "umi": [
+    "Léčivé předení",
+    "Když Mourkovi chybí život, nech ho chvíli v klidu stát. Zapřede si a jeden život se mu vrátí. Povede se to nejvýš dvakrát za úroveň."
+   ],
+   "h": [
+    "14-3",
+    null,
+    6
+   ],
+   "urovne": [
+    "Příjem pacientů",
+    "Srdíčko bije",
+    "Obvazová chodba",
+    "Hepčí!",
+    "Noční služba",
+    "Oddělení knoflíků",
+    "Teplota stoupá",
+    "Operační sál",
+    "Velká vizita",
+    "Bacil Kýchal"
+   ],
+   "w": 14,
+   "ukoly": [
+    {
+     "m": "Rentgen ukáže, co kdo spolkl. Najdi plyšáka z karty!",
+     "r": "Obrazovka jezdí s Mourkem. Na kartě je, co hledaný plyšák spolkl a co ne. Až ho najdeš, ťukni na něj Tlapkou. Když se spleteš, plyšáci dostanou novou kartu.",
+     "u": [
+      1,
+      8
+     ]
+    },
+    {
+     "m": "Medvídek chodí ve spaní. Doveď ho do postele!",
+     "r": "Běž napřed a chystej mu cestu. Tlapkou rozvineš koberec přes díru a odkopneš hračku. Dveře drž otevřené tak, že si stoupneš na polštářek za nimi.",
+     "u": [
+      1,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Srdíčko bije a jeho čára je cesta! Naskoč na vlnu.",
+     "r": "Mňouknutím zvedneš vlnu vysoko, dalším ji zase snížíš. Přes sklenici musíš vysoko, pod visící baňkou nízko.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Dostaň lůžko pod zvonek, vyskoč z něj a zazvoň!",
+     "r": "Když do lůžka vrazíš zleva, popojede doprava o tolik polí, kolik je na něm napsané. Zprava popojede doleva o jiný počet. Přes lůžko se dá přeskočit.",
+     "u": [
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "m": "Kutálej roli obvazu před sebou a udělá se z ní most.",
+     "r": "Role má jen určitou délku a odmotává se i po podlaze. Přes pevnou zem ji radši přenes: Tlapkou ji zvedneš a Tlapkou zase položíš. Z lékárničky vlevo si vezmeš novou.",
+     "u": [
+      3,
+      4
+     ]
+    },
+    {
+     "m": "Zapni zip, než ho moli rozepnou!",
+     "r": "Tlač jezdce zipu doprava a pod tlapkami se ti zapne podlaha. Když se zasekne o nitku, uvolni ho Tlapkou. Moli rozepínají zip za tebou.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Hepčí! Kýchnutí Mourka vždycky odhodí dozadu.",
+     "r": "Přes velkou díru se postav na kraj zády k ní a počkej, až Mourek kýchne. Obláček nad hlavou ukazuje, kdy to přijde. Kapesník na konci kýchání zastaví.",
+     "u": [
+      4,
+      10
+     ]
+    },
+    {
+     "m": "Na berlích přes rozlitý sirup!",
+     "r": "Stopa před tebou jezdí tam a zpátky. Skok zmáčkni, když je zelená, a berle došlápne na suchou dlaždici. Do sirupu se nešlape.",
+     "u": [
+      6,
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Nádrž se sirupem teče! Zalep díry náplastí.",
+     "r": "Doběhni k díře a klepni na Tlapku. Čím víc děr teče, tím rychleji sirup stoupá. Až zalepíš všechny, dveře se otevřou.",
+     "u": [
+      7,
+      10
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "pout",
+   "o": "pout",
+   "n": 1,
+   "nazev": "Pouť",
+   "text": "Autíčka, zrcadla, siloměr a klaun, který rád žongluje s kočkou. Kouzelník navíc umí Mourka rozpůlit tak, že obě půlky chodí samy.",
+   "konec": [
+    "Principál Fidlál",
+    "Žongluje a míčky mu padají. Chytni zlaté míčky s hvězdou a červeným se vyhni!"
+   ],
+   "umi": [
+    "Šťastná klubíčka",
+    "Od teď je každé klubíčko, které jsi našel, ještě za 3 rybičky navíc. Počítají se i ta stará."
+   ],
+   "h": [
+    "15-4",
+    0,
+    3
+   ],
+   "urovne": [
+    "Vstupenka na pouť",
+    "Plechová střelnice",
+    "Míčová zkouška",
+    "Autodrom",
+    "Cukrová vata",
+    "Kouzelník v zákulisí",
+    "Horská dráha",
+    "Stany pod hvězdami",
+    "Hlavní výhra",
+    "Velké představení"
+   ],
+   "w": 15,
+   "ukoly": [
+    {
+     "m": "Jen jedno zrcadlo je pravé. Ostatní odrazy dělají chyby!",
+     "r": "Přijď k zrcadlu a zkoušej: choď, skákej, mňoukej. Pravý odraz udělá všechno přesně jako Mourek a hned. K tomu pravému ťukni Tlapkou.",
+     "u": [
+      1,
+      8
+     ]
+    },
+    {
+     "m": "Siloměr! Nech se vystřelit nahoru.",
+     "r": "Stoupni si na terč. Světlo běží po stupnici nahoru a dolů. Skok zmáčkni, když je v zeleném, a doletíš přesně na zeď.",
+     "u": [
+      1,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Střelnice! Zařaď se mezi plechové kachničky a dělej, že jsi jedna z nich.",
+     "r": "Stoupni si do mezery mezi kachničkami a drž se v ní, dokud nedojedou na konec. Lampa nad nimi předem ukáže, kam se pojede. Přes bedýnky skáčou kachničky i ty.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Cirkusový míč! Když jde Mourek po míči doleva, míč se kutálí doprava.",
+     "r": "Vyskoč na míč a dojeď přes hřebíky. Na míči je všechno obráceně: šipka vlevo jede doprava. Zastav ho v zeleném důlku.",
+     "u": [
+      3,
+      10
+     ]
+    },
+    {
+     "m": "Žonglování! Nenech míčky spadnout.",
+     "r": "Doběhni vždycky pod míček, který dopadne první. Kroužek na zemi ukazuje kam. Mourek ho hlavou vyhodí zpátky sám.",
+     "u": [
+      3,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Autíčka! Praskni všem balónky.",
+     "r": "Páčkou řídíš, kam chceš jet. Když narazíš rozjetý, praskne balónek jim. Když stojíš a narazí oni, praskne tobě.",
+     "u": [
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Drápový automat! Tentokrát je hračka Mourek.",
+     "r": "Tlapkou u pultu spustíš dráp. Šipkami jezdíš a dráp se houpe. Rozhoupej se u kraje a Skokem se pusť, až puntíky dosáhnou na druhou stranu.",
+     "u": [
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Kolotoč! Vepředu stříká klaun, tak jeď zadem.",
+     "r": "Mňouknutím se kolotoč roztočí na druhou stranu. Naskoč na koníka tak, aby tě vezl vzadu.",
+     "u": [
+      5,
+      7,
+      8
+     ]
+    },
+    {
+     "m": "Kouzelník Mourka rozpůlil!",
+     "r": "Obě půlky chodí a skáčou zároveň. Dostaň je naráz každou do její bedny. Kroužek nahoře ukazuje, kde má přední půlka být. Zadní můžeš zdržet o bednu.",
+     "u": [
+      6,
+      10
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "muzeum",
+   "o": "muzeum",
+   "n": 2,
+   "nazev": "Muzeum v noci",
+   "text": "Obrazy jsou živé, jen se nesmí poznat, že jeden z nich je kočka. Ve tmě svítí Mourkovy oči, mezi lasery se leze po laně a na plátno se maluje břichem.",
+   "konec": [
+    "Mumie Pepina",
+    "Jde rovnou k tobě. Nech ji projít pod policí, seskoč za ni a Tlapkou zatáhni za růžový konec obvazu!"
+   ],
+   "umi": [
+    "Kočičí oči",
+    "Mourek vidí i ve tmě. Stěny, za kterými je schovaná chodba se zvonečkem, jsou teď napůl průhledné."
+   ],
+   "h": [
+    "16-2",
+    0,
+    3
+   ],
+   "urovne": [
+    "Noční hlídka",
+    "Sál živých obrazů",
+    "Vzácná váza",
+    "Kdo schoval obraz?",
+    "Ateliér",
+    "Antická chodba",
+    "Moderní umění",
+    "Alarm!",
+    "Hvězdný sál",
+    "Mumie Pepina"
+   ],
+   "w": 16,
+   "ukoly": [
+    {
+     "m": "Tma jako v pytli! Mourek má ale kočičí oči.",
+     "r": "Tlapkou otevřeš oči a uvidíš díry v podlaze. Když se fotoaparát rozbliká, oči Tlapkou zavři, jinak tě blesk oslní.",
+     "u": [
+      1,
+      9
+     ]
+    },
+    {
+     "m": "Hlídací světlo! Přejdi síň tak, aby tě pořád kryl stín sochy.",
+     "r": "Lampa jezdí pod stropem a stíny soch se s ní otáčejí. Když se stín natáhne k další soše, přeběhni v něm. Na světle vydržíš jen okamžik.",
+     "u": [
+      1,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Mourek vešel do obrazu! V každém platí jiná pravidla.",
+     "r": "Obraz vzhůru nohama prohodí doleva a doprava. V akvarelu je Mourek lehký jako papír a doletí daleko. V hustém oleji skáče jen nízko a ztěžka. Pravidlo je napsané pod rámem.",
+     "u": [
+      2,
+      10
+     ]
+    },
+    {
+     "m": "Živé obrazy! Protáhni se do správné pózy.",
+     "r": "Páčkou měníš Mourkovu pózu: nahoru se postaví, dolů se splácne, dozadu se stočí do klubíčka, dopředu se natáhne. Šipka na rámu ukazuje kterou.",
+     "u": [
+      2,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Vzácná váza! Dones ji na hlavě na podstavec, ale opatrně.",
+     "r": "Vázu vezmeš Tlapkou. Když se prudce rozběhneš nebo zastavíš, zakymácí se. Páčku nakláněj jen trochu a přidávej pomalu.",
+     "u": [
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Lasery! Mourek visí na laně jako mistr zloděj.",
+     "r": "Páčkou se posouváš na laně nahoru, dolů i do stran. Proleť mezerami a blikající paprsky přejeď, když zhasnou.",
+     "u": [
+      3,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Zapamatuj si, které dlaždice svítí. Potom zhasnou!",
+     "r": "Tlapkou u vypínače ukážeš cestu znovu. V každém sloupci je pevná jen jedna dlaždice, horní, nebo spodní. Po spodních se dá jít, na horní vyskoč. Ta druhá se pod Mourkem rozpadne.",
+     "u": [
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Plátno je bílé. Vymaluj ho břichem!",
+     "r": "Páčkou klouzej po celém plátně a obraz se objeví. Roboti s mopem barvu zase stírají, tak maluj rychleji než oni.",
+     "u": [
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Mourkův ocásek je štětec! Na vrcholu každého skoku namaluje čárku.",
+     "r": "Namoč ocásek v barvě. Čárka je pevná a dá se z ní skočit znovu. Barva stačí jen na pár čárek, tak si rozmysli, kde vyskočíš.",
+     "u": [
+      5,
+      7
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "pravek",
+   "o": "pravek",
+   "n": 3,
+   "nazev": "Pravěk",
+   "text": "Oheň se tu ještě musí rozdělat dřívky. Běhá se po hřbetech triceratopsů, přes jezero vozí plesiosaurus a sopka v pozadí nevypadá, že počká.",
+   "konec": [
+    "Tyranosaurus Tonda",
+    "Po dupnutí běží po zemi vlna, přeskoč ji. A když ho svědí záda, rychle ho Tlapkou podrbej!"
+   ],
+   "umi": [
+    "Dinosauří skořápka",
+    "V každé úrovni ti první nehoda neubere život. Skořápka praskne místo tebe."
+   ],
+   "h": [
+    "17-7",
+    null,
+    5
+   ],
+   "urovne": [
+    "Vejce klepe",
+    "Dlouhé krky",
+    "Sopka se budí",
+    "Pozor, Tonda!",
+    "Stádo na útěku",
+    "Doba ledová",
+    "Jezero plesiosaurů",
+    "Hnízda v oblacích",
+    "Déšť ohně",
+    "Tyranosaurus Tonda"
+   ],
+   "w": 17,
+   "ukoly": [
+    {
+     "m": "Klepni na vejce! Vylíhne se mládě a zopakuje po tobě každý krok.",
+     "r": "Mládě je vždycky dvě vteřiny za tebou. Na každém kameni proto chvilku postůj. Dveře se otevřou, až budou stlačené všechny kameny najednou.",
+     "u": [
+      1,
+      8
+     ]
+    },
+    {
+     "m": "Rozdělej oheň a roztav led!",
+     "r": "U dřívek kývej páčkou rychle doleva a doprava, doleva a doprava. Tře se tím dřevo o dřevo. Nepřestávej, dokud nezačne hořet.",
+     "u": [
+      1,
+      6
+     ]
+    },
+    {
+     "m": "Brontosauři se rádi drbou! Vyskoč jednomu na hlavu.",
+     "r": "Klepej na Tlapku a drbej ho. Slastí natáhne krk nahoru. Když přestaneš, hlava zase pomalu klesá.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Svezeš se na hlavě plesiosaura!",
+     "r": "Kam nakloníš páčku, tam natáhne krk: nahoru, dolů, dopředu i dozadu. Propleť se mezi liánami a gejzíry.",
+     "u": [
+      2,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Sopka hází kameny přesně tam, kde Mourek stojí!",
+     "r": "Stoupni si tam, kde chceš mít schod. Až se pod tebou rozsvítí značka, uskoč. Kámen může být nejvýš o dva vyšší než schod vlevo od něj. Kladívkem Tlapkou všechno rozbiješ a začneš znovu.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Leť s ptakoještěrem!",
+     "r": "Páčka dolů = střemhlav a rychleji. Páčka nahoru = stoupáte, ale zpomalíte. Když páčku pustíš, letí rovně.",
+     "u": [
+      3,
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Tonda vidí jen to, co se hýbe! A hlídá celou mýtinu.",
+     "r": "V kapradí tě neuvidí. Tlapkou odkutálej kokos: dokud se kutálí, Tonda kouká na něj a ty můžeš běžet. Až se kokos zastaví, stůj jako socha.",
+     "u": [
+      4
+     ]
+    },
+    {
+     "m": "Dup! Shora došlapuje obří noha. Stoupni si mezi její prsty!",
+     "r": "Na zemi vidíš stín celé nohy. Světlé místo ve stínu je mezera mezi prsty. Doběhni do ní dřív, než noha dopadne, a jakmile se zvedne, běž dál.",
+     "u": [
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Stádo se dalo do běhu! Přeskakuj po hřbetech dopředu.",
+     "r": "Vyskoč na prvního triceratopse. Ti vzadu se brzy unaví a zpomalí, tak včas přeskoč na dalšího před sebou. Páčkou chodíš, Skokem skáčeš.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "vlak",
+   "o": "vlak",
+   "n": 4,
+   "nazev": "Noční vlak",
+   "text": "Expres uhání tmou a Mourek běží po jeho střeše. Přikládá do kotle, rozváží čaj v houpajícím se vagonu a kus trati musí postavit těsně před lokomotivou.",
+   "konec": [
+    "Průvodčí Cvak",
+    "Nalákej ho pod síť s kufrem a Tlapkou zatáhni za brzdu. Kufr spadne až za vteřinu!"
+   ],
+   "umi": [
+    "Drápky na hraně",
+    "Když Mourek kousek nedoskočí, chytí se drápky hrany a vytáhne se nahoru. Funguje skoro všude."
+   ],
+   "h": [
+    "18-1",
+    0,
+    5
+   ],
+   "urovne": [
+    "Půlnoční nástup",
+    "Mňau na lokomotivu",
+    "Drezínou vpřed",
+    "Poštovní vagon",
+    "Tři světýlka",
+    "Horký čaj",
+    "Přes hluboké údolí",
+    "Oblaka páry",
+    "Expres do snů",
+    "Průvodčí Cvak"
+   ],
+   "w": 18,
+   "ukoly": [
+    {
+     "m": "Vlak jede zatáčkami a kufry kloužou ze strany na stranu.",
+     "r": "Pákou přehodíš výhybku. Za chvilku vlak zatočí a všechny kufry sjedou naráz tam, kam ukazuje šipka. Přepni páku a hned naskoč, kufr tě převeze přes horký čaj.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Po střechách jedoucího vlaku!",
+     "r": "Mezi vagony skákej. Když zazvoní zvonek a objeví se most, drž tlačítko Lov a přikrč se, dokud most nepřejede.",
+     "u": [
+      1,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Vlez do poštovní schránky a z Mourka bude dopis!",
+     "r": "Dopis je lehký a proletí štěrbinou, ale jen s razítkem stejné barvy. Platí vždycky to poslední razítko, na které Mourek šlápne. Ostatní přeskoč.",
+     "u": [
+      1,
+      4
+     ]
+    },
+    {
+     "m": "Záchranná brzda! Když vlak zabrzdí, všechno vyletí dopředu.",
+     "r": "Zatáhni Tlapkou za červené madlo. Tři světýlka odpočítají zabrzdění. Vyskoč z kraje přesně, když se rozsvítí třetí, a brzda tě přenese přes díru.",
+     "u": [
+      1,
+      5
+     ]
+    },
+    {
+     "m": "Zamňoukej na lokomotivu! Zapíská a vypustí obláček páry.",
+     "r": "Obláčky odplouvají dozadu a unesou Mourka jen na chvilku. Mňoukej pravidelně, ať je vždycky kam skočit dál.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Mourek je topič! Drž ručičku v zeleném.",
+     "r": "Tlapkou přikládáš uhlí a pára stoupá. Mňouknutím páru vypustíš a zapískáš, tím zaženeš i ovečky z kolejí. Do kopce je potřeba víc páry, z kopce míň.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Drezína! Klepej na Skok a Mourek pumpuje rychleji.",
+     "r": "U zajíce přidej, přes díru v kolejích se musí přeletět. U šneka zpomal, starý most rychlou jízdu nevydrží. Tlapka brzdí.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Koleje chybí! Stav trať přímo před vlakem.",
+     "r": "Kam nakloníš páčku, tam povede další kolej: nahoru do kopce, dolů z kopce, bez páčky rovně. Dívej se dopředu a traf otvory ve skalách.",
+     "u": [
+      3,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Mourek jede na čajovém vozíku!",
+     "r": "Vlak se houpe. Když se nakloní dopředu, nech vozík jet. Když se nakloní dozadu, drž páčku dolů a brzdi. Brzdi i před zavřenými dveřmi.",
+     "u": [
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "hracky",
+   "o": "hracky",
+   "n": 5,
+   "nazev": "Hračkářství",
+   "text": "Krámek po zavírací hodině ožije. Dá se skákat na pérku, schovat do matrjošky, postavit most z přísavkových šipek nebo si cestu prostě nakreslit na kouzelnou tabulku.",
+   "konec": [
+    "Cínový generál",
+    "Generál udělá krok jen tehdy, když ho uděláš ty. Nech ho vychodit celé péro, a až zůstane stát, vytáhni mu Tlapkou klíček!"
+   ],
+   "umi": [
+    "Natažené péro",
+    "Když Mourek chvíli běží pořád rovně, rozjede se ještě rychleji. Funguje skoro všude."
+   ],
+   "h": [
+    "19-6",
+    0,
+    4
+   ],
+   "urovne": [
+    "Krámek po zavírací hodině",
+    "Mourek na klíček",
+    "Domeček pro panenky",
+    "Pérko navíc",
+    "Hyjé!",
+    "Kouzelná tabulka",
+    "Město z kostek",
+    "Dostihy v krámku",
+    "Hora z plyšáků",
+    "Cínový generál"
+   ],
+   "w": 19,
+   "ukoly": [
+    {
+     "m": "Matrjošky! Mourek se schová do panenky v panence.",
+     "r": "Tlapkou z největší panenky vylezeš a ona zůstane stát jako schod. Menší Mourek projde menšími dvířky. Když ti panenky dojdou, klepni na Tlapku ještě jednou a začneš od stojanu.",
+     "u": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Hop, hop! Mourek má skákací tyč.",
+     "r": "Tyč skáče sama, páčkou ji jen vedeš. Když ve vzduchu zmáčkneš Skok, příští odraz bude dvakrát vyšší. Balónek po odrazu praskne.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Domino! Jenže někde chybí kostička.",
+     "r": "Tlapkou ťukni do první kostky. Pak rychle doběhni na místo s hvězdičkou, stoupni si tam a nech domino přejít přes sebe.",
+     "u": [
+      1,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Mourek na klíček! Číslo říká, kolik kroků mu ještě zbývá.",
+     "r": "Každý metr stojí jeden krok a každý skok také jeden. Klíčky kroky přidávají. Spočítej, pro který se vyplatí dojít, a dojdi až k vlaječce.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Mourek letí na magnetu!",
+     "r": "Opačné barvy se přitahují. Tlapkou přepneš magnet z červené na modrou a zpátky, a tím přeskočíš na strop nebo na zem. Vyhni se kaktusům.",
+     "u": [
+      2,
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Houpací kůň! Pořádně ho rozhoupej a přeletí s tebou díru.",
+     "r": "Když se kůň kloní dopředu, tlač dopředu. Když se kloní zpátky, tlač zpátky. Až se oblouček rozsvítí zeleně, klepni na Skok.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Co se stane v domečku pro panenky, stane se i ve velkém pokoji!",
+     "r": "Stoupni si pod sloupeček v domečku a klepni na Tlapku. Plošina v pokoji vyjede o patro, z nejvyššího zase spadne dolů. Postav z nich schody.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Vystřílej si schody!",
+     "r": "Dělo s přísavkami jezdí nahoru a dolů. Tlapkou vystřelíš, šipka se přilepí na zeď a dá se na ni vyskočit. Udělej z nich schody až nahoru.",
+     "u": [
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Kouzelná tabulka! Nakresli Mourkovi cestu.",
+     "r": "Páčkou vedeš tužku. Projeď všemi hvězdičkami a dojeď k vlaječce, Mourek pak po čáře přeběhne. Vyhni se gumám a šetři tuhu.",
+     "u": [
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "oblaka",
+   "o": "oblaka",
+   "n": 6,
+   "nazev": "Oblaka",
+   "text": "Nahoře se chodí po mracích a každý den se tu dělá počasí. Mourek letí na draku, řídí balon, zařadí se do husího hejna a nakonec si vyzkouší být mráčkem.",
+   "konec": [
+    "Mrak Bručoun",
+    "Letí pořád za tebou. Proběhni kolem okna, a až bude Bručoun před ním, zatáhni Tlapkou za provaz. Sluníčko ho rozveselí!"
+   ],
+   "umi": [
+    "Záchranný obláček",
+    "Jednou v každé úrovni tě při pádu do díry chytí obláček a vynese zpátky na kraj."
+   ],
+   "h": [
+    "20-6",
+    0,
+    4
+   ],
+   "urovne": [
+    "Ovečky na útěku",
+    "Mourek mráčkem",
+    "Kdo dělá počasí",
+    "Teplo a zima",
+    "Bouřka",
+    "Kam vítr fouká",
+    "Slavnost draků",
+    "Létající zahrady",
+    "Nejvyšší bod",
+    "Mrak Bručoun"
+   ],
+   "w": 20,
+   "ukoly": [
+    {
+     "m": "Obláčkové ovečky se zatoulaly! Zažeň je do ohrádky.",
+     "r": "Ovečka vždycky utíká od Mourka pryč. Když ji chceš hnát doleva, musíš se k ní dostat zprava.",
+     "u": [
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Drak tě unese! Jen musíš rozumět větru.",
+     "r": "Když jde vítr proti tobě, tlač páčku dopředu a drak stoupá. Když fouká do zad, letíš rychle, ale klesáš. Tlač dozadu a zase nabereš výšku.",
+     "u": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Teplý vzduch stoupá, studený klesá!",
+     "r": "Sluníčko Mourka zahřeje a obláček pod ním stoupá. Měsíček ho zchladí a obláček klesá. Platí to poslední, čeho se dotkl.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Mourek je mráček! Klepej na Skok a poletíš.",
+     "r": "Nad kytičkou zamňoukej a zaprší. Po každém dešti je Mourek menší a vejde se do užší mezery. Bouřkových mraků se nedotýkej.",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Balon nemá volant. Řídí se výškou!",
+     "r": "V každé výšce fouká vítr jinam a jinak silně, ukazují to šipky. Páčkou nahoru zapálíš hořák, dolů klesáš. Najdi výšku, kde fouká dopředu.",
+     "u": [
+      2,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Blesk udeří vždycky do nejvyššího místa!",
+     "r": "Klikou u stožáru ho Tlapkou vytáhneš výš, z nejvyššího zase spadne dolů. Rozsviť všechny žárovky bleskem.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Tady si děláš počasí sám! Tlapkou klepni na mráček.",
+     "r": "Déšť přidá vodu, mráz ji promění v led a slunce led rozpustí. Když svítí na vodu, vypaří ji úplně. Do vody Mourek nevleze, po ledu ale přejde.",
+     "u": [
+      3,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Mourek letí s hejnem husí!",
+     "r": "Drž se páčkou ve svítícím kruhu za husou, tam tě vzduch nese a síla přibývá. Mimo kruh rychle slábneš. Občas tě hejno pošle na jiné místo.",
+     "u": [
+      3,
+      8,
+      10
+     ]
+    },
+    {
+     "m": "Skok z oblaku! Leť střemhlav a pak otevři padák.",
+     "r": "Páčkou uhýbáš bouřkovým mrakům a prolétáš kruhy, ty ti vrátí srdíčko. Až se výškoměr rozsvítí zeleně, klepni na Tlapku a padák se otevře.",
+     "u": [
+      4,
+      8,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "poust",
+   "o": "poust",
+   "n": 7,
+   "nazev": "Poušť a pyramidy",
+   "text": "Písek je tu tak jemný, že se v něm dá plavat. Karavana velbloudů roste, obelisk zapadá do písku a kobry nejlépe uklidní tanec.",
+   "konec": [
+    "Sfinga Nefrňau",
+    "Sfinga dává hádanky! Přečti si ji, vyskoč na sloup se správným obrázkem a klepni na Tlapku. Až dojde čas, podívá se, kde stojíš."
+   ],
+   "umi": [
+    "Faraonův poklad",
+    "Za každou úroveň, kterou jsi kdy dohrál, máš teď o 3 rybičky víc. Počítají se i ty staré."
+   ],
+   "h": [
+    "21-1",
+    0,
+    4
+   ],
+   "urovne": [
+    "Písek pod tlapkami",
+    "Tancuj jako Egypťan",
+    "Létající koberec",
+    "Hadí píseň",
+    "Kočičí sochy",
+    "Tajné komory",
+    "Podél Nilu",
+    "Tanec pro faraona",
+    "Noc pod pyramidami",
+    "Sfinga Nefrňau"
+   ],
+   "w": 21,
+   "ukoly": [
+    {
+     "m": "Písek umí Mourka zvednout! Přesyp ho do správné komory.",
+     "r": "Klepni na provaz a z téhle komory se kousek písku přesype vedle. Pravý provaz sype doprava, levý doleva. Nech si pod tlapkami vždycky dost písku, abys přeskočil zeď.",
+     "u": [
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Mourek plave pískem jako rybka!",
+     "r": "Páčkou dolů se zanoříš, páčkou nahoru vyrazíš ven a vyskočíš. Kaktusy přeskoč, skály pod pískem podplav nebo přeplav.",
+     "u": [
+      1,
+      5,
+      10
+     ]
+    },
+    {
+     "m": "Zaklínač hadů! Kobry vylézají z košů, když jim Mourek zazpívá.",
+     "r": "Každé mňouknutí zvedne kobry další barvy, pořadí vidíš na píšťalách nahoře. Ty ostatní pomalu klesají. Stoupni si jim na hlavu a zazpívej tu správnou barvu, než tvoje kobra zaleze.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Tancuj jako Egypťan! Zopakuj celý tanec z obrázků.",
+     "r": "Stoupni si na taneční koberec a dívej se, který obrázek se rozsvítí. Pak zatancuj totéž: Skok, Tlapka a Mňau ve stejném pořadí. Nespěchej, na chybu ti sochy ukážou tanec znovu.",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Písečné víry! Přeletíš z jednoho do druhého.",
+     "r": "Vír s tebou točí dokola. Tečky ukazují, kam by tě vyhodil. Až míří do dalšího víru a rozsvítí se zeleně, zmáčkni Skok.",
+     "u": [
+      2,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Mourkův přívěsek odráží slunce! Rozsviť oči všech kočičích soch.",
+     "r": "Postav se do sloupu světla. Paprsek poletí tam, kam se Mourek dívá, a přesně tak vysoko, jak vysoko Mourek je. Z poličky nebo ve skoku zasáhneš i vyšší oči.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Létající koberec! Letí tam, kam se Mourek nakloní.",
+     "r": "Vepředu na koberci letíš dopředu, vzadu couváš, uprostřed stojíš na místě. Mňouknutím koberec vyletí o patro výš, dupnutím ze skoku klesne o patro níž.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Posbírej zatoulané velbloudy!",
+     "r": "Karavana jde sama, páčkou jen zatáčíš. Každý velbloud se zařadí dozadu a karavana se prodlouží. Nevejdi do vlastní řady. Až je máš všechny, zamiř do oázy.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Honem na obelisk, písek stoupá!",
+     "r": "Každým Skokem vyšplháš o kousek výš. Páčkou doleva nebo doprava přelezeš na druhou stranu. Kde nad tebou trčí kamenná hlava, tam lézt nemůžeš.",
+     "u": [
+      4,
+      8,
+      10
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "dzungle",
+   "o": "dzungle",
+   "n": 1,
+   "nazev": "Džungle",
+   "text": "Přes řeku pomůže řetěz opiček a taky vlastní ocas. Bambus se ohýbá, panda ho okusuje a po obří pavučině se dá běhat, když se nikdo nedívá.",
+   "konec": [
+    "Opičí král Banán",
+    "Hází slupky přesně tam, kde stojíš. Jednu při běhu přeskočí, ale druhou kousek za ní už ne. Rozmísti je a sám na ně nešlapej!"
+   ],
+   "umi": [
+    "Opičí tlapky",
+    "Klubíčka k Mourkovi přiletí sama, když proběhne kousek od nich."
+   ],
+   "h": [
+    "22-5",
+    0,
+    3
+   ],
+   "urovne": [
+    "Pruhy v trávě",
+    "Krokodýlí řeka",
+    "Kudy roste liána",
+    "Bambusový háj",
+    "Opičky v korunách",
+    "Spolkni a vyplivni",
+    "Zuby ve vodě",
+    "Za vodopádem",
+    "Tygří řev",
+    "Opičí král Banán"
+   ],
+   "w": 22,
+   "ukoly": [
+    {
+     "m": "Mourek je tygr! Zařvi a kámen se odkutálí.",
+     "r": "Tlačítko Mňau teď řve a odkutálí kámen před tebou. Kámen v díře poslouží jako schod.",
+     "u": [
+      1,
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Mourek se umí zavěsit za ocas! Pomoz opičkám přes řeku.",
+     "r": "Páčkou ručkuješ po větvi. Opičky se chytí samy jedna druhé. Kde vyskakuje krokodýl, počkej, až se potopí. Nad trním zmáčkni Skok a celý řetěz se na chvilku přitáhne nahoru.",
+     "u": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Papoušek po tobě všechno opakuje! Rozkvést musí všechny květy najednou.",
+     "r": "Květ se otevře jen na chvilku, když u něj někdo zamňouká. Mňoukni u prvního květu a běž k dalšímu. Papoušek tam zaletí a za chvíli to zopakuje. Ty mezitím zamňoukej u posledního.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Krokodýlí most! Kdo se nudí, plave dopředu.",
+     "r": "Přeskoč na dalšího krokodýla a ten za tebou se potopí a připlave dopředu. Dlouho ale nikoho neunesou, a když začnou bublat, rychle skoč dál.",
+     "u": [
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "m": "Bambus se pod Mourkem ohýbá! Rozhoupej ho.",
+     "r": "Páčkou nahoru vylezeš ke špičce, tam se bambus ohýbá nejvíc. Pak tlač páčku do strany a houpej se. Až se nakloníš k dalšímu bambusu, zmáčkni Skok. Panda ti ho dole mezitím okusuje!",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Masožravka Mourka spolkne a zase vyplivne. Chlupy jí nechutnají!",
+     "r": "Vlez jí do tlamy. Stonek se kývá a tečky ukazují, kam poletíš. Až budou mířit do další tlamy nebo na druhý břeh, klepni na Skok. Když klepneš dřív, masožravka si sama počká na správný směr.",
+     "u": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Zvědavá liána roste všude, kudy Mourek projde! Má se dotknout všech poupat najednou.",
+     "r": "Liána je ale jen tak dlouhá a konec jí za chvíli uschne. Zkus najít nejkratší cestu, která vede kolem všech poupat, a neběhej sem a tam.",
+     "u": [
+      3,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Obří strom! Mourek po něm leze sám nahoru.",
+     "r": "Páčkou doleva a doprava obcházíš kmen dokola. Hadi jsou omotaní kolem stromu, proklouzni mezi hlavou a ocasem. Oranžová šipka ukazuje, kterým směrem je mezera blíž.",
+     "u": [
+      3,
+      8,
+      10
+     ]
+    },
+    {
+     "m": "V pavučině uvízli svatojánci. Osvoboď je!",
+     "r": "Páčkou běháš po vláknech. Světluška se uvolní, když k ní doběhneš. Pavouk občas ucítí, kde se síť chvěje, a jde tam. Tlapkou přetrhneš vlákno za sebou a on musí jinudy.",
+     "u": [
+      4,
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "komiks",
+   "o": "komiks",
+   "n": 2,
+   "nazev": "Komiks",
+   "text": "Mourek spadl do sešitu a platí tu kreslená pravidla. Dá se běžet vzduchem, dokud se nepodívá dolů, z nápisu BUM jsou schody a okénka na stránce jde přeházet.",
+   "konec": [
+    "Padouch Kaňka",
+    "Kaňka se rozlije do louže a plave přímo pod tebe. Postav se pod papírový piják. Až se objeví vykřičník, rychle uteč a piják ji vypije!"
+   ],
+   "umi": [
+    "Hrdinský dopad",
+    "Když Mourek seskočí z výšky, udělá BUM a rybičky z okolí k němu přiletí samy."
+   ],
+   "h": [
+    "23-4",
+    0,
+    5
+   ],
+   "urovne": [
+    "První stránka",
+    "Divoký západ",
+    "Jen v rámečku",
+    "Případ zmizelé čáry",
+    "Mourek z hvězdy X",
+    "Rychlé čáry",
+    "Ostrov pokladů",
+    "Velký zápas",
+    "Půlnoční vydání",
+    "Padouch Kaňka"
+   ],
+   "w": 23,
+   "ukoly": [
+    {
+     "m": "V komiksu se dá běžet i vzduchem. Jen se nesmíš zastavit!",
+     "r": "Drž páčku doprava a běž přes okraj. Ptáčka přeskoč. U cedule se šipkou dolů včas zamňoukej, jinak se Mourek podívá pod sebe a spadne. Nic se mu nestane, jen začne kousek zpátky.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Okénka jsou popletená. Poskládej z nich cestu nahoru!",
+     "r": "Tlapka vymění okénko, ve kterém stojíš, s tím, kam se Mourek dívá. A sveze ho s sebou! Když stojíš venku před stránkou, prohodí se první dvě.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Doskoč a napíše se BUM! Po nápisu se dá vylézt.",
+     "r": "Čím z větší výšky Mourek dopadne na zem, tím větší nápis před ním vyroste. Vylez na malý, seskoč z něj a bude z něj velký. Pomůže i dvojitý skok.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Tahle stránka je animace. Listuj v ní sem a tam!",
+     "r": "Páčkou nahoru listuješ dopředu, páčkou dolů zpátky. Hýbe se všechno najednou. Nech se svézt k dalšímu, přestup a zkus listovat obráceně.",
+     "u": [
+      2,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Tlapkou ve výskoku nakreslíš Mourkovu kopii. Unese tě!",
+     "r": "Vyskoč, a než začneš padat moc hluboko, zmáčkni Tlapku. Kopie zůstane viset ve vzduchu a ty na ní přistaneš. Tuš má jen pár kapek, na zemi se zase doplní.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Most i zeď existují jen v rámečku. Mňau ho přivolá k tobě!",
+     "r": "Most i zeď existují jen tam, kam sahá rámeček. Rámeček zůstane tam, kde Mourek naposledy zamňoukal. Kde má být a kde ne, to už je na tobě.",
+     "u": [
+      3,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Obrázek má hloubku! Jdi dozadu i dopředu.",
+     "r": "Mourek chodí po políčkách. Páčkou nahoru jde do řady za sebou, dolů do řady blíž k tobě. Posbírej všechny hvězdy a dojdi doprava k cíli. Kaňky se kutálejí pořád jen v jedné řadě, uhni jim do vedlejší.",
+     "u": [
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Míček se má skutálet do koše. Tlapkou maž čáry, které mu překáží!",
+     "r": "Postav se pod čáry a páčkou nahoru a dolů si vyber, kterou chceš. Růžovou smaže Tlapka. Tečky ukazují, kudy se míček skutálí. Oranžové míří vedle, zelené do koše. Až budou zelené, zmáčkni Mňau a míček se pustí.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "krejci",
+   "o": "krejci",
+   "n": 3,
+   "nazev": "Krejčovská dílna",
+   "text": "Pletená zeď se dá vypárat, podlaha složit do záhybu a na krejčovském metru se skvěle létá od knoflíku ke knoflíku. V dílně ale řádí obří nůžky.",
+   "konec": [
+    "Střihoun",
+    "Stříhá všechno, co má před sebou. Ze stropu visí na stuhách těžké role látky…"
+   ],
+   "umi": [
+    "Háček na niti",
+    "Zmáčkni Tlapku a Mourek si po niti přitáhne nejbližší rybičku z okolí."
+   ],
+   "h": [
+    "24-4",
+    0,
+    3
+   ],
+   "urovne": [
+    "Utržená nitka",
+    "Sklad látek",
+    "Tkalcovna",
+    "Knoflíkárna",
+    "Pletárna",
+    "U kloboučníka",
+    "Svatební salon",
+    "Jehelníčková zahrada",
+    "Výloha o půlnoci",
+    "Střihoun"
+   ],
+   "w": 24,
+   "ukoly": [
+    {
+     "m": "Pletená zeď! Z jednoho rohu z ní visí nit.",
+     "r": "Tlapka u konce nitě ji chytí a dalším zmáčknutím pustí. Čím dál s ní odejdeš, tím víc řad se vypáře. Když se vrátíš blíž, zase se zaplete.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Sedni na jehlu a prošij celou látku!",
+     "r": "Skokem jehla projde látkou na druhou stranu. Knoflíkům se vyhni z té volné strany. Kůží jehla neprojde, tam se rozhodni včas.",
+     "u": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Vystřel krejčovský metr a přitáhni se ke knoflíku!",
+     "r": "Páčkou vybereš knoflík, Tlapka vystřelí metr. Dosáhne na 4,6 metru. Šipka tě pustí dál, až budeš mít všechny cívky.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Podlaha je z látky a dá se složit do záhybu!",
+     "r": "Tlapka složí díl látky těsně před Mourkem a sepne ho špendlíkem. Mňau pustí nejbližší záhyb a špendlík se ti vrátí. Špendlík máš jen jeden. Dá se skládat i díl za tebou, stačí se otočit.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Rozstříhej pruhy látky přesně podle objednávky!",
+     "r": "Nahoře je objednávka: každý kus má svou délku a počet srdíček. Tlapka střihne na čáře pod Mourkem, druhým zmáčknutím se to zase sešije. Hotové kusy se v objednávce zazelenají.",
+     "u": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Utkej na stavu stejný vzor, jaký visí vedle!",
+     "r": "Tlapka sešlápne nebo pustí pedál, před kterým stojíš. Každý pedál zvedne jiné nitě a dá se jich sešlápnout víc naráz. Mňau pošle člunek a utká řadu. Tká se odspodu nahoru.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Napni nit tak, aby se opřela o všechny zlaté špendlíky.",
+     "r": "Mourek leze po nástěnce všemi směry a táhne za sebou nit. Kolem čeho ji obtočíš, tam se zachytí. Když se vrátíš stejnou cestou, zase se uvolní. Nit má jen určitou délku a na konci patří do modrého očka.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "ticho",
+   "nazev": "Tiché město",
+   "text": "Celé město spí a zvuk je vidět jako kruhy. Mourek chodí po špičkách, chytá zvuky do sklenice, mňouká přesně tak nahlas, jak je potřeba, a jezdí po notové osnově.",
+   "o": "sepot",
+   "n": 3,
+   "w": 25,
+   "h": [
+    "25-5",
+    0,
+    6
+   ],
+   "urovne": [
+    "Po špičkách",
+    "Krám s troubami",
+    "Hudební altán",
+    "Zadní dvorek",
+    "Nábřeží",
+    "Tramvajová vozovna",
+    "Půlnoční knihovna",
+    "Koncertní síň",
+    "Věž rozhlasu",
+    "Kapelník Randál"
+   ],
+   "umi": [
+    "Ozvěna",
+    "Zamňoukej a kruhy ozvěny ti ukážou, kde v okolí ještě leží neposbírané rybičky a klubíčka. I za zdí."
+   ],
+   "konec": [
+    "Kapelník Randál",
+    "Je celý hluchý ke všemu kromě hluku. Vidět tě nevidí, ale za každým zvukem se rozeběhne…"
+   ],
+   "ukoly": [
+    {
+     "m": "Psst! Celé město spí. Nikoho nevzbuď.",
+     "r": "Koberec je tichý. Prkna vržou, když po nich běžíš, takže jen zlehka vychyl páčku. Štěrk křupe vždycky, přes něj se dá jít jen uvnitř kruhu nějakého hluku. Gramofon natáhneš Tlapkou.",
+     "u": [
+      1,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Lucerny rozsvítí tvoje mňouknutí. Spáči ho ale slyšet nesmí!",
+     "r": "Páčkou nahoru a dolů nastavíš, jak daleko bude mňouknutí slyšet, kruh ti to ukáže. Mňouknutí máš 2, pak lucerny zhasnou a začínáš znovu.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Každý nástroj zvedá jiné sloupce. Udělej z hudby schody!",
+     "r": "Tlapka nástroj spustí nebo ztiší. Když hraje víc nástrojů, jejich sloupce se sčítají. Malé čtverečky nad nástrojem ukazují, kolik kam přidá.",
+     "u": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Do sklenice se dá chytit zvuk a pustit ho jinde.",
+     "r": "Tlapka u trouby vymění, co je v ní, za to, co máš ve sklenici. Pes bez štěkotu usne. Holubi se štěkotu leknou, květina roste při hudbě a brána se otevře na zvonek. Hadička ukazuje, kam trouba hraje.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Naskoč na desku a zahraj písničku!",
+     "r": "Páčkou nahoru a dolů vedeš desku po notové osnově. Každá nota, kterou trefíš, zazní. U dvou teček je repetice: kdo netrefil dost not, hraje kousek znovu.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Tón rozkmitá desku a písek se seběhne do hromádek.",
+     "r": "Tlapka tón zvýší, Mňau ho sníží. Při vyšším tónu je hromádek víc a jsou blíž u sebe. Když na hromádce stojíš, veze tě s sebou. Dolů pod závaží nepřeskočíš, ale projedeš.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    }
+   ],
+   "hlavolamy": []
+  },
+  {
+   "k": "divadlo",
+   "nazev": "Loutkové divadlo",
+   "text": "Mourek visí na nitkách, které se tahají zvlášť. Vyjíždějící kulisy, opona, světla a loutky, které hrají s ním.",
+   "stav": "plan"
+  }
+ ],
+ "pejsci": [
+  {
+   "k": "park",
+   "o": "park",
+   "n": 1,
+   "nazev": "Park",
+   "text": "První případy začínají za rohem. Zmizela rukavička, drak uvízl v koruně a straka má v hnízdě podezřele moc lesklých věcí. Džejna hrabe a proleze, Meggie dosáhne výš a unese víc.",
+   "cil": "Všechno ztracené se vrátí majitelům",
+   "h": [
+    2,
+    null,
+    5
+   ],
+   "urovne": [
+    "Ztracená rukavička",
+    "Zajíček v trávě",
+    "Drak v koruně",
+    "Zatoulané kachňátko",
+    "Dopis bez adresy",
+    "Zlatý klíček",
+    "Děravý plot",
+    "Suchý záhon",
+    "Náramek po babičce",
+    "Straka Zlodějka"
+   ],
+   "w": 1,
+   "ukoly": [
+    {
+     "m": "Džejna je malá a mrštná, Meggie velká a silná. Přepínej mezi nimi tlačítkem s jejich obrázkem.",
+     "r": "Těžkou desku udrží jen Meggie. Nech ji na ní stát, přepni na Džejnu a doběhni k lanu za mříží.",
+     "u": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Lekníny vás chvíli unesou, ale moc dlouho na nich nestůjte!",
+     "r": "Když se leknín začne třást a klesat, skoč hned na další.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Psi nehledají očima, ale čumákem! Drž Akci a čichej.",
+     "r": "Podívej se na vzorek u začátku. Drž Akci, jdi po stopě se stejnou barvou a znakem, a kde končí, tam hrab.",
+     "u": [
+      1,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Meggie miluje míček! Vezmi ho Akcí a dalším klepnutím ho hoď.",
+     "r": "Tečky ukazují, kudy míček poletí. Popocházej, dokud nemíří do koše za plotem, a pak hoď.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Pod hřištěm je samé bahno. Cesta vede přes prolézačky.",
+     "r": "Na houpačku skoč, když se zhoupne k tobě.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Plot je moc vysoký. Ale kdo říká, že se musí přeskočit?",
+     "r": "Přepni na Džejnu, nakloň páčku směrem, kam chceš hrabat, a drž Akci. Nahoru se vyškrábeš páčkou nahoru.",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Houpačka! Když na jeden konec někdo dopadne, druhý vyletí nahoru.",
+     "r": "Posaď Džejnu na jeden konec houpačky. S Meggie pak skoč na druhý. Ve vzduchu řídíš rovnou Džejnu.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Květinové brány pustí jen psa ve stejné barvě. A nad cestou visí kbelíky…",
+     "r": "Žlutá a modrá dají dohromady zelenou. Špatnou barvu smyješ v kašně.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Nad potokem stoupá teplý vítr a točí listím. Unese i Meggie!",
+     "r": "Skoč do točícího se listí. Vítr tě vynese nahoru, odtud řiď na skálu.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Kytky mají žízeň. A mokrý pes se umí pořádně oklepat!",
+     "r": "Vlez do kašny, doběhni mezi květiny a klepni na Akci. Meggie dostříkne dál než Džejna.",
+     "u": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Zelené větve vás udrží. Žluté jsou suché a pod psem prasknou.",
+     "r": "Na žluté větvi se nezastavuj a skákej hned dál. Za chvíli doroste.",
+     "u": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Na záhon se nešlape. Naštěstí tu někdo rozložil slunečníky.",
+     "r": "Skoč na slunečník a ten tě vyhodí. Ve vzduchu řiď na další.",
+     "u": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Holubi ohnuli větev. Co udělá, když odletí?",
+     "r": "Vyskoč na ohnutou větev a zaštěkej. Holubi odletí a větev tě vyveze nahoru.",
+     "u": [
+      5,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Tak tady jsou všechny ty lesklé věci! Zažeňte straku k lampě se zrcátkem.",
+     "r": "Když u straky zaštěkáš, odletí na vedlejší lampu směrem od tebe. Lampu, pod kterou hlídá druhá z vás, přeskočí. Když přiletí k zrcátku, zapomene se.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Šipková stopa",
+     "r": "Projdi všechny otisky. Z každého smíš jen tam, kam ukazuje jeho šipka, klidně i přes několik políček.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Přetahovaná",
+     "r": "Rozděl psy na dvě strany lana tak, aby měly stejnou sílu. Hrát chtějí všichni.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Tlapková dlažba",
+     "r": "Prohazuj dlaždice, dokud se všude nedotýkají stejnými barvami. Klepni na dvě a vymění si místo.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "statek",
+   "o": "statek",
+   "n": 2,
+   "nazev": "Statek",
+   "text": "Než přijede kombajn, musí fenky vyčenichat zajíčky v obilí. V noci hlídají kurník před liškami a s vozem sena běží obě v jednom spřežení.",
+   "cil": "Svézt seno a uklidnit kozla Matěje",
+   "h": [
+    11,
+    null,
+    5
+   ],
+   "urovne": [
+    "Žně začínají",
+    "Dvůr plný peří",
+    "Bláto po uši",
+    "Noc u kurníku",
+    "Vítr nad strání",
+    "Seník ve výšce",
+    "Když kvete sad",
+    "Jablečná neděle",
+    "Husí stezka",
+    "Dožínky"
+   ],
+   "w": 2,
+   "ukoly": [
+    {
+     "m": "V obilí spí malí zajíčci a kombajn už jede! Najdi je čumákem.",
+     "r": "Drž tlačítko Větři a uvidíš vůni jako barevné obláčky. Vůni nese vítr, takže zajíček sedí vždycky tam, odkud vítr fouká. Dojdi k němu dřív než kombajn.",
+     "u": [
+      1,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Zažeň obě ovečky mezi červené sloupky k senu. Ovečka vždycky utíká pryč od psa.",
+     "r": "Buď vlevo od ovečky a jdi k ní, poběží doprava. V ohradě už zůstane. Druhá z vás ať počká vlevo, jinak ovečka neví kam.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Dva koše na jednom laně. Když jeden klesne, druhý vyjede nahoru.",
+     "r": "Džejnu posaď do levého koše. Meggie vyskočí přes lávku vpravo do pravého koše a svou vahou Džejnu vyveze.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Kuřátka se zatoulala. Půjdou za Džejnou, ale jen když půjde pomaloučku.",
+     "r": "Přepni na Džejnu, dojdi mezi kuřátka a páčku nakloň jen kousek. Meggie ať počká, kuřátka se jí bojí.",
+     "u": [
+      2,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Meggie a Džejna táhnou vůz sena. Každá skáče svým tlačítkem!",
+     "r": "Skok patří Meggie, která běží vpředu. Tlačítko s nápisem Džejna patří Džejně, která běží vzadu. Nad každou se včas ukáže, že má skočit.",
+     "u": [
+      2,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Do chlívku pouští prasátko jen svoje. Co takhle se převléknout?",
+     "r": "Postav se do bahna a klepni na Akci. Zabahněného psa prasátko pustí.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Meggie tlačí balík do kopce a Džejna má klín.",
+     "r": "Tlač páčkou doprava. Když Meggie docházejí síly, klepni na Klín, balík zůstane stát a ona si odpočine. Pak zase tlač. Před husami balík taky zastav klínem.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Běhací kolo natahuje výtah. Kdo pojede a kdo poběží?",
+     "r": "Džejna ať si stoupne na výtah. S Meggie vlez Akcí do kola a drž páčku do strany, dokud není ukazatel plný. Pak rychle přepni.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Lišky mají zálusk na vajíčka! Doběhni k lišce a zaštěkej.",
+     "r": "Pod kurník se vejde jen Džejna, na střechu vyskočí jen Meggie. Nech každou na jejím místě a přepínej mezi nimi. Kde svítí vykřičník, tam jde liška.",
+     "u": [
+      4,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Kozel Matěj hlídá statek a trkne každého! Zastaví ho jen kopka sena.",
+     "r": "Postav se před kopku sena a zaštěkej. Až se Matěj rozběhne, vyskoč a on narazí do sena. Musí to být všechny tři kopky.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Pastviny",
+     "r": "Rozděl louku ploty na obdélníky. V každém je jedno zvíře a jeho číslo říká, kolik políček má jeho pastvina mít. Klepni na dva protější rohy.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Traktor na poli",
+     "r": "Posekej celé pole. Traktor jezdí jen na sousední políčko, přes kameny neprojede a na posekané už se nevrací.",
+     "u": [
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Kdo bydlí kde",
+     "r": "Přiveď zvířata do správných stájí, aby platily všechny věty. Klepni na zvíře a pak na stáj.",
+     "u": [
+      6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "plaz",
+   "o": "plaz",
+   "n": 3,
+   "nazev": "Pláž",
+   "text": "Surfuje se tu ve vlně, zachraňují se plavci v mlze a hrad se brání přílivu valem z písku. Volejbal hraje i lachtan Oliver.",
+   "cil": "Rozsvítit maják navzdory rackovi Gustavovi",
+   "h": [
+    21,
+    null,
+    5
+   ],
+   "urovne": [
+    "Ranní vlny",
+    "Zátoka plachetnic",
+    "Hrad v ohrožení",
+    "Bouřka u majáku",
+    "Oliver vyzývá",
+    "Modrá jeskyně",
+    "Rybářská vesnice",
+    "Pobřežní hlídka",
+    "Svítící moře",
+    "Racek Gustav"
+   ],
+   "w": 3,
+   "ukoly": [
+    {
+     "m": "Obě na prkno! Za vámi se láme vlna, tak ať vás nedožene.",
+     "r": "Páčkou dolů sjíždíš z vlny a zrychluješ. Nahoru si zase najedeš výšku. Když se pořád vozíš nahoru a dolů, pěna vás nedohoní. Překážky objeď, nebo přeskoč.",
+     "u": [
+      1,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Holčička hází frisbee! Počkej v cestě a vyskoč, až bude nad tebou.",
+     "r": "Postav se doprostřed pláže čelem k holčičce. Vyskoč o chviličku dřív, než frisbee přiletí. Barva nahoře ukazuje, kdo chytá.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Meggie plave jako ryba, ale Džejna plavat neumí. Tak ji svez na zádech!",
+     "r": "Postav Meggie ke kraji vody, s Džejnou jí vyskoč na záda. Pak přepni na Meggie a přeplav. Ven se skáče.",
+     "u": [
+      1,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Pozor, krab štípe! Když ale zaštěkáš, schová se do ulity.",
+     "r": "Počkej, až bude krab vpravo u lávky, a zaštěkej. Pak s Meggie vyskoč na ulitu a z ní na lávku.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Plavci volají o pomoc! Meggie skáče do vody a Džejna drží lano.",
+     "r": "Doplav k plavci a pak podrž Táhni, Džejna vás přitáhne. Lano se ale nesmí zachytit o skálu, tu musíš obeplavat.",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Moře stoupá a hrad je v nebezpečí! Džejna umí skvěle hrabat.",
+     "r": "Postav se před hrad čelem k moři a drž Hrabej. Před Džejnou vznikne příkop a za ní val. Val musí být vyšší než modrá čárkovaná čára.",
+     "u": [
+      3,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Lávka je moc vysoko. Ale z mokrého písku se dá postavit schod!",
+     "r": "Meggie vezme kbelík, u tmavého mokrého písku ho naplní a před lávkou ho vyklopí.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Lachtan Oliver vyzývá na volejbal! Hrajete za levou stranu.",
+     "r": "Míč dopadne na žlutý kroužek, tak tam doběhni a fenka ho odpálí hlavou. První odpal je nahrávka kamarádce, druhý letí přes síť. Bílá šipka ukazuje, koho zrovna vedeš.",
+     "u": [
+      5,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Racek Gustav hází mušle! Sleduj jeho stín a běhej.",
+     "r": "Když dohází, sedne si na kůl odpočívat. Doběhni k němu a zaštěkej. Musí to být třikrát.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Schované lodičky",
+     "r": "Čísla říkají, kolik políček v řadě a sloupci zabírají lodě. Lodě se nikde nedotýkají, ani rohem. Vyber dole loď nebo vodu a klepej do moře.",
+     "u": [
+      2,
+      6
+     ]
+    },
+    {
+     "m": "Mušle do řady",
+     "r": "V každé řadě, v každém sloupci i v každém silném rámečku smí být každý druh jen jednou. Vyber dole druh a klepni na políčko.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Ručníky na pláži",
+     "r": "Rozlož ručníky tak, aby zakryly celý písek. Klepni na ručník a pak na políčko, kde má mít svůj levý horní roh s tečkou. Neotáčejí se.",
+     "u": [
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "mesto",
+   "o": "mesto",
+   "n": 4,
+   "nazev": "Noční město",
+   "text": "Džejna a Meggie slouží u hasičů. Štěkání je siréna, cestu k ohni prozradí větření a z vrtulníku se hasí vědrem, které se houpe.",
+   "cil": "Uhasit požár divadla",
+   "h": [
+    32,
+    null,
+    5
+   ],
+   "urovne": [
+    "První výjezd",
+    "Náměstí bez proudu",
+    "Kouř nad pekárnou",
+    "Vrtulník nad řekou",
+    "Noc lampionů",
+    "Neonový déšť",
+    "Staveniště",
+    "Nejvyšší střecha",
+    "Zastavené hodiny",
+    "Hoří divadlo"
+   ],
+   "w": 4,
+   "ukoly": [
+    {
+     "m": "Výjezd! V městě hoří, ale kouří se i z komínů. Najdi správný oheň.",
+     "r": "Páčkou ukazuj, kam má vůz jet, na křižovatce zahne. Když držíš Větři, oranžová vůně ukáže cestu k ohni. Haf je siréna, auta před tebou uhnou ke kraji.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Meggie unese hadici. Vezmi ji Akcí a pak Akci drž, tím stříkáš.",
+     "r": "Postav se kus od ohně, otoč se k němu a drž Akci. Když přestaneš moc brzy, oheň zase zesílí.",
+     "u": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "m": "V patře jsou koťata a schody hoří. Natáhněte plachtu!",
+     "r": "Klepni na Akci u složené plachty. Pak ji dostaň přesně pod kotě, na zemi svítí žluté světlo. Kotě skočí samo.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Semafory nejdou! Meggie si stoupne doprostřed a bude řídit dopravu.",
+     "r": "Drž páčku na tu stranu, odkud mají auta jet. Když páčku pustíš, všichni stojí. Než ukážeš jinou stranu, nech křižovatku vyprázdnit. Hasiči mají přednost.",
+     "u": [
+      2,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Vypadl proud. Meggie má na helmě čelovku a dveře hlídá světelné čidlo.",
+     "r": "Čidlo je úplně vlevo. Otoč k němu Meggie a nech ji tak stát. Džejna mezitím projde dveřmi k lanu.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "V domě hoří a lidé spí! Džejna je malá, projde pod kouřem.",
+     "r": "Nejdřív doběhni k hořícímu pokoji a tlačítkem zavři dveře, ať kouř neteče dál. Pak v každém pokoji zaštěkej a lidé se probudí. Po schodech jdeš páčkou nahoru a dolů.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Markýza nad výlohou pruží jako trampolína.",
+     "r": "Vyskoč na markýzu a ona tě vystřelí nahoru. Ve vzduchu zamiř doprava na lávku.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Na střechy hadice nedosáhne. Meggie pilotuje a Džejna hlídá vědro!",
+     "r": "Sleť nízko nad řeku a vědro se naplní. Pak leť nad hořící střechu, počkej, až se vědro přestane houpat, a zmáčkni Vylij.",
+     "u": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Hoří městské divadlo. Velitel říká: teď záleží na vás.",
+     "r": "Vezmi hadici a has ohnisko po ohnisku. Uhas ho i na víckrát, nezesílí. Jen včas uhni z červeného kruhu.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Uvolni cestu hasičům",
+     "r": "Hasičský vůz musí vyjet vpravo. Auta jezdí jen dopředu a dozadu. Klepni na šipku u auta a popojede.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Zhasni celý dům",
+     "r": "Každý vypínač přepne svoje okno a s ním i okna nahoře, dole, vlevo a vpravo. Zhasni všechna, ať hasiči poznají, kde opravdu hoří.",
+     "u": [
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Spoj hadice",
+     "r": "Klepnutím otočíš díl. Voda z hydrantu musí dotéct ke všem ohňům.",
+     "u": [
+      6,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "zachr",
+   "o": "zachr",
+   "n": 5,
+   "nazev": "Horská záchranka",
+   "text": "V horách se nesmí prochladnout, takže se psi drží u sebe. Lezou po ledové stěně na jednom laně a v bílé tmě najdou cestu podle ozvěny.",
+   "cil": "Zapálit táborák a utéct lavině",
+   "h": [
+    45,
+    null,
+    4
+   ],
+   "urovne": [
+    "Bílá tma",
+    "Zasypaná chata",
+    "Pod lanovkou",
+    "Polární záře",
+    "Rudé věže",
+    "Ledová jeskyně",
+    "Večer ve vesnici",
+    "Nad mraky",
+    "Zamrzlé jezero",
+    "Bílá vlna"
+   ],
+   "w": 5,
+   "ukoly": [
+    {
+     "m": "Vánice! Není vidět na krok a někde tu jsou ztracení lidé.",
+     "r": "Zmáčkni Haf. Ozvěna na chvíli ukáže trhliny a stromy a ztracení ti odpoví. Dojdi k nim a pak je doveď do chaty vpravo. Neštěkej ale moc často, ať se neutrhne sníh.",
+     "u": [
+      1,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Díra v ledu je moc široká. Ta ledová kostka by ale mohla plavat!",
+     "r": "Strč s Meggie do kostky. Po ledu dojede až do vody a udělá se z ní kra. Po té obě přeskáčou.",
+     "u": [
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Pod lavinou někdo čeká. Oči nepomůžou, čumák ano.",
+     "r": "Stoupni si mezi hromádky a drž Čichej. Čím víc barevných tlapek, tím jsi blíž. Kde je pach nejsilnější, tam hrab.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Sníh zasypal chatu i s lidmi! Džejna se k nim prohrabe a Meggie je vytáhne.",
+     "r": "Páčkou hrabeš tunel. Když držíš Větři, vůně ukáže, kde kdo je. Pozor na sněhové koule: když pod nimi vyhrabeš díru, spadnou. Do strany se dají odstrčit.",
+     "u": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Lávka je vysoko. V čerstvém sněhu ale každá koule vyroste.",
+     "r": "Meggie kutálí kouli doprava až k lávce. Pak vyskoč na kouli a z ní nahoru.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Nad vesnicí visí spousta sněhu. Musí sjet dřív, než se utrhne sama.",
+     "r": "Dojdi k plotu a tlačítkem ho otoč. Tenký pramínek sněhu ukazuje, kudy lavina pojede. Až poteče mezi domy k zeleným šipkám, zaštěkej.",
+     "u": [
+      3,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Saně s vybavením musí nahoru. Zapřáhni a jede se!",
+     "r": "U saní klepni na Akci a holky se rozběhnou samy. Klády a trhliny přeskoč, na sviště včas zaštěkej.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Na vrchol vede jen ledová stěna. Jedna vždycky drží lano a druhá leze!",
+     "r": "Páčkou lez k další skalní polici a tam zmáčkni Drž. Pak leze druhá fenka. Na holém ledu síly ubývají, na polici se vrátí.",
+     "u": [
+      5,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Slyšíš to dunění? Celý svah se utrhl. K saním, rychle!",
+     "r": "Zapřáhni a jeď. Zakopnutí vás zpomalí a lavina se přiblíží, ale jedno nebo dvě ještě ujedete.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Stany u stromů",
+     "r": "Ke každému stromu patří jeden stan hned vedle něj, ne šikmo. Stany se nesmějí dotýkat ani rohem. Čísla říkají, kolik stanů je v řadě a sloupci.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Obrázek ve sněhu",
+     "r": "Čísla říkají, kolik políček vedle sebe je v řadě nebo sloupci prošlapaných. Mezi skupinami je vždycky aspoň jedno prázdné.",
+     "u": [
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Lávky mezi chatami",
+     "r": "Propoj všechny chaty lávkami. Číslo říká, kolik lávek z chaty vede. Mezi dvěma chatami můžou být nejvýš dvě a lávky se nekříží.",
+     "u": [
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "film",
+   "o": "film",
+   "n": 6,
+   "nazev": "Filmové studio",
+   "text": "Meggie drží Džejnu v záběru, ke scénám se dělají zvuky a film se stříhá tak, aby na sebe navazovala zem. A pak přijde papírové město a v něm obří pes.",
+   "cil": "Dotočit film, i když se splaší drak",
+   "h": [
+    54,
+    null,
+    5
+   ],
+   "urovne": [
+    "Západ slunce v poledne",
+    "Planeta z polystyrenu",
+    "Hrabě se nudí",
+    "Moře v kbelíku",
+    "Film beze slov",
+    "Zámek na provázku",
+    "Chrám z lepenky",
+    "Noc plná tance",
+    "Příšera nad městem",
+    "Slavnostní premiéra"
+   ],
+   "w": 6,
+   "ukoly": [
+    {
+     "m": "Dnes stojí Meggie za kamerou a Džejna hraje hlavní roli!",
+     "r": "Páčkou veď bílý rámeček a drž v něm Džejnu. Když do záběru leze mikrofon nebo uklízeč, posuň rámeček na druhou stranu, ale Džejnu v něm nech.",
+     "u": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Ta zeď se vlní. Že by byla jen z papíru?",
+     "r": "S Meggie couvni a rozběhni se proti ní naplno. V plné rychlosti papír prorazí.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Točí se film o obří příšeře. A příšera je Meggie!",
+     "r": "Dojdi k domům s červeným křížkem, ty se mají zbourat. Ostatní musí zůstat stát. Pozor při otáčení, dlouhý ocas se táhne za tebou.",
+     "u": [
+      2,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Filmový větrák! Džejnu unese, Meggie jen načechrá uši.",
+     "r": "Meggie si stoupne na desku a větrák se roztočí. Džejna vejde nad něj, vyletí a nahoře přejde doprava.",
+     "u": [
+      2,
+      5
+     ]
+    },
+    {
+     "m": "Točí se! Kamera nesmí zabrat žádného psa.",
+     "r": "Žlutý kužel je záběr. Když je daleko, přeběhni za kulisu, počkej a běž dál. Každá z vás zvlášť.",
+     "u": [
+      2,
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Film je hotový, ale chybí mu zvuk. Ten uděláte vy dvě!",
+     "r": "Na plátně jedou obrázky. Jakmile je obrázek ve zlatém kruhu, zatlač páčku směrem k jeho nástroji: plech dělá hrom, zvonek zvoní u dveří, kokosy klapou jako kůň a kbelík šplouchá.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Někdo film rozstříhal a políčka jsou zpřeházená.",
+     "r": "Páčkou vyber políčko, tlačítkem ho vezmi a posuň jinam. Zem musí na sebe navazovat a věci musí být dřív, než je Džejna potřebuje: klíč před bránou, vor před řekou, lampa před tmou. Hotovo? Zaštěkej.",
+     "u": [
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Na tabuli je scénář. Zahraj ho zleva doprava.",
+     "r": "Tlapka znamená stoupni si na křížek a chvíli stůj, šipka skoč, reproduktor zaštěkej. Růžové křížky má Džejna, modré Meggie.",
+     "u": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Filmový drak se zbláznil! Má tři kabely a nikomu nevěří.",
+     "r": "Drak hlídá tu, která naposledy zaštěkala. Jedna ho štěkotem odláká na druhou stranu, druhá mezitím vytáhne kabel. Z bílého kruhu včas uteč.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Světla na scénu",
+     "r": "Klepnutím otočíš zrcadlo. Paprsek z reflektoru musí projít přes všechny herce.",
+     "u": [
+      1,
+      7
+     ]
+    },
+    {
+     "m": "Zpřeházený film",
+     "r": "Seřaď políčka od 1. Když klepneš na políčko, celý kus filmu od začátku až po něj se otočí.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Černobílý film",
+     "r": "Vyplň černou a bílou. Nikde nesmí být tři stejné vedle sebe ani pod sebou. V každé řadě i sloupci je obou stejně.",
+     "u": [
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "trhy",
+   "o": "trhy",
+   "n": 7,
+   "nazev": "Vánoční trhy",
+   "text": "Foukají se skleněné ozdoby, z ledu se vyhrabávají sochy a horký punč se nesmí vylít z tácu. Mezi stánky se vyměňuje jedna věc za druhou. Otevřeno od začátku.",
+   "cil": "Rozsvítit stromeček dřív než jezevec Brumla",
+   "h": [
+    62,
+    null,
+    4
+   ],
+   "urovne": [
+    "Trh se otevírá",
+    "Skleněná ulička",
+    "Strom na náměstí",
+    "Zahrada z ledu",
+    "Zvonice za soumraku",
+    "Perníkové městečko",
+    "Noc s kometou",
+    "Kolotoč ve sněhu",
+    "Půlnoční chumelenice",
+    "Dvacáté čtvrté okénko"
+   ],
+   "w": 7,
+   "ukoly": [
+    {
+     "m": "Na druhém konci trhu mrznou lidé. Meggie jim ponese horký punč!",
+     "r": "Čím víc nakloníš páčku, tím rychleji jde. Rozjížděj se a brzdi plynule, kulička dole má zůstat v zeleném poli. Pozor na závěje, led a chodce. A nečekej moc dlouho, punč chladne.",
+     "u": [
+      1,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Na trhu se neplatí, tady se mění. Každý stánek něco chce a něco za to dá.",
+     "r": "Bublina ukazuje vlevo, co stánek chce, a za šipkou, co dá. Když se spleteš, můžeš věc u stejného stánku vrátit.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Sklář potřebuje ozdoby na strom. Meggie bude foukat!",
+     "r": "Drž páčku do strany, ať se sklo točí a nesteče. Tlačítkem foukej, dokud nevyplní obrys. Když vychladne, páčkou nahoru ho nahřeješ. Hotovou ozdobu páčkou dolů zchlaď.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Dárky jedou po páse. Kde se otevře klapka, tam spadnou.",
+     "r": "Stoupni na barevnou desku a klapka stejné barvy se otevře. Modré dárky nech projet až na konec.",
+     "u": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Zvon váží čtyřikrát tolik co Meggie. Silou to nepůjde, chce to rytmus.",
+     "r": "Táhni přesně ve chvíli, kdy provaz zezelená. Každé správné zatáhnutí zvon rozhoupe víc. Ukazatel musí nad červenou čárku.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Kouzelné sněžítko! Džejna vlezla dovnitř a teď neví, jak ven.",
+     "r": "Páčkou otáčej celou koulí. Džejna klouže vždycky dolů, a když je pod ní díra, propadne o kruh dál. Posbírej zlaté vločky a pak ji dostaň ven dvířky se šipkou.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Ruské kolo jede pořád dokola. Kam tě asi doveze?",
+     "r": "Naskoč dole do kabinky a nech se vyvézt přes vršek. Vpravo vystup na lávku.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "V tom ledu se schovává socha. A Džejna umí hrabat!",
+     "r": "Páčkou veď oranžový kroužek a drž Hrabej. Odškrábej světlý led kolem, modrou sochu nech být. U okraje jeď pomalu, stačí páčku jen lehce naklonit.",
+     "u": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Tak tady mizí cukroví! Jezevec Brumla má pod trhem celý labyrint.",
+     "r": "Sleduj hrbolek ve sněhu, ukazuje, kudy leze. Doběhni k díře, kde vyleze, a hned zaštěkej. Třikrát.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Vánoční baňky",
+     "r": "V každé krabici smí být jen jedna barva. Klepni na krabici a pak na jinou: horní baňky se přesunou na stejnou barvu nebo do prázdné.",
+     "u": [
+      1,
+      7
+     ]
+    },
+    {
+     "m": "Svíčky na náměstí",
+     "r": "Svíčka svítí do čtyř stran až ke zdi. Osvětli všechna políčka, ale dvě svíčky na sebe nesmějí vidět. Číslo na zdi říká, kolik svíček s ní sousedí.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Adventní kalendář",
+     "r": "Doplň čísla od 1 do 24 tak, aby každé další okénko sousedilo s předchozím, nahoře, dole nebo po straně. Klepnutím vložíš číslo, které je vybrané vpravo.",
+     "u": [
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vystava",
+   "o": "vystava",
+   "n": 1,
+   "nazev": "Psí výstava",
+   "text": "Parkur podle čísel, štafeta s míčky a salon krásy. Vodítko se umí zamotat kolem každého rohu a pudlice Fifi je vždycky o krok napřed.",
+   "cil": "Získat pohár ve finále s Fifi",
+   "h": [
+    74,
+    null,
+    4
+   ],
+   "urovne": [
+    "Kapesník paní hraběnky",
+    "Míček na druhém konci",
+    "Zákulisí s vodítkem",
+    "Závod v zámeckém parku",
+    "Salon U mašle",
+    "Pod světly stadionu",
+    "Levandulový den",
+    "Podzimní pohár",
+    "Síň slávy",
+    "Velké finále"
+   ],
+   "w": 8,
+   "ukoly": [
+    {
+     "m": "Pachové práce! Která krabice voní stejně jako kapesník?",
+     "r": "Stoupni si ke krabici a podrž Větři. Uvidíš tři obláčky vůně. Když jsou to stejné tři jako na kartičce s kapesníkem, zaštěkej. Na pořadí obláčků nezáleží.",
+     "u": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Agility! Překážky se běží podle čísel, ne podle toho, jak stojí.",
+     "r": "Tyč a kruh proskoč, tunelem prolez, na stole chvíli stůj a slalom jdi krokem. Dole vidíš, jak je daleko Fifi.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Flyball! Dva týmy, překážky a míček na konci.",
+     "r": "Tlačítkem Skok přeskakuj laťky tam i zpátky. Když se první vrací a je u žlutého kroužku, zmáčkni Pusť a druhá vyběhne. Na čáře se mají potkat. Kdo vyběhne moc brzy, dostane vteřinu navíc.",
+     "u": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Tančit se dá na každou písničku. Tuhle určitě poznáš.",
+     "r": "Až značka dojede do žlutého kroužku, klepni na stejné tlačítko: oranžová je Skok, modrá Haf.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "V tomhle kole se chodí na vodítku. A to má svoji délku!",
+     "r": "Obejdi živé ploty k rozetám v pořadí podle čísel. Vodítko se omotá kolem každého rohu, který obejdeš. Když je napnuté, vrať se stejnou cestou a zkus plot obejít z druhé strany.",
+     "u": [
+      3,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Meggie váží jako tři Džejny. Kam si která stoupne?",
+     "r": "Obě musí stát na prkně. Kdo je dál od středu, ten tíží víc: Džejna na trojce vyváží Meggie na jedničce. Šipka nahoře ukazuje, kam se to kloní.",
+     "u": [
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "m": "Meggie je od bláta a za chvíli jde před porotu!",
+     "r": "Kartička u poroty říká, co má být hotové: čistá, načechraná a s červenou stuhou. Pozor na pořadí a přes louži skoč.",
+     "u": [
+      3,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Závod za návnadou! Fifi už se rozcvičuje.",
+     "r": "Páčkou ukazuj, kam má Meggie běžet. Na hlíně je nejrychlejší, v trávě se brzdí. Těsně za Fifi se běží líp, nech se rozjet a pak ji předběhni.",
+     "u": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Finále! Baronka Fifi z Růžového údolí ještě nikdy neprohrála.",
+     "r": "Klepni na Akci a sleduj, co Fifi předvede. Pak to zopakuj: Skok, Haf, nebo Akce na otřesení.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Zamotaná vodítka",
+     "r": "Spoj každého psa s jeho páníčkem stejné barvy. Klepni na psa a pak na políčka, kudy má vodítko vést. Vodítka se nesmějí křížit.",
+     "u": [
+      1,
+      6
+     ]
+    },
+    {
+     "m": "Rozděl výstavní halu",
+     "r": "Rozděl halu na obdélníky. V každém musí být právě jedno číslo a to říká, kolik má políček. Klepni na jeden roh a pak na protější.",
+     "u": [
+      2,
+      9
+     ]
+    },
+    {
+     "m": "Stupně vítězů",
+     "r": "V každé řadě i sloupci je každá výška jednou. Číslo u kraje říká, kolik stupňů je odtamtud vidět: vyšší zakryje všechny nižší za sebou.",
+     "u": [
+      4,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "k": "nadrazi",
+   "o": "nadrazi",
+   "n": 2,
+   "nazev": "Nádraží",
+   "text": "Lokomotivy se natáčejí na točně, balíky se nosí po můstku mezi dvěma jedoucími vlaky a každého cestujícího je potřeba dovést na správný spoj.",
+   "cil": "Zastavit splašenou lokomotivu",
+   "h": [
+    86,
+    null,
+    5
+   ],
+   "urovne": [
+    "Kufr bez pána",
+    "Točna",
+    "Pošta za jízdy",
+    "Věž z kufrů",
+    "Poslední noční spoj",
+    "Souběh u viaduktu",
+    "Závěje na trati",
+    "Ranní překladiště",
+    "Terminál Orient",
+    "Konečná u moře"
+   ],
+   "w": 9,
+   "ukoly": [
+    {
+     "m": "Někdo tu zapomněl kufr a za chvíli mu jede vlak!",
+     "r": "Podrž Větři a uvidíš, jakou vůni za sebou lidé nechávají. Jdi po té, která začíná u lavičky, a u jejího člověka zaštěkej.",
+     "u": [
+      1,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Pás jede proti vám a je rychlejší než Džejna.",
+     "r": "Meggie si stoupne na desku a pás se obrátí. Džejnu pak doveze až k malému otvoru.",
+     "u": [
+      1,
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Tohle je točna. Lokomotivy se na ní otáčejí do svých dep.",
+     "r": "Páčkou ukaž, kam má most mířit, a Meggie ho natočí. Lokomotiva na něj najede sama. Pak ji natoč k depu stejné barvy a zmáčkni Odjezd.",
+     "u": [
+      2,
+      7,
+      9
+     ]
+    },
+    {
+     "m": "Lokomotiva je studená. Bez páry vlak nevyjede.",
+     "r": "Meggie nabere uhlí a přiloží u kabiny vpravo, kde svítí ohniště. Ručička musí zůstat v zeleném poli, dokud se nenaplní zelený proužek.",
+     "u": [
+      2,
+      5,
+      7
+     ]
+    },
+    {
+     "m": "Poštovní expres nestaví. Balíky přeložíme za jízdy!",
+     "r": "Páčkou vpravo zrychlíš, vlevo přibrzdíš. Až budou dveře naproti, podrž Můstek a Džejna začne nosit balíky. Když se vlaky rozjíždějí, tlačítko pusť.",
+     "u": [
+      3,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Každý cestující si pamatuje dvě věci. Platit musí obě.",
+     "r": "Zeptej se cestujícího u otazníku. Pak ho doveď ke dveřím vlaku, na který sedí všechno, co řekl. Značky u vlaku: vidlička je jídelní vůz, postel spací a kolo přeprava kol.",
+     "u": [
+      3,
+      5
+     ]
+    },
+    {
+     "m": "Vlak jede sám! Brzda je na střeše posledního vagonu.",
+     "r": "Meggie vyskočí po schůdku na střechu. Když letí proti tobě návěstidlo, seskoč do mezery mezi vagony, tam tě mine.",
+     "u": [
+      3,
+      6,
+      10
+     ]
+    },
+    {
+     "m": "Nosič odešel a kufry se podávají rovnou z okna!",
+     "r": "Zajeď s vozíkem pod žlutý kroužek a chytej kufry doprostřed věže. Prudký rozjezd věž rozhoupe. Hotovou věž dovez pomalu k vagonu vpravo.",
+     "u": [
+      4,
+      7,
+      8
+     ]
+    },
+    {
+     "m": "Lokomotiva se utrhla a řítí se ke konci kolejí. Tři brzdy, rychle!",
+     "r": "Dvě brzdy jsou na střeše pro Meggie, třetí je uvnitř posledního vagonu, kam se protáhne jen Džejna. Zatažené brzdy zůstanou zatažené.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Skříňka na zavazadla",
+     "r": "Uhodni kód ze znaků. Zelená: správně i místo. Žlutá: znak v kódu je, ale jinde. Šedá: v kódu není. Žádný znak se neopakuje.",
+     "u": [
+      1,
+      6
+     ]
+    },
+    {
+     "m": "Nová trať",
+     "r": "Postav jednu souvislou trať od domečku k domečku. Čísla říkají, kolik políček s kolejí je v řadě a sloupci. Trať se nikde nevětví.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Posunování vagonů",
+     "r": "Seřaď vagony na horní koleji podle čísel, 1 u lokomotivy. Klepni na kolej, odkud vezmeš krajní vagon, a pak na kolej, kam ho odstavíš.",
+     "u": [
+      4,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "lod",
+   "o": "lod",
+   "n": 3,
+   "nazev": "Zaoceánská loď",
+   "text": "Celá loď se houpe a s ní i všechno na palubě. Sudy se kutálejí, lustry se kývou a do podpalubí teče voda.",
+   "cil": "Vztyčit vlajku a proplout ledovým polem",
+   "h": [
+    91,
+    null,
+    4
+   ],
+   "urovne": [
+    "Všichni na palubu",
+    "Cizí loď na obzoru",
+    "Kajuta 12",
+    "Voda pod podlahou",
+    "Lana v noci",
+    "Tučňák na mostě",
+    "Hvězda, která tam není",
+    "Strojovna hlásí",
+    "Valčík na šikmé ploše",
+    "Ledové pole"
+   ],
+   "w": 10,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Kyvadlo se houpe pravidelně. Proběhni hned za ním.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "V podpalubí se utrhly sudy a kutálejí se, kam se loď nakloní.",
+     "r": "Dívej se na obzor v okénku: kam se loď nakloní, tam sudy pojedou. Přeskoč je, uprostřed si můžeš odpočinout na bedně.",
+     "u": [
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "m": "Cizí loď něco signalizuje. Rádio nefunguje, zbývají vlajky.",
+     "r": "Vlevo je tabulka: pod každou vlajkou je její obrázek. Mačkej tlačítka s obrázky ve stejném pořadí, v jakém vlají vlajky na lodi.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Taneční sál se houpe a lustry s ním.",
+     "r": "Skoč na lustr, když se kývne k tobě, a nech se převézt k dalšímu.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Do kajuty teče voda! Naštěstí je tu bedna záplat.",
+     "r": "U bedny si vezmi záplatu, u díry ji Akcí přitlač. Růžové díry dole zalepí Džejna, modré nahoře Meggie.",
+     "u": [
+      4,
+      8,
+      9
+     ]
+    },
+    {
+     "m": "Vysílačka mlčí a před přídí je ledové pole. Kormidlo je vaše!",
+     "r": "Kdo stojí na levé desce, zvedá loď na mapě nahoru, na pravé ji stáčí dolů. Mimo desky jede loď rovně. Průhledný led rozbij štěknutím.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Kurz do přístavu",
+     "r": "Loď nemá brzdy: jede rovně, dokud nenarazí na skálu nebo okraj. Klepej na šipky a zastav přesně v přístavu.",
+     "u": [
+      1,
+      6
+     ]
+    },
+    {
+     "m": "Co se změnilo v kajutě?",
+     "r": "Obě kajuty mají být stejné. Najdi na pravém obrázku všechno, co je jinak, a klepni na to.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Zamotaná lana",
+     "r": "Žádná dvě lana se nesmějí křížit. Klepni na dva kolíky a vymění si místo i se svými lany.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hrad",
+   "o": "hrad",
+   "n": 4,
+   "nazev": "Starověký hrad",
+   "text": "Prázdná brnění tu opakují každý krok. Z hradeb se střílí prakem, v galerii se houpou čepele a louče čekají, až je někdo zapálí.",
+   "cil": "Zapálit oheň a porazit Černého rytíře",
+   "h": [
+    101,
+    null,
+    4
+   ],
+   "urovne": [
+    "Kroky na nádvoří",
+    "Zhasnuté věže",
+    "Galerie čepelí",
+    "Hranice království",
+    "Oheň ve věži",
+    "Sokol nad hradbami",
+    "Strážní bez hlavy",
+    "Šašek mlčí",
+    "Brzda v podlaze",
+    "Černý rytíř"
+   ],
+   "w": 11,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Páka rozloží most. Od začátku se ale hned zase skládá, tak utíkej.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Tahle zbroj se hýbe! Jde vždycky přesně opačně než ty.",
+     "r": "Potřebuješ stát na modré desce, když bude zbroj na své. Když ji zatlačíš až ke sloupku, zastaví se, ale ty můžeš jít dál.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Na hradbách stojí starý prak. Zkus sestřelit štíty.",
+     "r": "Drž Akci: síla stoupá a zase klesá. Bílé tečky ukazují začátek letu. Pusť tlačítko a prak vystřelí.",
+     "u": [
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "m": "V chodbě je tma a louče zhasly. Oheň hoří v koši vlevo.",
+     "r": "Vezmi z koše oheň a běž k louči. Oheň vydrží jen chvíli a voda z okapu ho uhasí, proběhni tedy, když neteče.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Na galerii se kývou čepele. Mezi nimi jsou klidná místa.",
+     "r": "Proběhni pod čepelí ve chvíli, kdy vyletí nahoru. Mezi dvěma čepelemi se dá odpočinout.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Černý rytíř jezdí turnaj každou noc a nikdo mu nechce stát v cestě.",
+     "r": "Nízký dřevec přeskoč. Pod vysoký dřevec se vejde jen Džejna, když zůstane na zemi. Bublina vždycky dopředu napoví.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Kamenné věže",
+     "r": "Přenes celou věž na pravý kolík. Vždycky jen horní kámen a nikdy větší na menší.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Království na mapě",
+     "r": "Vybarvi všechna království. Dvě, která spolu sousedí, nesmějí mít stejnou barvu.",
+     "u": [
+      4,
+      8
+     ]
+    },
+    {
+     "m": "Skok jezdce",
+     "r": "Jezdec skáče do L: dvě pole rovně a jedno do strany. Seber všechny praporky a na žádné pole neskoč dvakrát.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "dzungle_p",
+   "o": "dzungle",
+   "n": 5,
+   "nazev": "Džungle",
+   "text": "Klády v řece občas mrknou, protože to jsou krokodýli. Opice posílají zprávy bubnováním a chameleon přebarvuje most.",
+   "cil": "Probudit ztracený chrám a přelstít hroznýše",
+   "h": [
+    111,
+    null,
+    5
+   ],
+   "urovne": [
+    "Za řekou",
+    "Klády, které mrkají",
+    "Kámen mění barvu",
+    "Dvě liány",
+    "Bubnová pošta",
+    "Havárie nad korunami",
+    "Maska beze jména",
+    "Tukan počítá",
+    "Nahoru přes tři barvy",
+    "Pán korun"
+   ],
+   "w": 12,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Skoč do stoupavého proudu, vynese tě nahoru.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Most tu není a nikdy nebyl. Zato jsou tu liány.",
+     "r": "Skoč k liáně, když se přikývne k tobě. Meggie se zakousne sama. Skok ji zase pustí.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Opice sedí u bubnů a něco po vás chce.",
+     "r": "Opice rozsvítí bubny jeden po druhém. Naskákej na ně ve stejném pořadí. Po zemi můžeš mezi bubny chodit volně.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Tohle nejsou klády. Klády nemrkají.",
+     "r": "Když se krokodýl začne třást a bublat, hned skoč dál. Za chvíli se potopí a zase vyplave.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Kameny v řece mají barvu, a přece tam nejsou. Podívej se na chameleona.",
+     "r": "Drží jen kameny, které mají stejnou barvu jako chameleon. Každé štěknutí ho přebarví. Klidně štěkej ve vzduchu.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Koruny stromů se pohnuly. To nejsou koruny stromů.",
+     "r": "Had míří tam, kde stojíš. Postav se ke kmeni se žlutou šipkou, a když had zasyčí, uteč. Omotá se místo tebe kolem stromu.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Hadí smyčka",
+     "r": "Slož z čárek jednoho uzavřeného hada. Číslo říká, kolik stran políčka had obchází.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Kokosový solitér",
+     "r": "Přeskakuj kokos přes sousední kokos na volné místo, přeskočený zmizí. Na konci smí zůstat jediný.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Hadí hnízda",
+     "r": "V trávě jsou schovaná hadí hnízda. Číslo říká, kolik jich je kolem dokola, i přes roh. Označ všechna.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "stanice",
+   "o": "stanice",
+   "n": 6,
+   "nazev": "Podmořská stanice",
+   "text": "Plave se tu volně, jen se musí hlídat vzduch. V chodbách jiskří medúzy, dveře si navzájem nevěří a proudy mají vlastní hlavu.",
+   "cil": "Rozsvítit stanici, kterou drží osm ramen",
+   "h": [
+    121,
+    null,
+    5
+   ],
+   "urovne": [
+    "Hluboký nádech",
+    "Proti proudu",
+    "Jiskry v chodbě",
+    "Dveře, které si nevěří",
+    "Rozbité okno",
+    "Koník ztratil perlu",
+    "Zásoby vzduchu",
+    "Večeře v hloubce",
+    "Hlas na pásce",
+    "Osm ramen"
+   ],
+   "w": 13,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Jedna miska klesá a druhá stoupá. Přeskoč včas a z druhé hned nahoru.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Stanici zatopila voda a pumpy čekají na ventily.",
+     "r": "Joystickem se plave všemi směry, i nahoru a dolů. Vzduch ubývá, u sloupce bublin se nadechneš.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Tlakové dveře drží otevřené jen deska stejné barvy.",
+     "r": "Jedna z vás podrží dveře, druhá projde a podrží je z druhé strany. Pak se sejděte v komoře.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Tři potrubí, tři proudy. Proti proudu neuplaveš.",
+     "r": "Šipky ukazují, kam voda teče. Vplav do potrubí, které míří doprava.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Medúzy si mezi sebou posílají blesky. Krásné a nepříjemné.",
+     "r": "Když medúzy zhasnou, je cesta volná. Zablikají těsně předtím, než zase začnou jiskřit. Mezi nimi se dá počkat.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Tady jsou ty ventily! Drží je někdo s osmi rameny a bez smyslu pro pořádek.",
+     "r": "Doplav k ventilu od konce chapadla, ne přes chapadlo. Rameno, které o ventil přijde, se stáhne.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Přebarvi korály",
+     "r": "Klepnutím na barvu přebarvíš plochu v levém horním rohu. Pohltí všechny sousedy stejné barvy. Zvládni to na daný počet tahů.",
+     "u": [
+      2,
+      8
+     ]
+    },
+    {
+     "m": "Přelévání vody",
+     "r": "V některé nádrži musí zůstat přesně tolik vody, kolik ukazuje žlutá ryska. Klepni odkud a kam přelít.",
+     "u": [
+      3,
+      7
+     ]
+    },
+    {
+     "m": "Rozházené okno",
+     "r": "Posouvej dílky na volné místo, dokud obrázek v okně zase nedává smysl.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hotel",
+   "o": "hotel",
+   "n": 7,
+   "nazev": "Strašidelný hotel",
+   "text": "Duchové se stydí, když se na ně někdo dívá. Portréty sledují každý pohyb, schody jsou vidět jen na obraze a dveře vedou pokaždé jinam.",
+   "cil": "Chytit ducha, který tu dělá pana ředitele",
+   "h": [
+    131,
+    null,
+    5
+   ],
+   "urovne": [
+    "Hotel U Zavřených očí",
+    "Kdo se to dívá",
+    "Schody na obraze",
+    "Dva v jedné chodbě",
+    "Obličej do kolečka",
+    "Lovec duchů",
+    "Zmatené chodby",
+    "Duchátko",
+    "Koncert o půlnoci",
+    "Pan ředitel"
+   ],
+   "w": 14,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Lávky se přetáčejí. Skoč na další, jakmile se zarovná.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Někdo jde za tebou. Když se otočíš, stydlivě si zakryje oči.",
+     "r": "Duch se hýbe, jen když se na něj nedíváš. Než tě dožene, otoč se k němu, on se zastaví a ty získáš náskok.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Dveře v tomhle hotelu nevedou tam, kam byste čekaly.",
+     "r": "Dveře se stejnou značkou jsou spojené. Projdi jimi Akcí a najdi pokoj se zvonkem.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Ty obrazy se na vás dívaly ještě předtím, než jste přišly.",
+     "r": "Když mají oči zavřené, běž. Jakmile začnou mžourat, zastav a stůj, dokud zase neusnou.",
+     "u": [
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "m": "Tady byly schody. Teď jsou jenom na obraze.",
+     "r": "Obraz vlevo ukazuje celou místnost i s tebou a žlutě jsou na něm neviditelné schody. Když na schod skočíš, objeví se.",
+     "u": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "m": "Tohle je ředitel hotelu. Umřel před sto lety a od té doby chodí do práce.",
+     "r": "Otoč se k řediteli zády a on půjde za tebou. Až bude před prázdným rámem, otoč se k němu a zaštěkej.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Porouchaný výtah",
+     "r": "Výtah umí jen několik skoků a do zamčených pater nesmí. Dojeď přesně do patra se žlutou tečkou.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Klíče na recepci",
+     "r": "Škrtej klíče tak, aby v žádné řadě ani sloupci nezůstala dvě stejná čísla. Dva škrtnuté nesmějí být hned vedle sebe.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Rozházený portrét",
+     "r": "Portrét se skládá z kruhů. Každé klepnutí otočí kruh i jeho menší sousední kruh. Slož zase celý obličej.",
+     "u": [
+      5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "k": "cirkus",
+   "o": "cirkus",
+   "n": 1,
+   "nazev": "Cirkus",
+   "text": "Balancuje se na kouli, žongluje, skáče na trampolínách a pod jedním z kelímků je míček.",
+   "cil": "Získat potlesk ve velkém čísle večera",
+   "h": [
+    141,
+    null,
+    5
+   ],
+   "urovne": [
+    "Rozlitá barva",
+    "Lano pod kupolí",
+    "Kde je míček",
+    "Hrazdy v cestě",
+    "Zmatek v kloboucích",
+    "Silák a pírko",
+    "Ztichlý flašinet",
+    "Lístek do první řady",
+    "Fanfára beze zvuku",
+    "Hvězdy večera"
+   ],
+   "w": 15,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Každá koule tě odrazí jen jednou. Ve vzduchu miř na další.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Někdo rozlil barvu přes celou manéž. Zbývá jet vrchem.",
+     "r": "Vyskoč na kouli a joystickem ji rozjeď doprava. Brzdí pomalu, tak ubírej včas.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Žonglérka si potřebuje odpočinout. Zastoupíš ji?",
+     "r": "Stín na zemi ukazuje, kam míček padá. Doběhni pod něj a odraz ho hlavou. Stačí tam být, skákat nemusíš.",
+     "u": [
+      1,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "K lanu nahoře se obyčejným skokem nedostaneš. Od toho je tu trampolína.",
+     "r": "Skoč na trampolínu a pokaždé, když dopadneš, znovu klepni na Skok. Každý přesný odraz tě vynese výš.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Kouzelník schovává míček pod kelímek. Klasika.",
+     "r": "Dívej se, pod kterým kelímkem míček zmizí, a nespouštěj ho z očí. Až se kelímky zastaví, postav se pod něj a klepni na Akci. Musíš uhodnout dvakrát.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Dámy a pánové, hvězdy večera: Džejna a Meggie! A dva klauni s dorty.",
+     "r": "Stůj v kuželu světla. Červené patří Meggie, modré Džejně, tak se včas přepni. Kde vidíš stín, tam dopadne dort.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Pyramida akrobatů",
+     "r": "Každý akrobat má na dresu součet dvou čísel, na kterých stojí. Doplň všechna chybějící.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Dominový had",
+     "r": "Postav všechny kostky do řady. Kde se dvě kostky dotýkají, musí být stejný počet teček.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Kouzelníkovy klobouky",
+     "r": "Srovnej králíky podle čísel od jedničky. Páky prohazují vždycky jen klobouky, na které ukazují.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "olymp",
+   "o": "olymp",
+   "n": 2,
+   "nazev": "Zimní olympiáda",
+   "text": "Curling, skoky na lyžích, štafeta na ledě i biatlon. Rolba si jezdí, kam chce, a v hokejové bráně stojí mrož.",
+   "cil": "Vyhrát zlatou medaili",
+   "h": [
+    152,
+    null,
+    4
+   ],
+   "urovne": [
+    "Kámen, který neposlouchá",
+    "První skok",
+    "Ledový závod",
+    "Klidný dech",
+    "Rolba na vlastní pěst",
+    "Vítr na můstku",
+    "Popletené výsledky",
+    "Oheň musí hořet",
+    "Pět bodů do vítězství",
+    "Sedm let bez gólu"
+   ],
+   "w": 16,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Zůstaň na pružině, každý další odraz je vyšší. Po třetím leť doprava.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Curling. Kámen má skončit v kruhu, čím blíž středu, tím líp.",
+     "r": "Drž Akci, síla stoupá a klesá, puštěním kámen odhodíš. Když pak Akci držíš dál, meteš led a kámen dojede o kousek dál.",
+     "u": [
+      1,
+      4,
+      9
+     ]
+    },
+    {
+     "m": "Biatlon: doběhnout, uklidnit dech a trefit se.",
+     "r": "Postav se na modrou podložku a stůj. Čím je Meggie klidnější, tím míň se zaměřovač houpe. Pak ve správnou chvíli klepni na Akci.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Skokanský můstek. Meggie to viděla v televizi a prý to zvládne.",
+     "r": "Odraz se Skokem na červeném konci můstku. Ve vzduchu drž černou tečku uprostřed: když jde doprava, táhni joystick doleva.",
+     "u": [
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "m": "Závod na ledě! Led je rovný, hladký a k ničemu se nehodí.",
+     "r": "Čas běží od první vlajky. Bledá vlajka ukazuje, kam poběžíš potom. Brzdi včas, na ledě se zastavuje pomalu.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Finále v hokeji. V bráně stojí mrož Bořivoj, který dostal naposledy gól před sedmi lety.",
+     "r": "Dojdi zleva k puku. Meggie střílí nahoru, Džejna dolů. Sleduj, co mrož zrovna kryje, a střílej na druhou stranu.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Výsledková tabule",
+     "r": "V každé řadě i sloupci je každé číslo jednou. Šipka mezi políčky ukazuje vždycky na menší číslo.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Jedním tahem",
+     "r": "Projeď bruslí každou čáru právě jednou. Klepej na body, mezi kterými čára vede.",
+     "u": [
+      3,
+      9
+     ]
+    },
+    {
+     "m": "Úklid ledu",
+     "r": "Dotlač rolbou všechny ledové kostky na značky. Rolba umí jen tlačit, a to vždycky jednu.",
+     "u": [
+      5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "k": "vesmir_p",
+   "o": "vesmir",
+   "n": 3,
+   "nazev": "Vesmírná základna",
+   "text": "Tady štěknutí otáčí přitažlivost. Portály spojují místa, která k sobě nepatří, vozítko poslouchá povely a z nebe padají meteority.",
+   "cil": "Připravit raketu ke startu",
+   "h": [
+    164,
+    null,
+    4
+   ],
+   "urovne": [
+    "Krystaly ve výšce",
+    "Díra v prostoru",
+    "Zmatený náklad",
+    "Haf znamená dolů",
+    "Soused odvedle",
+    "Zahrada pod kupolí",
+    "Souhvězdí psa",
+    "Oběd z tuby",
+    "Ticho v rádiu",
+    "Kamenný déšť"
+   ],
+   "w": 17,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Skoč do stoupavého proudu, vynese tě nahoru.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Tady nahoře skoro nic neváží. Ani Meggie.",
+     "r": "Ve slabé gravitaci vyskočíš třikrát výš a padáš pomaličku. Posbírej čtyři krystaly.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Vozítko na planetě čeká na povely. Pilot je na obědě.",
+     "r": "Choď po deskách se šipkami a Akcí je přidávej do programu. Zelenou deskou program spustíš, červenou smažeš poslední povel. Vozítko má sebrat všechny krystaly.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Portál si pamatuje rychlost. Čím rychleji do něj vletíš, tím rychleji z druhého vyletíš.",
+     "r": "Vylez po plošinách a skoč seshora do modrého portálu na zemi. Oranžový tě vystřelí doprava na plošinu.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Jeřáb jezdí za tebou jako stín. Pomoz mu s nákladem.",
+     "r": "Jeřáb jede nad tebou. Akcí zvedne vrchní kontejner a další Akcí ho položí. Barevný obrys ukazuje, co kam patří.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Poplach! K základně letí meteority a dělo poslouchá jen na štěkot.",
+     "r": "Doběhni na svítící desku pod meteorit a zaštěkej. Velký kámen potřebuje dva výstřely. Štít vydrží jen pár zásahů.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Hvězdná mapa",
+     "r": "V každé řadě, sloupci i barevné oblasti svítí právě jedna hvězda. Hvězdy se nesmějí dotýkat ani rohem.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Co patří na volné místo",
+     "r": "V každé řadě i sloupci platí nějaké pravidlo. Vyber obrázek, který doplní tabulku. Čekají tě tři tabulky.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Zpráva od sousedů",
+     "r": "Každý znak je jedno číslo od 1 do 9. Zjisti, které, aby všechny součty platily.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "sopka",
+   "o": "sopka",
+   "n": 4,
+   "nazev": "Sopečný ostrov",
+   "text": "Láva stoupá a cesta vede jen nahoru. Brontosauři zvednou hlavu na zaštěkání a pod popelem čekají zkameněliny.",
+   "cil": "Otevřít parní ventil a ujet na triceratopsovi",
+   "h": [
+    171,
+    null,
+    5
+   ],
+   "urovne": [
+    "Komín staré sopky",
+    "Hodný a hluchý",
+    "Žhavé kameny",
+    "Praskající římsy",
+    "Kosti pod popelem",
+    "Kámen za kamenem",
+    "Rodinka u jezírka",
+    "Džejnosaurus",
+    "Sedm výhybek",
+    "Sopka se probouzí"
+   ],
+   "w": 18,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Co plave na hladině, to se pod vámi za chvíli potopí.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Tohle je komín staré sopky. Trochu to v něm bublá.",
+     "r": "Jakmile vejdeš dovnitř, láva začne stoupat. Skákej z římsy na římsu až k lanu. Džejna zatím pluje na pemze.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Archeologové tu hledají kosti. Džejna je hledá taky, ale z jiných důvodů.",
+     "r": "Hrabe jen Džejna. Prázdná jamka ukáže, kolik hromádek daleko je nejbližší kost. Když uděláš moc prázdných jam, kosti se schovají jinam.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Tenhle brontosaurus je hodný, jenom špatně slyší.",
+     "r": "Vyskoč mu na hlavu a zaštěkej. Zvedne ji a tebe s ní.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Žhavé kameny patří do misek. Kolik jich kam patří, ukazují kroužky.",
+     "r": "Barevná deska na zemi přehodí výhybku stejné barvy. Páka vpravo pustí jeden kámen. Mezi kameny můžeš výhybky změnit.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Sopka se probudila! Naštěstí tu někdo čeká a má široký hřbet.",
+     "r": "Vyskoč na triceratopse. Klády přeskakuj, na pterodaktyly štěkej a uhýbej kamenům podle stínu.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Teploměry v kráteru",
+     "r": "Každý teploměr se plní od baňky. Čísla na kraji říkají, kolik políček v řadě a sloupci je horkých.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Kdo lže?",
+     "r": "Každá socha buď vždycky mluví pravdu, nebo vždycky lže. Klepnutím označ, která je která.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Zkamenělina v kameni",
+     "r": "Poskládej úlomky do kamenné desky, ať nezůstane volné místo. Klepni na úlomek a pak na políčko, kam patří jeho označený roh.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "agentura",
+   "o": "agentura",
+   "n": 5,
+   "nazev": "Agentura tajných psů",
+   "text": "Hologram zopakuje všechno, co Meggie udělá. Džejna se spouští na laně mezi lasery a kód k trezoru je napsaný neviditelným inkoustem.",
+   "cil": "Zastavit stroj doktora Drápka",
+   "h": [
+    181,
+    null,
+    5
+   ],
+   "urovne": [
+    "Dvě Meggie",
+    "Tiše na laně",
+    "Licence na létání",
+    "Dvoje dveře",
+    "Neviditelný inkoust",
+    "Háky na chvilku",
+    "Blikání ve tmě",
+    "Falešné číslice",
+    "Let na dronech",
+    "Stroj doktora Drápka"
+   ],
+   "w": 19,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Páka rozloží most. Od začátku se ale hned zase skládá, tak utíkej.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Deska otevře dveře, ale jen když na ní někdo těžký stojí.",
+     "r": "Na zářícím kruhu klepni na Nahraj, doběhni na desku a chvíli tam stůj. Hologram to pak opakuje a ty projdeš.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Na zdech je něco napsáno. Obyčejné světlo to neukáže.",
+     "r": "Fialové světlo kolem tebe odhalí značky. Zapamatuj si, který tvar má jaké číslo, a na klávesách je zadej v pořadí podle tabule.",
+     "u": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Podlaha je tu citlivá na kroky. Shora ale nikdo nehlídá.",
+     "r": "U navijáku klepni na Zavěs. Páčkou pak řídíš Džejnu nahoru, dolů i do stran. Seber všechny složky a nedotkni se paprsku.",
+     "u": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Propast v podlaze. Architekt říkal, že je to moderní.",
+     "r": "Tlačítko Hák tě přitáhne ke žlutě označenému háku. Z něj se přitáhni k dalšímu, nebo skokem seskoč.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Stroj doktora Drápka má za chvíli uspat všechny psy na světě!",
+     "r": "Čti pravidla odshora. První, které platí, ti řekne, který drát přeštípnout. Špatný drát ubere čas.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Kód od trezoru",
+     "r": "Každý řádek je špatný pokus a vedle něj, co na něm bylo dobře. Najdi správný kód.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Kamery v agentuře",
+     "r": "Rozmísti kamery tak, aby viděly každé políčko. Kamera vidí rovně do všech stran, ale jiná kamera ji nesmí vidět. Číslo na stěně říká, kolik kamer s ní sousedí.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Tajné číslice",
+     "r": "V každé řadě a sloupci je každé číslo jen jednou. Šipka ukazuje svou špičkou na menší číslo.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "tovarna",
+   "o": "tovarna",
+   "n": 6,
+   "nazev": "Továrna na sušenky",
+   "text": "Těsto kyne a dají se po něm vylézt schody. Kolem jede pás, lisy dupou a oplatkou se dá prokousat ven.",
+   "cil": "Naplnit poslední plechovku sušenek",
+   "h": [
+    191,
+    null,
+    5
+   ],
+   "urovne": [
+    "Voní to už od dveří",
+    "Díra v oplatce",
+    "Pozor, lis!",
+    "Tvar a poleva",
+    "Proti pásu",
+    "Tunel z marcipánu",
+    "Čtyři desky",
+    "Lisovna",
+    "Labyrint z oplatky",
+    "Poslední krabice"
+   ],
+   "w": 20,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Skoč do stoupavého proudu, vynese tě nahoru.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Těsto v hrncích kyne, když mu přidáš kvásek. Jinému ho ale vezmeš.",
+     "r": "Šipky na cedulkách ukazují, které těsto povyroste a které splaskne. Udělej z něj schody nahoru doprava.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Na pásu jede těsto a nad ním bublina, co z něj má být.",
+     "r": "Stoupni si pod správné vykrajovátko a klepni na Akci, když je těsto přesně pod ním.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Obří oplatka a uvnitř marcipán. Tohle je práce pro Džejnu.",
+     "r": "Džejna vleze dovnitř a kouše na všechny strany. Koule spadne, když pod ní nic není. Ležící kouli můžeš odtlačit. Znovu vrátí celou oplatku.",
+     "u": [
+      2,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Lisovna. Tady se dělají sušenky ve tvaru tlapky.",
+     "r": "Lis se před pádem zatřese. Proběhni, hned jak se zase zvedne.",
+     "u": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Poslední velká krabice! Vejde se do ní pět plných řad.",
+     "r": "Chozením dílek posouváš, štěknutím ho otočíš a Akcí pustíš. Plná řada se sama zabalí.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Srovnej cukrovinky",
+     "r": "V každé sklenici má být jen jedna barva. Klepni na sklenici a pak na druhou. Přesypat se dá jen na stejnou barvu nebo do prázdné.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Spálené sušenky",
+     "r": "Odlož spálené sušenky tak, aby v žádné řadě ani sloupci nezůstala dvě stejná čísla. Dvě odložené nesmí být vedle sebe a zbylé musí držet pohromadě.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Dortová věž",
+     "r": "Přestav celý dort na pravý talíř. Ber vždy jen vrchní patro a nikdy nedávej větší patro na menší.",
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "potop",
+   "o": "potop",
+   "n": 7,
+   "nazev": "Zatopené město",
+   "text": "Mosty jsou ze světla a staví se zrcadly. Zvonek přenese psy do doby před potopou a odraz ve vodě někdy udělá něco jiného než oni.",
+   "cil": "Rozeznít zvon pod hladinou",
+   "h": [
+    201,
+    null,
+    5
+   ],
+   "urovne": [
+    "Most ze světla",
+    "Zvonek času",
+    "Pes pod hladinou",
+    "Studna plná ježků",
+    "Tři záhony",
+    "Dvakrát Meggie",
+    "Popletená zrcadla",
+    "Mezi staletími",
+    "Vzdorovitý odraz",
+    "Přes záliv na delfínovi"
+   ],
+   "w": 21,
+   "ukoly": [
+    {
+     "m": "Cesty mezi úkoly z překážek tohoto světa",
+     "r": "Třeba: Prkno se naklání podle toho, kde stojíš. Přeběhni ho a na konci hned skoč.",
+     "u": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "m": "Světlo je tady tak silné, že unese psa. Jen svítí jinam.",
+     "r": "Desky s barevnou tečkou otočí zrcadlo stejné barvy. Doveď paprsek nízko nad vodu a přejdi po něm.",
+     "u": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "m": "Studna starého města. Nahoře visí zvon.",
+     "r": "Vlez do bubliny a páčkou ji kormidluj mezi ježky. Nahoru zrychlí, dolů zpomalí.",
+     "u": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "m": "Zvonek času slyší na štěkot. Zkus to!",
+     "r": "Vezmi semínko, zaštěkej a zasaď ho dávno před potopou. Pak zaštěkej znovu a vylez na strom.",
+     "u": [
+      2,
+      5,
+      8
+     ]
+    },
+    {
+     "m": "Ve vodě vidíš svůj odraz. Dělá všechno po tobě, ale o stěny se zarazí sám.",
+     "r": "Obě značky musí být obsazené naráz, tvoje i ta dole. Když se odraz opře o stěnu, ty jdeš dál a vzdálenost mezi vámi se změní.",
+     "u": [
+      3,
+      6,
+      9
+     ]
+    },
+    {
+     "m": "Poslední zvon je na druhé straně zálivu. A tady někdo ochotně čeká.",
+     "r": "Skoč delfínovi na hřbet. Páčkou nahoru vyskočí z vody, páčkou dolů se potopí. Potřebuješ aspoň šest obručí.",
+     "u": [
+      10
+     ]
+    }
+   ],
+   "hlavolamy": [
+    {
+     "m": "Akvária",
+     "r": "V každé nádrži je voda všude stejně vysoko a drží se dole. Čísla na kraji říkají, kolik políček v řadě a sloupci je pod vodou.",
+     "u": [
+      2,
+      7
+     ]
+    },
+    {
+     "m": "Těžká perla",
+     "r": "Jedna perla je těžší než ostatní. Klepáním ji rozděl na misky vah a zvaž, máš jen dvě vážení. Pak klepni na Mám ji a ukaž těžkou perlu.",
+     "u": [
+      3,
+      8
+     ]
+    },
+    {
+     "m": "Převoz přes kanál",
+     "r": null,
+     "u": [
+      5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "k": "utulek",
+   "nazev": "Útulek",
+   "text": "Hledání domova pro psy podle povahy, získávání důvěry.",
+   "stav": "plan"
+  },
+  {
+   "k": "vune",
+   "nazev": "Krajina vůní",
+   "text": "Celý svět je vidět jen čichem, vůně se míchají a stárnou.",
+   "stav": "plan"
+  },
+  {
+   "k": "vodici",
+   "nazev": "Vodicí psi",
+   "text": "Vést člověka městem: obrubníky, semafory, dveře. Člověk nevidí to, co pes.",
+   "stav": "plan"
+  },
+  {
+   "k": "gauc",
+   "nazev": "Pod gaučem",
+   "text": "Džejna zmenšená pod gaučem, prachové chuchvalce, ztracené drobnosti, robotický vysavač.",
+   "stav": "plan"
+  }
+ ]
+}
